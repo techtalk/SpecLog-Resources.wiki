@@ -1,1 +1,1 @@
-Welcome to the SpecLog-Resources wiki!
+Welcome to the SpecLog-Resources wiki! Test
