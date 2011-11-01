@@ -1,4 +1,4 @@
 [[/speclog_logo.png]]
 
-SpecLog documentation
+# SpecLog documentation
 
