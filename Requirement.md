@@ -1,5 +1,5 @@
 Requirements are represented as cards that can be mapped on [workspaces](Workspace) and can be of different types, e.g. user stories, epics, features, themes, goals, ...
-To customize what kind of requirements you want to use in SpecLog, use [[Edit Card Templates]].
+To customize what kind of requirements you want to use in SpecLog, use [[Customize Card Templates]].
 
 A requirement can be mapped on multiple (or no) workspaces, and you can map the same requirement mulitple times on the same workspace. When a requirement is mapped on a workspace, it is displayed a card:
 
