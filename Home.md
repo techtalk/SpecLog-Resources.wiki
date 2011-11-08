@@ -2,3 +2,4 @@
 
 # SpecLog documentation
 
+[New in version 4.0.463]
