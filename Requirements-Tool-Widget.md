@@ -1,4 +1,4 @@
-The requirements [[Tool Widget]] can be used to
+You can use the requirements [[Tool Widget]]  to:
 
 * list existing requirements
 * open existing requirements (through the menu or through double-click)
