@@ -1,6 +1,6 @@
 You can open multiple tabs in SpecLog, to display different aspects of a repository:
 
-[[ScreenShots/Tabs.png]]
+[[ScreenShots\Tabs.png]]
 
 * [Workspaces](Workspace)
 * [[Requirement Details]]
