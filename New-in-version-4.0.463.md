@@ -1,3 +1,6 @@
 Version 4.0.463, released on 8th of November 2011
-New features
+***
+
+New features:
+
 * [[Word Export]]
