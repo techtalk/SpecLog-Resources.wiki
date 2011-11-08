@@ -11,7 +11,7 @@ Removing a requirement from a workspace does not delete the requirement. You can
 
 The [[Requirements Tool Widget]] list all requirements contained in the [[Repository]].
 
-You can view the details of a requirement by double-clicking on the requirement in the requirements tool widget, on the workspace or by selecting "Details". In the details, you can see:
+You can view the details of a requirement in a [[Tab]] by double-clicking on the requirement in the requirements tool widget, on the workspace or by selecting "Details". In the details, you can see:
 
 *  defined acceptance criteria, attached images and attached Gherkin files for the requirement
 * on which workspaces the requirements (clicking on the workspace name navigates to the requirement on that workspace)
