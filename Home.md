@@ -2,4 +2,4 @@
 
 # SpecLog documentation
 
-[New in version 4.0.463]
+[[New in version 4.0.463]]
