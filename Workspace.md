@@ -1,4 +1,4 @@
-A workspace is used for arranging [[Requirements]] of the [[Repository]], e.g. for creating a story map or an effect map.
+A workspace is used for arranging [[Requirements]] of the [[Repository]], e.g. for creating a story map, an effect map or a feature tree.
 
 Workspaces are listed in the [[Workspaces Tool Widget]], where you can also create, open, copy, rename and delete workspaces. 
 
