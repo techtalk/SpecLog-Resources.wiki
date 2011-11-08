@@ -1,6 +1,6 @@
 The workspaces [[Tool Widget]] can be used to
 
-[[ScreenShots/WorkspacesToolWidgetItemMenu.jpg]]
+[[ScreenShots/WorkspacesToolWidgetItemMenu.png]]
 
 * list and open existing workspaces
 * rename workspaces
