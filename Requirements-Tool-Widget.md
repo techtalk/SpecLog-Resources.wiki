@@ -1,4 +1,4 @@
-You can use the requirements [[Tool Widget]]  to:
+You can use the requirements [[Tool Widget]]  to work with [requirements](Requirement) in SpecLog:
 
 * list existing requirements
 * open existing requirements (through the menu or through double-click)
