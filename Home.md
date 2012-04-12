@@ -1,4 +1,4 @@
-[![Visit the SpecLog website](/speclog_logo.png)](http://www.speclog.net)
+[[[/speclog_logo.png|alt=Visit the SpecLog website]]](http://www.speclog.net)
 
 # SpecLog documentation
 

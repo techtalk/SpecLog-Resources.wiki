@@ -6,4 +6,4 @@ Attachments can be opened by double-clicking on the image or attachment icon. No
 
 ###Example
 
-![Images and other files attached to acceptance criteria](/ScreenShots/AcceptanceCriterionAttachments.png)
+[[/ScreenShots/AcceptanceCriterionAttachments.png|alt=Images and other files attached to acceptance criteria]]

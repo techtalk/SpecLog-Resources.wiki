@@ -47,9 +47,9 @@ Repository permissions can be managed through the SpecLog client as well as thro
 
 ####Managing repository permissions using the SpecLog client
 
-You can use the Manage Repositories command from the client main menu (![Manage Repositories Command](/ScreenShots/ManageRepositoriesCommand.png)) to connect to the desired server and manage repository permissions:
+You can use the Manage Repositories command from the client main menu ([[/ScreenShots/ManageRepositoriesCommand.png]]) to connect to the desired server and manage repository permissions:
 
-![Manage Repositories Command](/ScreenShots/ManageRepositoriesDialog.png)
+[[/ScreenShots/ManageRepositoriesDialog.png|alt=Manage Repositories Command]]
 
 You can also [[configure the server plugins|Configure-Server-Plugins]] from this dialog for repositories you have access to.
 

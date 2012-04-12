@@ -2,13 +2,13 @@ Acceptance criteria can be defined and viewed for [[requirements|Requirement]] i
 
 Press Ctrl-N or select "ADD CRITERION" for adding a new acceptance criterion:
 
-![Acceptance criteria displayed in requirement details](/ScreenShots/AcceptanceCriteria.png)
+[[/ScreenShots/AcceptanceCriteria.png|alt=Acceptance criteria displayed in requirement details]]
 
 Acceptance criteria consist of a title and a body. Select "EXPAND ALL" and "COLLAPSE ALL" to view or hide the body of all acceptance criteria. You can also expand acceptance criteria individually using the "+" and "-" icon next to the title.
 
-You can change the display size for acceptance criteria using the resize icon: ![Acceptance criteria resize icon](/ScreenShots/AcceptanceCriteriaResizeIcon.png)
+You can change the display size for acceptance criteria using the resize icon: [[/ScreenShots/AcceptanceCriteriaResizeIcon.png|alt=Acceptance criteria resize icon]]
 
-You can expand acceptance criteria to full screen using the left arrow: ![Acceptance criteria resize icon](/ScreenShots/AcceptanceCriteriaFullScreenIcon.png)
+You can expand acceptance criteria to full screen using the left arrow: [[/ScreenShots/AcceptanceCriteriaFullScreenIcon.png|alt=Acceptance criteria resize icon]]
 
 To re-arrange the order of acceptance criteria, drag-and-drop them with the mouse using the gray border on the left side of each acceptance criterion.
 

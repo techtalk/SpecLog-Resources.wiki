@@ -8,4 +8,4 @@ Depending on the current zoom level, the [[requirement cards|Requirement]] on th
 </table>
 
 ###Example
-![Zoomed out workspace](/ScreenShots/SemanticZoom.jpg "Zoomed out workspace")
+[[/ScreenShots/SemanticZoom.png|alt=Zoomed out workspace]]

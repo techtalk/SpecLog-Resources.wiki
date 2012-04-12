@@ -16,9 +16,9 @@ When working with a shared repository, the client always keeps a local cached co
 
 The local repository file contains any unsynchronized updates for the shared repository as well as user defined settings such as the list of opened workspaces or the current position and state of tool widget.
 
-The status of the synchronization is indicated in the lower right corner of the client: ![Synchronization status](/ScreenShots/SynchronizationStatus.png)
+The status of the synchronization is indicated in the lower right corner of the client: [[/ScreenShots/SynchronizationStatus.png|alt=Synchronization status]]
 
-You can explicitly disable and re-enable synchronization by clicking on the synchronization indicator: ![Synchronization status](/ScreenShots/SynchronizationStatusNotConnected.png)
+You can explicitly disable and re-enable synchronization by clicking on the synchronization indicator: [[/ScreenShots/SynchronizationStatusNotConnected.png|alt=Synchronization status]]
 
 When the client opens a repository file connecting to a shared repository, it will always attempt to reconnect to the server, regardless of whether the synchronization had been disabled before.
 

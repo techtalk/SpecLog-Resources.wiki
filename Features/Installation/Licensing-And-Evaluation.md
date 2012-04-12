@@ -23,7 +23,7 @@ The client license is delivered as a license key that is issued to a specific li
 
 To install a client license key on the client, make sure that there is no [[user token file]] stored in the clients `%AppData%\SpecLog\Tokens` directory (temporarily move or rename any existing `.sltoken` files). When starting the SpecLog client, the following license key registration dialog appears, where you can fill in license key and licensee name provided when purchasing the SpecLog client license:
 
-![Client license key entry dialog](/ScreenShots/ClientLicenseKeyEntryDialog.png)
+[[/ScreenShots/ClientLicenseKeyEntryDialog.png|alt=Client license key entry dialog]]
 
 After successfully registering the license key, the client generates an `.sltoken` file in the `%AppData%\SpecLog\Tokens` which can be also used to [[authenticate the client with a SpecLog server|Server-Access-Management]].
 
