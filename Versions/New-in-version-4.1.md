@@ -1,4 +1,4 @@
-Version 4.1.x, released on xth of April 2012
+Version 1.1.51, released on 12th of April 2012
 ***
 
 New features:

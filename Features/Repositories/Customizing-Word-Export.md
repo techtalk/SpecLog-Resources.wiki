@@ -5,6 +5,6 @@ SpecLog comes with two example templates, that are located in _SpecLog Program D
 * DefaultWordTemplate.docx exports requirements using heading styles
 * DoubleRowTableTemplate.docx exports requirements using tables
 
-Content place holders are Word merge fields. The easiest way to build your oown template is to customize one of the standard templates.
+Content place holders are Word merge fields. The easiest way to build your own template is to customize one of the standard templates.
 
 The Word export currently does not support to take a requirement hierarchy into consideration for formatting.
