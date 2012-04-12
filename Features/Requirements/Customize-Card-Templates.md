@@ -11,4 +11,4 @@ The card templates are described in an XML file, where you can define
 * Obsolete: to prevent creating new requirements of this type, without deleting existing requirements  or resetting their type
 * TFS synchronization settings for synchronizing requirements to work items
 
-[[ScreenShots/EditCardTemplates.png]]
+[[/ScreenShots/EditCardTemplates.png]]

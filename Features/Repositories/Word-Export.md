@@ -10,11 +10,11 @@ The export is based on a Word template document, that you can customize: [[Custo
 
 You can trigger the export from the main menu: "Export to Word"
 
-[[ScreenShots/MainMenuWordExport.png]]
+[[/ScreenShots/MainMenuWordExport.png]]
 
 In the Word export dialog you need to configure which requirements should be exported, whether to include details and what Word template to use.
 
-[[ScreenShots/WordExport.png]]
+[[/ScreenShots/WordExport.png]]
 
 You can select, which requirements should be exported into the Word document:
 

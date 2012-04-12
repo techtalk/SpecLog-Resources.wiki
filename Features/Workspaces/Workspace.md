@@ -1,4 +1,4 @@
-A workspace is used for arranging [requirements](Requirement) of the [[Repository]], e.g. for creating a story map, an effect map or a feature tree.
+A workspace is used for arranging [[requirements|Requirement]] of the [[Repository]], e.g. for creating a story map, an effect map or a feature tree.
 
 Workspaces are listed in the [[Workspaces Tool Widget]], where you can also create, open, copy, rename and delete workspaces. 
 
@@ -8,6 +8,6 @@ Requirements are displayed on a workspace with cards. To arrange cards on a work
 
 Workspaces are of infinite size. You can navigate on a workspace by dragging it, or you can use the [[Navigator Tool Widget]] to navigate and zoom a workspace.
 
-[[ScreenShots/FeatureTreeOnWorkspace.png]]
+[[/ScreenShots/FeatureTreeOnWorkspace.png]]
 
 Zoomed out workspace displaying feature tree.

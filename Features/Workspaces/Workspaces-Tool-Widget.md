@@ -4,9 +4,9 @@ The workspaces [[Tool Widget]] can be used to
 * rename workspaces
 * duplicate workspaces
 
-[[ScreenShots/WorkspacesToolWidgetItemMenu.png]]
+[[/ScreenShots/WorkspacesToolWidgetItemMenu.png]]
 
 * create new workspaces
 * delete workspaces
 
-[[ScreenShots/WorkspacesToolWidget.png]]
+[[/ScreenShots/WorkspacesToolWidget.png]]
