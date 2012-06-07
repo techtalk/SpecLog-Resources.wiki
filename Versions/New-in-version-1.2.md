@@ -5,3 +5,4 @@ New features:
 
 * [[Rich text editing for acceptance criteria|Acceptance Criteria]]
 * [[Hyperlink to web pages from requirements (acceptance criteria body)|Acceptance Criteria]]
+* [[Fixes in Excel import|Excel ImportExport]]
