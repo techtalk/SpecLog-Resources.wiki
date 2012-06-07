@@ -18,5 +18,5 @@ You can also add [[attachments to acceptance criteria|File Attachments For Accep
 
 You can see when an individual acceptance criteria has been last updated by hovering with the mouse over the acceptance criterion title:
 
-![Acceptance criterion last-updated timestamp](/ScreenShots/AcceptanceCriterionLastUpdated.png)
+[[/ScreenShots/AcceptanceCriterionLastUpdated.png|alt=Acceptance criterion last-updated timestamp]]
 

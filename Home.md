@@ -5,7 +5,7 @@
 [[New in version 1.2]]  
 [[Installation and Configuration]]
 
-To download the latest SpecLog release, visit [[http://www.speclog.net]]
+To download the latest SpecLog release, visit [[http://www.speclog.net/download]]
 
 ---
 [[Previous versions]]  
