@@ -8,4 +8,5 @@
 To download the latest SpecLog release, visit [[http://www.speclog.net]]
 
 ---
-[[Previous versions]]
+[[Previous versions]]  
+[Provide feedback or report bugs](http://www.speclog.net/discuss/)

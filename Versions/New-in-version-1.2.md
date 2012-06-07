@@ -7,6 +7,7 @@ New features:
 * [[Hyperlink to web pages from requirements (acceptance criteria body)|Acceptance Criteria]]
 * [[Fixes in Excel import|Excel ImportExport]]
 * [[Requirement cards can be copy pasted|Copy-Paste-Requirements]]
+)* Various bug fixes and improvements. Please [let us know if you find a bug or have a suggestion for improvement](http://www.speclog.net/discuss/).
 
 
 This version requires the server database schema to be upgraded. Please refer to the [[upgrading the server section|Upgrade-Installation]] for further details.
