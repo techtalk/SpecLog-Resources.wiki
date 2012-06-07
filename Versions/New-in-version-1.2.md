@@ -1,4 +1,4 @@
-Version 1.2.1, released on 8th of June 2012
+Version 1.2.1, released on 7th of June 2012
 ***
 
 New features:
