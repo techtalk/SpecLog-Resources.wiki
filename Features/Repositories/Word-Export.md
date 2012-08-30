@@ -19,7 +19,7 @@ In the Word export dialog you need to configure which requirements should be exp
 You can select, which requirements should be exported into the Word document:
 
 * All requirements: exports all requirements existing in the repository
-* Active workspace: exports all requirements from the workspace that is displayed in the current tab (only available if the currently displayed tab is a [[Workspace]])
+* Active workspace: exports all requirements that are mapped on the workspace in the current tab (only available if the currently displayed tab is a [[Workspace]])
 * Active list: exports all requirements of the search list displayed in the current tab (only available if the currently displayed tab is a [[Search List]])
 * Search result: exports all requirements that are currently displayed in the [[Requirements Tool Widget]]
 
