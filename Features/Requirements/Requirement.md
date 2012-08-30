@@ -13,7 +13,7 @@ The [[Requirements Tool Widget]] list all requirements contained in the [[Reposi
 
 You can view the details of a requirement in a [[Tab]] by double-clicking on the requirement in the requirements tool widget, on the workspace or by selecting "Details". In the details, you can see:
 
-*  defined [[acceptance criteria|Acceptance Criteria]], [[attached files|File Attachments For Acceptance Criteria]] and attached Gherkin feature files for the requirement
+*  defined [[acceptance criteria|Acceptance Criteria]], [[attached files|File Attachments For Acceptance Criteria]] and [[attached Gherkin feature files|Gherkin-Attachments-For-Acceptance-Criteria]] for the requirement
 * on which workspaces the requirements (clicking on the workspace name navigates to the requirement on that workspace)
 * tags attached to the requirement
 * which refinements and parents are defined
