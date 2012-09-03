@@ -1,22 +1,96 @@
-Requirements are represented as cards that can be mapped on [[workspaces|Workspace]] and can be of different types, e.g. user stories, epics, features, themes, goals, ...
-To customize what kind of requirements you want to use in SpecLog, use [[Customize Card Templates]].
+Requirements are represented as cards that can be mapped on [[workspaces|Workspace]].
 
-A requirement can be mapped on multiple (or no) workspaces, and you can map the same requirement mulitple times on the same workspace. When a requirement is mapped on a workspace, it is displayed a card:
+###Different types of requirements and cards
+
+You can define different types of requirements (e.g. user stories, epics, features, themes, goals, ...) that are represented differently on cards (color, template text on the card).
+To customize different kinds of requirements in SpecLog, use [[Customize Card Templates]].
+
+###Browsing requirements
+
+The [[Requirements Tool Widget]] lists all requirements contained in the [[Repository]].
+
+
+###Mapping requirements on workspaces
+
+You can map requirements on workspaces to provide a better overview of your backlog. 
+
+A requirement can be mapped on multiple (or no) workspaces, and you can map the same requirement multiple times on the same workspace. Requirements are mapped on a workspace, 
+by dragging existing requirements from the [[requirements tool widget]] on the workspace, or by dragging new requirements from the [[new requirement tool widget]].
+
+When a requirement is mapped on a [[workspace]], it is displayed with a card:
 
 [[/ScreenShots/RequirementsMappedOnWorkspace.png]]
 
-A requirements card shows some basic properties of the requirement (id, title, actor, goal, value, estimate) and a relation to other requirements, if relations display is configured to be displayed in the [[Navigator Tool Widget]].
+The requirement card shows the basic properties of the requirement (id, title, actor, goal, value, estimate) and the relation to other requirements (parent, refinement).
 
-Removing a requirement from a workspace does not delete the requirement. You can delete a requirement from the card menu, or through the requirements tool widget.
+Removing a requirement from a workspace does not delete the requirement from the repository (the requirement stays in the repository and on any other place where it has been mapped as well).
 
-The [[Requirements Tool Widget]] list all requirements contained in the [[Repository]].
 
-You can view the details of a requirement in a [[Tab]] by double-clicking on the requirement in the requirements tool widget, on the workspace or by selecting "Details". In the details, you can see:
+###Deleting requirements, changing Id and Type
 
-*  defined [[acceptance criteria|Acceptance Criteria]], [[attached files|File Attachments For Acceptance Criteria]] and [[attached Gherkin feature files|Gherkin-Attachments-For-Acceptance-Criteria]] for the requirement
-* on which workspaces the requirements (clicking on the workspace name navigates to the requirement on that workspace)
+**Deleting requirements** means that they are removed from the repository as well as from all workspaces where they have been mapped to.
+
+You can delete a requirement through the card menu, or through the [[requirements tool widget]].
+
+[[/ScreenShots/RequirementCardMenu.png]]
+
+You can **change the Id of a requirement**. Ids need to be unique within a given requirement type and the Id must start with a numerical character. You can use dots or dashes in the Id to build hierarchical Id schemes.
+
+You can **change the type of an existing requirement**. When changing the type of a requirement, the field values are are kept. However, depending on the [[card layout defined for the requirement type|Customize Card Templates]],
+some field values might be hidden or become visible again after changing the requirement type. Also the Id of a requirement might be updated when changing the type to avoid duplicate requirement Ids withing a certain type. 
+
+
+###Relations of requirements
+
+You can assign or create **refinements of a requirement**, e.g. when you split a user story into smaller stories:
+
+[[/ScreenShots/RequirementRefined.png]]
+
+To establish a a refinement on a workspace, simple drag the refinement over the parent until the *drop card here to link as refinement* text of the parent card gets highlighted:
+
+[[/ScreenShots/RequirementDropAsRefinement.png]]
+
+After dropping the card, the parent-refinement relationship is displayed on the workspace:
+
+[[/ScreenShots/RequirementDroppedAsRefinement.png]]
+
+You can also assign **multiple parents** to a single requirement, e.g. when a user story contributes to multiple business goals:
+
+[[/ScreenShots/RequirementMultipleParents.png]]
+
+
+You can turn off displaying relations on the workspace in the [[Navigator Tool Widget]] menu.
+
+###Requirement details
+
+You can view the details of a requirement in a separate [[Tab]] by:
+ 
+* double-clicking on the requirement in the requirements tool widget
+* double-clicking on the requirement on the workspace
+* selecting "Details" on the requirement card
+* pressing __Ctrl-Enter__ when editing the requirement card text
+
+In the details, you can see:
+
+* defined [[acceptance criteria|Acceptance Criteria]], [[attached files|File Attachments For Acceptance Criteria]] and [[attached Gherkin feature files|Gherkin-Attachments-For-Acceptance-Criteria]] for the requirement
+* on which workspaces the requirement is mapped (clicking on the workspace name navigates to the requirement on that workspace)
 * tags attached to the requirement
-* which refinements and parents are defined
+* parents and refinements of the requirement
+* other requirements that are similar to this requirement
+* when the requirement has been last updated
 
 [[/ScreenShots/RequirementDetails.png]]
 
+###Adding, removing and navigating parent-refinement relations in requirement details view
+
+The requirement details also show a list of refinements and parents of the given requirement:
+
+[[/ScreenShots/RequirementDetailsParentRefinementList.png]]
+
+If you hover over an item in the list:
+
+* you can remove the association by clicking the cross-mark [[/ScreenShots/RequirementDetailsParentRefinementListCrossmark.png]]
+* you can navigate to the parent or refinement details by clicking on the list item
+* you can set or unset the __default parent__ for the requirement - the default parent will be set in work item tracking systems where there is only one parent possible (e.g. TFS)
+
+You can add parents and refinements by clicking [[/ScreenShots/RequirementDetailsNewRefinementButton.png]] or [[/ScreenShots/RequirementDetailsNewParentButton.png]], or by dragging a requirement from the [[requirements tool widget]] on this button.
