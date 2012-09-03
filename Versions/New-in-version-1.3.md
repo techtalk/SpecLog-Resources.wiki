@@ -3,8 +3,8 @@ Version 1.3.??, released on ?? of August 2012
 
 New features:
 
-* [[Assign multiple parents to a requirement|Requirement]] - e.g. features can contribute to multiple higher level goals
-* [[Filter acceptance criteria|Acceptance-Criteria]] and [[Gherkin|Gherkin-Attachments-For-Acceptance-Criteria]] attached to requirements - find details more quickly
+* [[Assign multiple parents to a requirement|Requirement#wiki-MultipleParents]] - e.g. features can contribute to multiple higher level goals
+* [[Filter acceptance criteria|Acceptance-Criteria#wiki-FilterAcceptanceCriteria]] and [[Gherkin|Gherkin-Attachments-For-Acceptance-Criteria#wiki-FilterGherkinFiles]] attached to requirements - find details more quickly
 * Hyperlinks to requirements in [[acceptance criteria body|Acceptance Criteria#wiki-HyperlinkingToOtherRequirements]].
 * [[Import requirements from Excel into existing repository|Excel-ImportExport]] - allows to import customized requirement types
 * [[Import/Export card position of workspaces from/to Excel|Excel-ImportExport]] - allows to import/export workspaces from one repository to another

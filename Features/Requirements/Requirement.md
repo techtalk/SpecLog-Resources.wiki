@@ -54,6 +54,7 @@ After dropping the card, the parent-refinement relationship is displayed on the 
 
 [[/ScreenShots/RequirementDroppedAsRefinement.png]]
 
+<a id="MultipleParents"></a>
 You can also assign **multiple parents** to a single requirement, e.g. when a user story contributes to multiple business goals:
 
 [[/ScreenShots/RequirementMultipleParents.png]]

@@ -24,7 +24,7 @@ You can change the display size for acceptance criteria using the resize icon: [
 
 You can expand acceptance criteria to full screen using the left arrow: [[/ScreenShots/AcceptanceCriteriaFullScreenIcon.png|alt=Acceptance criteria resize icon]]
 
-### Filtering acceptance criteria
+### <a id="FilterAcceptanceCriteria"></a>Filtering acceptance criteria
 
 Acceptance criteria can be filtered. Non matching acceptance criteria are hidden, details get expanded when they contain a matching string.
 
