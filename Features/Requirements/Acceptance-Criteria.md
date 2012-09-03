@@ -6,7 +6,7 @@ Press Ctrl-N or select "ADD CRITERION" for adding a new acceptance criterion:
 
 [[/ScreenShots/AcceptanceCriteria.png|alt=Acceptance criteria displayed in requirement details]]
 
-Acceptance criteria consist of a title and a body. The body supports rich text formatting, including hyperlinks that are opened with default browser.
+Acceptance criteria consist of a title and a body. The body supports rich text formatting, including URL hyperlinks that are opened with the default browser.
 
 To re-arrange the order of acceptance criteria, drag-and-drop them with the mouse using the gray border on the left side of each acceptance criterion.
 
@@ -29,3 +29,11 @@ You can expand acceptance criteria to full screen using the left arrow: [[/Scree
 Acceptance criteria can be filtered. Non matching acceptance criteria are hidden, details get expanded when they contain a matching string.
 
 [[/ScreenShots/AcceptanceCriteriaFiltered.png|alt=Acceptance criteria with filter applied]]
+
+
+### <a id="HyperlinkingToOtherRequirements"></a>Hyperlinking to other requirements
+
+You can link from the acceptance criteria body to any other requirement repository using the requirement Id (e.g. US1, CCC1,...). Requirement Ids are automatically recognized while typing.
+You can also explicitly set link target and label clicking [[/ScreenShots/AcceptanceCriteriaEditHyperlinkButton.png]] or pressing __Ctrl-K__.
+
+[[/ScreenShots/AcceptanceCriteriaHyperlinkToRequirements.png|alt=Hovering on the hyperlink shows linked requirement details]]

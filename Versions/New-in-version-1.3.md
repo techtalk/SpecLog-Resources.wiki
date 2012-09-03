@@ -5,6 +5,7 @@ New features:
 
 * [[Assign multiple parents to a requirement|Requirement]] - e.g. features can contribute to multiple higher level goals
 * [[Filter acceptance criteria|Acceptance-Criteria]] and [[Gherkin|Gherkin-Attachments-For-Acceptance-Criteria]] attached to requirements - find details more quickly
+* Hyperlinks to requirements in [[acceptance criteria body|Acceptance Criteria#wiki-HyperlinkingToOtherRequirements]].
 * [[Import requirements from Excel into existing repository|Excel-ImportExport]] - allows to import customized requirement types
 * [[Import/Export card position of workspaces from/to Excel|Excel-ImportExport]] - allows to import/export workspaces from one repository to another
 * Various bug fixes and improvements. Please [let us know if you find a bug or have a suggestion for improvement](http://www.speclog.net/discuss/).
