@@ -8,6 +8,7 @@ New features:
 * Hyperlinks to requirements in [[acceptance criteria body|Acceptance Criteria#wiki-HyperlinkingToOtherRequirements]].
 * [[Import requirements from Excel into existing repository|Excel-ImportExport]] - allows to import customized requirement types
 * [[Import/Export card position of workspaces from/to Excel|Excel-ImportExport]] - allows to import/export workspaces from one repository to another
+* [[Support for Microsoft Team Foundation Server 2012|Synchronization-Workitems]] - allows to synchronize requirements with work items in TFS
 * Various bug fixes and improvements. Please [let us know if you find a bug or have a suggestion for improvement](http://www.speclog.net/discuss/).
 
 

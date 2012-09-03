@@ -1,4 +1,4 @@
-Shared [[repositories|Repository]] are stored on a [[SpecLog server]] and can be modified by multiple clients in parallel.
+Shared [[repositories|Repository]] are stored on a [[SpecLog server|Server-Installation-Overview]] and can be modified by multiple clients in parallel.
 
 ###Creating shared repositories
 

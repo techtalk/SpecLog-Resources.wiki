@@ -9,6 +9,6 @@ To install a server for hosting shared repositories:
 
 Optionally you can also configure for shared repositories:  
 
-* Work item synchronization
+* [[Work item synchronization|Synchronization-Workitems]]
 * Source control synchronization for Gherkin feature files
 

@@ -4,6 +4,9 @@ Select "Edit Card Templates" from the [[New Requirement Tool Widget]] or "Card T
 
 [[/ScreenShots/EditCardTemplates.png]]
 
+
+### Requirement Type
+
 The card templates are described in an XML file, where you can define a `<CardTemplate/>` element for each requirement type you want to support in your repository:
 
 * `ID`: must be unique, if you remove a card template id with existing requirements in the repository, their type will be reset to the first requirement type defined
@@ -21,6 +24,9 @@ Example:
             ...
         </CardTemplate>
     </Templates>
+    
+    
+### Fields
 
 There is a fixed set of fields that can be used for requirements:
 * Title
@@ -40,9 +46,21 @@ Example:
             <Field Name="Goal" Prefix="I want to" />
             <Field Name="Value" Prefix="So that" />
         </Fields>
+        ...
     </CardTemplate>
+    
+### <a id="Synchronization"></a>Synchronization
 
 Cards that should be synchronized to a work item tracking system need to have a `<SynchronisedTo/>` element. You can [[setup different workitem synchronization providers for a shared repository|Synchronization-Workitems]], which are referred to by the `<SynchTarget/>` element. Currently the following synchronization targets are supported out of the box:
 * TechTalk.TFS2010
 * TechTalk.TFS2012
 
+Example:
+
+    <CardTemplate ...>
+      ...
+        <SynchronisedTo>
+            <SynchTarget>TechTalk.TFS2012</SynchTarget>
+        </SynchronisedTo>
+    </CardTemplate>
+    
