@@ -1,13 +1,41 @@
-A workspace is used for arranging [[requirements|Requirement]] of the [[Repository]], e.g. for creating a story map, an effect map or a feature tree.
+A workspace is used for mapping [[requirements|Requirement]] of the [[Repository]], e.g. for creating a story map, an impact (effect) map or a feature tree.
 
-Workspaces are listed in the [[Workspaces Tool Widget]], where you can also create, open, copy, rename and delete workspaces. 
+Zoomed out workspace displaying feature tree:
+
+[[/ScreenShots/FeatureTreeOnWorkspace.png]]
+
+
+Storymap on a workspace:
+
+[[/ScreenShots/StoryMapOnWorkspace.png]]
+
+### Navigating on workspaces
+Workspaces are of infinite size. You can navigate on a workspace by dragging it, or you can use the [[Navigator Tool Widget]] to navigate and zoom a workspace. Workspaces support [[semantic zoom|semantic-zoom-for-workspaces]].
+
+### Managing workspaces (create, open, copy, rename, delete)
+
+Workspaces are listed in the [[Workspaces Tool Widget]], where you can also create, open, copy, rename and delete workspaces.
+
+### Viewing multiple workspaces
 
 A workspace can be opened in a [[Tab]]. You can open multiple workspaces  in multiple tabs. Opening or closing workspaces does not affect their state. Changes to workspaces are saved instantly without an explicit save operation.
 
 Requirements are displayed on a workspace with cards. To arrange cards on a workspace, you can either drag existing requirements from the [[Requirements Tool Widget]] or create new requirements with the [[New Requirement Tool Widget]].
 
-Workspaces are of infinite size. You can navigate on a workspace by dragging it, or you can use the [[Navigator Tool Widget]] to navigate and zoom a workspace.
+### Mapping requirements (story maps, impact maps)
 
-[[/ScreenShots/FeatureTreeOnWorkspace.png]]
+To create a story map or impact map, you have to create a workspace and [[map requirements on the workspace|Requirement#wiki-MappingOnWorkspaces]].
 
-Zoomed out workspace displaying feature tree.
+### Managing large maps
+
+If a map gets too large, and [[semantic zoom|semantic-zoom-for-workspaces]] does not provide the necessary overview anymore, you can split it up into multiple maps, having a global higher level map and multiple maps for the details.
+
+To link the higher level map with the detail maps, you can map requirements on the higher level map as well on the detail. In the detail of these requirements you can see then, that there is also another map showing details of this requirement:
+
+[[/ScreenShots/RequirementDetailsShowingMappedWorkspaces.png]]
+
+You can directly navigate to the refinement map from this list of workspaces.
+
+_FeatureMap.Synchronization_ showing the details of synchronization from the feature tree:
+
+[[/ScreenShots/FeatureTreeSubMapOnWorkspace.png]]

@@ -6,7 +6,7 @@ New features:
 * [[Rich text editing for acceptance criteria|Acceptance Criteria]]
 * [[Hyperlink to web pages from requirements (acceptance criteria body)|Acceptance Criteria]]
 * [[Fixes in Excel import|Excel ImportExport]]
-* [[Requirement cards can be copy pasted|Copy-Paste-Requirements]]
+* [[Requirement cards can be copy pasted|Requirement#wiki-CopyPaste]]
 * Various bug fixes and improvements. Please [let us know if you find a bug or have a suggestion for improvement](http://www.speclog.net/discuss/).
 
 
