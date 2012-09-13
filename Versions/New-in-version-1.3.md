@@ -1,5 +1,8 @@
-Version 1.3.51, released on 6th of September 2012
+Version 1.3.51, released on 6th of September 2012  
+Version 1.3.60 update released on 13th of September 2012 (bug fixes/improvements)
 ***
+
+
 
 New features:
 
