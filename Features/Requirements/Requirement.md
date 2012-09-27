@@ -100,6 +100,28 @@ In the details, you can see:
 
 [[/ScreenShots/RequirementDetails.png]]
 
+
+<a id="RequirementDetailsOnCard"></a>
+###Requirement details visible on workspace
+
+
+
+When the requirement is mapped on the workspace, you can see on the card what details were defined:
+
+
+[[/ScreenShots/RequirementCardIcons.png]]
+
+
+* number of defined acceptance criteria
+* number of parents/refinements for this requirement
+* on which workspaces this requirement is mapped
+* tags assigned to this requirement
+* attachments and images for this requirement
+
+
+
+
+
 ###Adding, removing and navigating parent-refinement relations in requirement details view
 
 The requirement details also show a list of refinements and parents of the given requirement:
