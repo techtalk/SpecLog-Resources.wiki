@@ -13,6 +13,9 @@ The following hot-keys are recognized, when the current tab is a [[workspace]].
 <tr><td>Home</td><td>Zoom out to view all used workspace</td></tr>
 <tr><td>End</td><td>Zoom in to 100% at current mouse position</td></tr>
 <tr><td>Ctrl-Enter</td><td>Open details of all cards currently selected on workspace</td></tr>
+<tr><td>Del</td><td>Remove all selected requirements from workspace (requirements are not deleted from repository)</td></tr>
+<tr><td>Ctrl-C</td><td>Copy selected requirements into clipboard (can be pasted into other workspace or Excel)</td></tr>
+<tr><td>Ctrl-V</td><td>Paste previously copied requirement cards from clipboard into current workspace</td></tr>
 </table>
 
 ###Requirement Details
