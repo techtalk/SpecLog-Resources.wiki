@@ -45,6 +45,7 @@ You can delete a requirement through the card menu, or through the [[requirement
 
 [[/ScreenShots/RequirementCardMenu.png]]
 
+
 You can **change the Id of a requirement**. Ids need to be unique within a given requirement type and the Id must start with a numerical character. You can use dots or dashes in the Id to build hierarchical Id schemes.
 
 You can **change the type of an existing requirement**. When changing the type of a requirement, the field values are are kept. However, depending on the [[card layout defined for the requirement type|Customize Card Templates]],

@@ -8,6 +8,10 @@ You can use the requirements [[Tool Widget]]  to work with [[requirements|Requir
 
 [[/ScreenShots/RequirementsToolWidgetItemMenu.png]]
 
+You can also select multiple requirements in requirements tool widget (holding shift to select a range or ctrl to select individual requirements):
+
+[[/ScreenShots/RequirementsToolWidgetItemMenuMultipleSelected.png]]
+
 The requirements tool widget displays all requirements of the repository by default. You can filter the list of displayed requirements by entering a search phrase, that conforms to the [[Lucene query syntax for requirements]] (Ctrl-F).
 
 
