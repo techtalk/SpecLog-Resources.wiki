@@ -1,6 +1,7 @@
 The workspaces [[Tool Widget]] can be used to
 
-* list and open existing workspaces
+* list and filter (Ctrl-F) existing workspaces
+* open existing workspaces (select open from menu or double-click)
 * rename workspaces
 * duplicate workspaces
 

@@ -5,7 +5,10 @@ Version 1.4.? , released on 27th of September 2012
 
 New features:
 
-* Ctrl-F introduced as hotkey to [[Filter acceptance criteria|Acceptance-Criteria#wiki-FilterAcceptanceCriteria]] and [[Gherkin|Gherkin-Attachments-For-Acceptance-Criteria#wiki-FilterGherkinFiles]] attached to requirements
+* Ctrl-F introduced as hotkey to search in various contexts:
+    1. [[Filter acceptance criteria|Acceptance-Criteria#wiki-FilterAcceptanceCriteria]] and [[Gherkin|Gherkin-Attachments-For-Acceptance-Criteria#wiki-FilterGherkinFiles]] attached to requirements
+    2. Search for requirements in [[requirements tool widget]]
+    3. Search for workspaces in [[workspaces tool widget]]
 
 * [[Assign multiple parents to a requirement|Requirement#wiki-MultipleParents]] - e.g. features can contribute to multiple higher level goals
 * [[Filter acceptance criteria|Acceptance-Criteria#wiki-FilterAcceptanceCriteria]] and [[Gherkin|Gherkin-Attachments-For-Acceptance-Criteria#wiki-FilterGherkinFiles]] attached to requirements - find details more quickly

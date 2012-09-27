@@ -8,7 +8,10 @@ You can use the requirements [[Tool Widget]]  to work with [[requirements|Requir
 
 [[/ScreenShots/RequirementsToolWidgetItemMenu.png]]
 
-The requirements tool widget displays all requirements of the repository by default. You can filter the list of displayed requirements by entering a search phrase, that conforms to the [[Lucene query syntax for requirements]]. Requirements not matching the search criteria are faded on the [[Workspace]] and in the [[Navigator Tool Widget]]:
+The requirements tool widget displays all requirements of the repository by default. You can filter the list of displayed requirements by entering a search phrase, that conforms to the [[Lucene query syntax for requirements]] (Ctrl-F).
+
+
+Requirements not matching the search criteria are faded on the [[Workspace]] and in the [[Navigator Tool Widget]]:
 
 [[/ScreenShots/RequirementsToolWidgetSearch.png]]
 
