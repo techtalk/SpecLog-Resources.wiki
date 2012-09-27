@@ -1,4 +1,4 @@
-Version 1.4.? , released on 27th of September 2012
+Version 1.4.1 , released on 27th of September 2012
 ***
 
 New features:
@@ -6,6 +6,7 @@ New features:
 * Show on cards mapped on workspace what [[requirement details are defined|Requirement#wiki-RequirementDetailsOnCard]].
 * Direct relations of selected requirement(s) are [[highlighted on workspace|Requirement#wiki-HighlightRequirementRelations]]
 * Highlight and text color is now supported for editing [[acceptance criteria]]
+* SpecLog now locks the repository file while opened, so that no file access conflict with synchronization tools like DropBox occurs.
 * Ctrl-F introduced as hotkey to search in various contexts:
     1. [[Filter acceptance criteria|Acceptance-Criteria#wiki-FilterAcceptanceCriteria]] and [[Gherkin|Gherkin-Attachments-For-Acceptance-Criteria#wiki-FilterGherkinFiles]] attached to requirements
     2. Search for requirements in [[requirements tool widget]]
