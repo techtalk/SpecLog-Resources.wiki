@@ -5,6 +5,7 @@ Version 1.4.? , released on 27th of September 2012
 
 New features:
 
+* Highlight and text color is now supported for editing [[acceptance criteria]]
 * Ctrl-F introduced as hotkey to search in various contexts:
     1. [[Filter acceptance criteria|Acceptance-Criteria#wiki-FilterAcceptanceCriteria]] and [[Gherkin|Gherkin-Attachments-For-Acceptance-Criteria#wiki-FilterGherkinFiles]] attached to requirements
     2. Search for requirements in [[requirements tool widget]]
