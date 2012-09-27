@@ -17,7 +17,7 @@ The following hot-keys are recognized, when the current tab is a [[workspace]].
 
 ###Requirement Details
 
-The following hot-keys are recognized, when the current tab is a [[requirement]].
+The following hot-keys are recognized, when the current tab is a [[requirement]] detail.
 
 <table>
 <tr><th>Hot-Key</th><th>Action</th></tr>
