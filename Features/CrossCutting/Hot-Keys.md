@@ -39,6 +39,7 @@ The following hot-keys are recognized, when the [[requirements tool widget]] is 
 <table>
 <tr><th>Hot-Key</th><th>Action</th></tr>
 <tr><td>Ctrl-F</td><td>Filter list of requirements</td></tr>
+<tr><td>Del</td><td>Delete selected requirements from repository</td></tr>
 </table>
 
 ###Workspace Tool Widget
