@@ -12,6 +12,7 @@ The following hot-keys are recognized, when the current tab is a [[workspace]].
 <tr><td>Shift-Ctrl-Tab</td><td>Cycle to previous tab</td></tr>
 <tr><td>Home</td><td>Zoom out to view all used workspace</td></tr>
 <tr><td>End</td><td>Zoom in to 100% at current mouse position</td></tr>
+<tr><td>Ctrl-N</td><td>Create new default requirement in repository and place card on current workspace</td></tr>
 <tr><td>Ctrl-Enter</td><td>Open details of all cards currently selected on workspace</td></tr>
 <tr><td>Del</td><td>Remove all selected requirements from workspace (requirements are not deleted from repository)</td></tr>
 <tr><td>Ctrl-C</td><td>Copy selected requirements into clipboard (can be pasted into other workspace or Excel)</td></tr>
