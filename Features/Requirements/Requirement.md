@@ -81,6 +81,7 @@ You can view the details of a requirement in a separate [[Tab]] by:
 * double-clicking on the requirement on the workspace
 * selecting "Details" on the requirement card
 * pressing __Ctrl-Enter__ when editing the requirement card text
+* pressing __Ctrl-Enter__ when one or more requirements are selected on the workspaces (in any zoom level, will open details of all selected requirements)
 
 In the details, you can see:
 
