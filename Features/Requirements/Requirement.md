@@ -74,6 +74,11 @@ You can also assign **multiple parents** to a single requirement, e.g. when a us
 
 You can turn off displaying relations on the workspace in the [[Navigator Tool Widget]] menu.
 
+<a id="HighlightRequirementRelations"></a>
+If you select one or more requirements on the workspace, all direct relations of the selected requirements will be highlighted:
+
+[[/ScreenShots/RequirementWithHighlightedRelations.png]]
+
 ###Requirement details
 
 You can view the details of a requirement in a separate [[Tab]] by:
