@@ -9,6 +9,7 @@ New features:
     1. [[Filter acceptance criteria|Acceptance-Criteria#wiki-FilterAcceptanceCriteria]] and [[Gherkin|Gherkin-Attachments-For-Acceptance-Criteria#wiki-FilterGherkinFiles]] attached to requirements
     2. Search for requirements in [[requirements tool widget]]
     3. Search for workspaces in [[workspaces tool widget]]
+* [[Tool widgets|Tool-Widget]] now have an explicit focus, indicated by a shadow. Also the workspace can have focus. Depending on what has focus, different [[hot-keys]] apply.
 
 * [[Assign multiple parents to a requirement|Requirement#wiki-MultipleParents]] - e.g. features can contribute to multiple higher level goals
 * [[Filter acceptance criteria|Acceptance-Criteria#wiki-FilterAcceptanceCriteria]] and [[Gherkin|Gherkin-Attachments-For-Acceptance-Criteria#wiki-FilterGherkinFiles]] attached to requirements - find details more quickly
