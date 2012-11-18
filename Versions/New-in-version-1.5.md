@@ -5,6 +5,7 @@ New features:
 
 * [[Secure server connection]] for communication over https between client-server and server-tfs.
 * [[Re-synchronize all existing requirements to work-items|Synchronization-Workitems#wiki-ReSyncWorkItems]]
+* [[High contrast display|Navigator-Tool-Widget#wiki-HighContrast]] for displaying on low contrast devices like a video beamer
 
 
 
