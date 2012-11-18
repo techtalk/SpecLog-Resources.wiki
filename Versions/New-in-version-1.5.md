@@ -1,4 +1,4 @@
-Version 1.5.57 , released on 18th of November 2012
+Version 1.5.58 , released on 19th of November 2012
 ***
 
 New features:
@@ -10,5 +10,5 @@ New features:
 * We have switched to the native .NET Lucene engine and improved performance of the search.
 * Link [[Gherkin statistics from a SpecRun server|Gherkin-stats-plugin]] (experimental)
 
-This version requires the server database schema to be upgraded. Please refer to the [[upgrading the server section|Upgrade-Installation]] for further details.
+This version requires the server database schema to be upgraded. Please refer to the [[upgrading the server section|Upgrade-Installation]] for further details.  
 Please note that you need to upgrade server and client: version 1.5 clients are NOT able to connect to version 1.4 servers and vice-versa.
