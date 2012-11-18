@@ -29,3 +29,17 @@ To configure the service:
 ### Enable synchronization for specific requirement types
 
 You need to enable synchronization for each individual requirement type using the `<SynchronisedTo/>` in the [[card template configuration of the repository|Customize-Card-Templates#wiki-Synchronization]].
+
+<a id="ReSyncWorkItems"></a>
+### Re-synchronize all existing requirements to work items
+
+SpecLog is only synchronizing requirements from the repository to the work item tracking system, when they are updated in SpecLog. If the associated work item exists already, it will be updated. Otherwise the workitem will be created.
+
+Additionally, you can force SpecLog to re-synchronize all existing repository requirements to the configured work item system.
+
+This can be useful when:
+
+* You already have a shared repository and configure work item synchronization after having added already some requirements.
+* You are [[publishing|publish-repository]] a [[stand-alone repository]] to a [[shared repository]] (where you can setup work item synchronization only after publishing).
+
+Select "Synchronize Requirements" from the plugin menu in the "Configure plugins" dialog of the repository (see screenshots above).

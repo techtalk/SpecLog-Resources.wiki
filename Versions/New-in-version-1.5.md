@@ -4,7 +4,8 @@ Version 1.5.57 , released on 18th of November 2012
 New features:
 
 * [[Secure server connection]] for communication over https between client-server and server-tfs.
-* 
+* [[Re-synchronize all existing requirements to work-items|Synchronization-Workitems#wiki-ReSyncWorkItems]]
+
 
 
 This version requires the server database schema to be upgraded. Please refer to the [[upgrading the server section|Upgrade-Installation]] for further details.
