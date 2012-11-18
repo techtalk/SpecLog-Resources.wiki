@@ -6,8 +6,7 @@ New features:
 * [[Secure server connection]] for communication over https between client-server and server-tfs.
 * [[Re-synchronize all existing requirements to work-items|Synchronization-Workitems#wiki-ReSyncWorkItems]]
 * [[High contrast display|Navigator-Tool-Widget#wiki-HighContrast]] for displaying on low contrast devices like a video beamer
-
-
+* Filtering for Gherkin tags is now possible in [[Gherkin attached to requirements.|Gherkin-Attachments-For-Acceptance-Criteria#wiki-FilterGherkinFiles]].
 
 This version requires the server database schema to be upgraded. Please refer to the [[upgrading the server section|Upgrade-Installation]] for further details.
 Please note that you need to upgrade server and client: version 1.5 clients are NOT able to connect to version 1.4 servers and vice-versa.
