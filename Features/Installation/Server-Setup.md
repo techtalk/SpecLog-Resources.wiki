@@ -49,6 +49,11 @@ To allow running the server without administrator permissions, run the following
 `> netsh http add urlacl url=http://+:4242/ user=%USERDOMAIN%\%USERNAME%`
 
 
+###Configuring the server for using https (secure transport protocol)
+
+You can enable a [[secure server connection]] using https for communication between client and server.
+
+
 ###Resetting the admin server token
 
 To [[manage users on the server|Server-Access-Management]], an administrator user token is required (`admin.sltoken`). The first admin user is created when the server database is initialized. If you lose this token, you can re-create a new admin user and token using the [[SpecLog ServerManager]], provided that you have access to the server database:  
