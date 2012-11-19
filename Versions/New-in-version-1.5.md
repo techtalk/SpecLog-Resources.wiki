@@ -11,4 +11,8 @@ New features:
 * Link [[Gherkin statistics from a SpecRun server|Gherkin-stats-plugin]] (experimental)
 
 This version requires the server database schema to be upgraded. Please refer to the [[upgrading the server section|Upgrade-Installation]] for further details.  
-Please note that you need to upgrade server and client: version 1.5 clients are NOT able to connect to version 1.4 servers and vice-versa.
+Please note that you need to upgrade server and client: version 1.5 clients are NOT able to connect to version 1.4 servers and vice-versa.  
+
+**Configuration files changed**: the configuration files of the server have been restructured with this release.
+If you want to migrate configurations from previous server releases, please review the structure of the new config files.
+Specifically the file `service.entlib.config` needs to updated according to the new structure. Other config file structures are backwards compatible with previous releases.
