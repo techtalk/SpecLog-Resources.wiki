@@ -1,4 +1,5 @@
 Version 1.5.58 , released on 19th of November 2012
+Version 1.5.1000 , released on 3rd of January 2013 (bugfixes for TFS integration)
 ***
 
 New features:
