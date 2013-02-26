@@ -2,7 +2,7 @@
 
 # SpecLog documentation
 
-[[New in version 1.5]]  
+[[New in version 1.6]]  
 [[Installation and Configuration]]
 
 To download the latest SpecLog release, visit [[http://www.speclog.net/download]]
