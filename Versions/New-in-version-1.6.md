@@ -7,6 +7,8 @@ New features:
 * [[Cloned Repositories|Clone-Repository]] can be [[re-published as new repositories|Publish-Repository]] on the server again.
 * Editor for [[configuring card-templates|customize-card-templates]].
 * [[High contrast mode|Navigator-Tool-Widget#wiki-HighContrast]] and acceptance criteria font size ([[/ScreenShots/AcceptanceCriteriaResizeIcon.png|alt=Acceptance criteria resize icon]]) is now kept, even when the client restarts (saved in repository file).
+* Several bug fixes related to TFS synchronization.
+* Bug fixes related for export workspace to XPS ([[/ScreenShots/MainMenuExportWorkspaceToXps.png]])
 
 
 **Database schema changed:**
