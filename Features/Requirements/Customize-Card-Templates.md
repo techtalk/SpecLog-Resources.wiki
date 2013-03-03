@@ -4,10 +4,15 @@ Select "Edit Card Templates" from the [[New Requirement Tool Widget]] or "Card T
 
 [[/ScreenShots/EditCardTemplates.png]]
 
+Card templates are described in an XML file, that can be either modified directly, or through the card template editor.
+
+To view or edit the Xml directly, switch to the "XML editor" tab:
+
+[[/ScreenShots/EditCardTemplatesXml.png]]
 
 ### Requirement Type
 
-The card templates are described in an XML file, where you can define a `<CardTemplate/>` element for each requirement type you want to support in your repository:
+Requirement types are defined with a `<CardTemplate/>` element:
 
 * `ID`: must be unique, if you remove a card template id with existing requirements in the repository, their type will be reset to the first requirement type defined
 * `Name`: must be unique, used for displaying the name of the requirement type in various places and referring to the type in import/export
