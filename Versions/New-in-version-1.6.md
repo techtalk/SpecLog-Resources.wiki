@@ -3,6 +3,7 @@ Version 1.6.8 , released on 27th of February 2013
 
 New features:
 
+* Improved support for creating [[Story Maps|Story-Map]]
 * [[Cloned Repositories|Clone-Repository]] can be [[re-published as new repositories|Publish-Repository]] on the server again.
 
 
