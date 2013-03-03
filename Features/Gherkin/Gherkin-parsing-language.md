@@ -1,4 +1,4 @@
-SpecLog determines the default parsing language for linked Gherkin files from the configured [[Repository Language]]. You should set the repository language to the default language fitting for your Gherkin files.
+SpecLog determines the default parsing language for linked Gherkin files from the configured [[repository language|Repository-Settings]]. You should set the repository language to the default language fitting for your Gherkin files.
 
 The configured locale of the repository will be also used to determine the Gherkin variant used when [exporting requirements to Gherkin](Exporting requirements to Gherkin).
 
