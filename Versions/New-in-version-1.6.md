@@ -1,4 +1,4 @@
-Version 1.6.8 , released on 27th of February 2013
+Version 1.6.11 , released on 4th of March 2013
 ***
 
 New features:
@@ -16,8 +16,15 @@ This release requires the server database schema to be upgraded. Please refer to
 Please note that you need to upgrade server and client: version 1.6 clients are NOT able to connect to version 1.5 servers and vice-versa.  
 
 **Configuration files changed**:
-The configuration files of the server have been restructured with this release.
-If you want to migrate configurations from previous server releases, please review the structure of the new config files.
+The configuration files have been restructured with this release.
+To migrate from previous server releases, please discard your old config files, and insert your settings into the new config files
+installed with this release:
+
+* `SpecLog.Server.exe.config`: [[Server database connection string|Server-Setup#wiki-ServerServiceDBConnection]]
+* `SpecLog.Server.exe.config`: [[Server service port and SSL settings|Server-Setup#wiki-ServerServiceSettings]]
+* `SpecLog.UserManager.exe.config`: set the `SpeclogServerUrl` key with the speclog server service URL and port
+* `SpecLog.AccessManager.exe.config`: set the `SpeclogServerUrl` key with the speclog server service URL and port
+* `SpecLog.ServerManager.exe.config`: no settings have to be configured in this file anymore
 
 **Upgrading from older releases than v1.5**: 
 Please review all release notes from [[previous releases|Previous-Versions]]!

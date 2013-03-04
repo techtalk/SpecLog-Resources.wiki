@@ -16,32 +16,49 @@ To setup a SpecLog server, you need to initialize the server database and config
 	- initialize the SpecLog server database with the command line, e.g.:  
     `>SpecLog.ServerManager.exe initialize http://myserver:4242 /connection:"Data Source=MyServer;Initial Catalog=SpecLog;Integrated Security=True"`  
     (use `>SpecLog.ServerManager.exe help initialize` for a detailed description of the parameters)  
+  - the URL used for initializing the server database (e.g. http://myserver:4242) is the default URL that will be used for clients when trying to authenticate with this server
   - backup the `admin.sltoken` file generated at this step. It is required for [[managing users on the server with SpecLog.UserManager.exe|Server-Access-Management]]
 
+<a id="ServerServiceDBConnection"></a>
 3. Set the database connection string in the `SpecLog.Server.exe.config` file, e.g.:
 
            <connectionStrings>
                       <add name="database" connectionString="Data Source=MyServer;Initial Catalog=SpecLog;Integrated Security=True" />
            </connectionStrings>
 
-4. The default logging on the server is configured to log events to `%LOCALAPPDATA%\SpecLog\syncservice.log`. If you want to change this (e.g. to use EventLog or to send e-mails) edit the `service.entlib.config` file in the server folder.
+<a id="ServerServiceSettings"></a>
+4. Configure the desired service connection settings for the SpecLog server service in the `<appSettings/>` element of the `SpecLog.Server.exe.config` file:
 
-5. Test the server installation by running the server service from the console:  
+           <appSettings>
+                      <add key="ServiceUrlPort"  value="4242" />   <!-- Optional: the port on which SpecLog services communicate; default: 4242 -->
+                      <add key="SecureUrlSchema" value="false" />  <!-- Optional: whether services use transport level security (SSL); default: false -->
+                      <add key="ReducedSecurity" value="false" />  <!-- Optional: whether request and response urls have to match; default: false -->
+                      <!-- Optional: the folder for plugin repositories; default: <CommonApplicationData>\TechTalk\SpecLog -->
+                      <!-- <add key="PluginRepositoryFolder" value="C:\ProgramData\TechTalk\SpecLog" /> -->
+           </appSettings>
+
+5. Refer to [[Secure-Server-Connection]] if you want run the server using SSL/https.
+
+6. Configure the `SpeclogServerUrl` key in the files: `SpecLog.UserManager.exe.config` and `SpecLog.AccessManager.exe.config` according to the `ServiceUrlPort` configured in step 4 and the service URL configured in step 2.
+
+7. The default logging on the server is configured to log events to `%LOCALAPPDATA%\SpecLog\syncservice.log`. If you want to change this (e.g. to use EventLog or to send e-mails) edit the `service.entlib.config` file in the server folder.
+
+8. Test the server installation by running the server service from the console:  
    `>SpecLog.Server.exe /console`
 
-6. Install the SpecLog service component as windows service. The service will be configured by default to run as "Network Service".
+9. Install the SpecLog service component as windows service. The service will be configured by default to run as "Network Service".
 	- Open a command prompt (as administrator)
 	- Change directory to the SpecLog server folder (e.g.: `C:\Program Files\TechTalk\SpecLog\Server`
 	- Run the following command:  
 	  `> %SystemRoot%\Microsoft.NET\Framework\v4.0.30319\InstallUtil.exe SpecLog.Server.exe`
 
-7. Review service credentials and start the installed service ("TechTalk SpecLog") from windows service manager.
+10. Review service credentials and start the installed service ("TechTalk SpecLog") from windows service manager.
 	- The service user account has to have sufficient permissions to open a TCP port.
 	- Depending on the database authentication settings, you might also need to adjust permissions of the service user account for the database.
 	- You can also start the service from a command prompt:  
 	  `> net start SpecLog`
 
-8. After evaluation: [[install server license key or use per-user licensing|Licensing-And-Evaluation]].
+11. After evaluation: [[install server license key or use per-user licensing|Licensing-And-Evaluation]].
 
 ###Running the server without administrative permissions
 

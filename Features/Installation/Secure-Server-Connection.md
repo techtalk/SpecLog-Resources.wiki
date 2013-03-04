@@ -57,71 +57,16 @@ If there are any existing http reservations for the port, you have to delete the
 #### Step 4: Enable transport level security in SpecLog.Server.exe.config
 The `SpecLog.Server.exe.config` file has to be modified to enable transport level security over http (https).
  
-In the `<services/>` element, you need to comment out all existing `<service/>` elements, that bind to the `basicHttpBinding`:
+In the `<appSettings/>` element, you need to set `SecureUrlSchema` to `true`:
 
 
-         <!-- Disable these services for https transport (don't forget to enable the https transport below) -->
-         <service name="TechTalk.SpecLog.Server.Services.SynchronizationService">
-            <endpoint address="http://localhost:4242/SynchronizationService" binding="basicHttpBinding"
-                      bindingConfiguration="BasicHttpBinding_ISynchronizationService"
-                      contract="TechTalk.SpecLog.Server.Services.ISynchronizationService" />
-        </service>
-        <service name="TechTalk.SpecLog.Server.Services.RepositoryManagementService">
-            <endpoint address="http://localhost:4242/RepositoryManagementService" binding="basicHttpBinding"
-                      bindingConfiguration="BasicHttpBinding_IRepositoryManagementService"
-                      contract="TechTalk.SpecLog.Server.Services.IRepositoryManagementService" />
-        </service>
-        <service name="TechTalk.SpecLog.Server.Services.PluginConfigurationService">
-            <endpoint address="http://localhost:4242/PluginConfigurationService" binding="basicHttpBinding"
-                      bindingConfiguration="BasicHttpBinding_IPluginConfigurationService"
-                      contract="TechTalk.SpecLog.Server.Services.IPluginConfigurationService" />
-        </service>
-        <service name="TechTalk.SpecLog.Server.Services.UserManagementService">
-            <endpoint address="http://localhost:4242/UserManagementService" binding="basicHttpBinding"
-                      bindingConfiguration="BasicHttpBinding_IUserManagementService"
-                      contract="TechTalk.SpecLog.Server.Services.IUserManagementService" />
-        </service>
-        <service name="TechTalk.SpecLog.Server.Services.AccessManagementService">
-            <endpoint address="http://localhost:4242/AccessManagementService" binding="basicHttpBinding"
-                      bindingConfiguration="BasicHttpBinding_IAccessManagementService"
-                      contract="TechTalk.SpecLog.Server.Services.IAccessManagementService" />
-        </service>
-
- 
-Instead you need to enable all existing `<service/>` elements, that bind to the `wsHttpBinding`:
-
- 
-        <!-- Enable these services for https transport (don't forget to disable the http transport above) -->
-        <service name="TechTalk.SpecLog.Server.Services.SynchronizationService">
-            <endpoint address="https://localhost:4242/SynchronizationService" binding="wsHttpBinding"
-                      bindingConfiguration="WSHttpBinding_ISynchronizationService"
-                      contract="TechTalk.SpecLog.Server.Services.ISynchronizationService" />
-        </service>
-        <service name="TechTalk.SpecLog.Server.Services.RepositoryManagementService">
-            <endpoint address="https://localhost:4242/RepositoryManagementService" binding="wsHttpBinding"
-                      bindingConfiguration="WSHttpBinding_IRepositoryManagementService"
-                      contract="TechTalk.SpecLog.Server.Services.IRepositoryManagementService" />
-        </service>
-        <service name="TechTalk.SpecLog.Server.Services.PluginConfigurationService">
-            <endpoint address="https://localhost:4242/PluginConfigurationService" binding="wsHttpBinding"
-                      bindingConfiguration="WSHttpBinding_IPluginConfigurationService"
-                      contract="TechTalk.SpecLog.Server.Services.IPluginConfigurationService" />
-        </service>
-        <service name="TechTalk.SpecLog.Server.Services.UserManagementService">
-            <endpoint address="https://localhost:4242/UserManagementService" binding="wsHttpBinding"
-                      bindingConfiguration="WSHttpBinding_IUserManagementService"
-                      contract="TechTalk.SpecLog.Server.Services.IUserManagementService" />
-        </service>
-        <service name="TechTalk.SpecLog.Server.Services.AccessManagementService">
-            <endpoint address="https://localhost:4242/AccessManagementService" binding="wsHttpBinding"
-                      bindingConfiguration="WSHttpBinding_IAccessManagementService"
-                      contract="TechTalk.SpecLog.Server.Services.IAccessManagementService" />
-        </service>
-            
-If you are migrating from a previous SpecLog server version, you need to migrate your existing `SpecLog.Server.exe.config` settings to the new configuration file:
-
-* the database connection string contained in the `<connectionStrings>` elements
-* the port number in the `<service>` elements, if you are not using port 4242 (configured by default).
+           <appSettings>
+                      <add key="ServiceUrlPort"  value="4242" />   <!-- Optional: the port on which SpecLog services communicate; default: 4242 -->
+                      <add key="SecureUrlSchema" value="true" />  <!-- Optional: whether services use transport level security (SSL); default: false -->
+                      <add key="ReducedSecurity" value="false" />  <!-- Optional: whether request and response urls have to match; default: false -->
+                      <!-- Optional: the folder for plugin repositories; default: <CommonApplicationData>\TechTalk\SpecLog -->
+                      <!-- <add key="PluginRepositoryFolder" value="C:\ProgramData\TechTalk\SpecLog" /> -->
+           </appSettings>
 
 
 #### Step 5: Enable transport level security for Server Access und Repository Access management client
@@ -132,5 +77,5 @@ Don't forget to also update the connection string for any server access and repo
 
           <appSettings>
               <!-- change the prefix from "http" to "https" to connect with SSL -->
-              <add key="SpeclogServerUrl" value="http://localhost:4242"/>
+              <add key="SpeclogServerUrl" value="https://localhost:4242"/>
           </appSettings>
