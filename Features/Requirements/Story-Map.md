@@ -1,5 +1,10 @@
 SpecLog is specifically supporting story mapping as a technique to structure and evolve the product backlog.
 
+[[/ScreenShots/PhotoStoryMapCollaboration.jpg]]
+
+Story Mapping is a highly collaborative technique, that is best carried out through direct human interaction.
+SpecLog can support conserving Story Maps electronically and linking them into the Application Lifecycle Process.
+
 ### Pre defined requirement templates
 The [[pre-defined card templates|Customize-Card-Templates]] are reflecting the structure of story mapping:
 
