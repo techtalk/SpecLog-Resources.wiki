@@ -1,3 +1,4 @@
+Version 1.6.22, released on 12th of March 2013  
 Version 1.6.19, released on 7th of March 2013  
 Version 1.6.15, released on 6th of March 2013  
 Version 1.6.11, released on 4th of March 2013
