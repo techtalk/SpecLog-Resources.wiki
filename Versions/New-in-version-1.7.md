@@ -8,6 +8,13 @@ New features:
 * Improvements in [[moving and copying requirement cards across workspaces (cut/copy/paste/move)|Requirement#wiki-CopyPaste]]: support cut to clipboard (Ctrl-X), drag-drop to other open workspace tab
 * SpecLog Server [[users can now be disabled and enabled|Server-Access-Management#wiki-UpdateEnableDisable]] with `SpecLog.UserManager update`, so that users do not have to be deleted in order to block their access to the server.
 * Improved support for [[updating server URL in existing user token files|User-Token-File#wiki-UpdateServerUrl]]
+* [[Excel import|Excel-ImportExport#wiki-Import]]: more flexible input format, bug fixes
+
+Bugfixes:
+
+* minimum application window size is now 800x600, dialog window sizes adjusted accordingly
+* fix regarding refreshing the search result in requirement tool widget, after changes to repository occured
+* fix regarding refreshing the cards highlighted on the workspace according to requirement tool widget search, after changes to repository occured
 
 
 

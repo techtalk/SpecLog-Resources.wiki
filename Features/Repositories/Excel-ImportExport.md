@@ -21,6 +21,8 @@ You can select, which requirements should be exported into the Excel document:
 * Active list: exports all requirements of the search list displayed in the current tab (only available if the currently displayed tab is a [[Search List]])
 * Search result: exports all requirements that are currently displayed in the [[Requirements Tool Widget]]
 
+
+<a id="Import"></a>
 ###Import from Excel
 
 Requirements from Excel can be imported into an existing (empty) repository.
@@ -36,6 +38,8 @@ The import format is according to the Excel export format. SpecLog tries to matc
 
 When importing, the following rules are applied:
 
+* A requirement has to have at least a `Type` or an `ID` value specified. All other values are optional.
+* The import worksheet has to have at least a `Type` or an `ID` column. All other columns are optional.
 * Requirements with missing or duplicate Ids will get a new Id assigned. You cannot overwrite (update) existing requirements with an import.
 * Requirements of a type not specified in the repository will be assigned the default requirement type of the repository. See also [[Customize-Card-Templates]]
 * Workspaces already existing in the repository will be renamed: the import does not add requirements to workspaces already existing in the repository. To merge imported workspaces with existing workspaces, first import the workspace and then copy/paste the requirements into one workspace.
