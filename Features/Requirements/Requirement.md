@@ -31,10 +31,18 @@ You can remove a requirement from a workspace through the menu on the card, or y
 ###Selecting requirements on a workspace
 You can select multiple requirements on a workspace through individually clicking them while holding _Shift_ or _Ctrl_. You can also drag a rectangle while holding _Shift_ or _Control_ with the mouse to select multiple requirements at once on the workspace.
 
-###<a id="CopyPaste"></a>Copy pasting requirements
-You can copy the selected group of requirements to the clipboard using *Ctrl-C* and paste them on the same or another workspace using *Ctrl-V*.
+###<a id="CopyPaste"></a>Moving requirements between different workspaces (move, cut/copy/paste)
+You can copy the selected group of requirements to the clipboard using *Ctrl-C* and paste them on the same or another workspace using *Ctrl-V*.  
+You can cut the selected group of requirements to the clipboard using *Ctrl-X*.  
 
-You can also paste the group of requirements into an Excel sheet (without their acceptance criteria) - or copy requirements from an Excel sheet with the same format.
+You can also drag a group of requirements from a workspace, and drop them on the tab of another opened workspace, to move the cards there. When you press *Ctrl* while dropping, the cards will be copied to the other workspace.
+
+
+###Copying requirements to Excel
+
+You can paste a group of requirements that have been copied from the workspace to the clipboard (using *Ctrl-C* or *Ctrl-X*), into an Excel sheet (without their acceptance criteria).
+
+You can also export requirements to [[Excel|Excel-ImportExport]] and [[Word|Word-Export]].
 
 
 ###Deleting requirements, changing Id and Type
