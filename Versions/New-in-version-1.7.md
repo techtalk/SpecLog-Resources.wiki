@@ -3,9 +3,10 @@ Version 1.7.27, released on 26th of April 2013
 
 New features:
 
-* Improved [[performance for synchronizing shared repositories|Shared-Repository#wiki-SynchronizationPerformance]]: command batching and server-side snapshot caching reducing initial repository download time as well as synchronizing changes since last session with the server
+* Improved [[performance for synchronizing shared repositories|Shared-Repository#wiki-SynchronizationPerformance]]: initial and sub-sequent synchronization from server is now much faster
 * Search for [[requirements within a specified estimate range|Query-Expressions#wiki-Estimates]] in [[Requirements-Tool-Widget]] and [[Search-List]].
 * Improvements in [[moving and copying requirement cards across workspaces (cut/copy/paste/move)|Requirement#wiki-CopyPaste]]: support cut to clipboard (Ctrl-X), drag-drop to other open workspace tab
+* SpecLog Server [[users can now be disabled and enabled|Server-Access-Management#wiki-UpdateEnableDisable]] with `SpecLog.UserManager update`, so that users do not have to be deleted in order to block their access to the server.
 
 
 

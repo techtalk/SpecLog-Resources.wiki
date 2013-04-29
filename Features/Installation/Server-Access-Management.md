@@ -48,6 +48,20 @@ To see further options use:
 `>SpecLog.UserManager.exe help create`
 
 
+<a id="UpdateEnableDisable"></a>
+###Enabling/disabling and updating users on the server
+
+Users are identified by their registered Email address.
+
+You can disable existing users to prevent them accessing the server and any repository they previously had access to, without changing their individual permissions on the server, by updating their status to `disabled`:  
+`>SpecLog.UserManager.exe update user@acme.com /status:disabled`  
+
+Updating the status back to `enabled` will restore server access for the user.  
+
+For more information about enabling/disabling users and updating their individual properties, see:  
+`>SpecLog.UserManager.exe help update`  
+
+
 ###Further user management options
 
 To learn more about further user management functionality, use:  
