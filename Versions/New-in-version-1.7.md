@@ -7,6 +7,7 @@ New features:
 * Search for [[requirements within a specified estimate range|Query-Expressions#wiki-Estimates]] in [[Requirements-Tool-Widget]] and [[Search-List]].
 * Improvements in [[moving and copying requirement cards across workspaces (cut/copy/paste/move)|Requirement#wiki-CopyPaste]]: support cut to clipboard (Ctrl-X), drag-drop to other open workspace tab
 * SpecLog Server [[users can now be disabled and enabled|Server-Access-Management#wiki-UpdateEnableDisable]] with `SpecLog.UserManager update`, so that users do not have to be deleted in order to block their access to the server.
+* Improved support for [[updating server URL in existing user token files|User-Token-File#wiki-UpdateServerUrl]]
 
 
 
