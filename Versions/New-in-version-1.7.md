@@ -1,4 +1,4 @@
-Version 1.7.27, released on 26th of April 2013
+Version 1.7.27, released on 30th of April 2013
 ***
 
 New features:
@@ -12,6 +12,10 @@ New features:
 
 Bugfixes:
 
+This release contains many bugfixes related to client/server synchronization and TFS synchronization. We strongly recommend updating from previous releases as soon as possible.
+
+* fixes regarding "System.Data.SQLite.SQLiteException: Attempt to write a read-only database" on the client and the server
+* fixes regarding "Timeout waiting for UpdateBarrier" errors and warnings on the server
 * minimum application window size is now 800x600, dialog window sizes adjusted accordingly
 * fix regarding refreshing the search result in requirement tool widget, after changes to repository occured
 * fix regarding refreshing the cards highlighted on the workspace according to requirement tool widget search, after changes to repository occured
