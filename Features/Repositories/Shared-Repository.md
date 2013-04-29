@@ -20,7 +20,26 @@ The status of the synchronization is indicated in the lower right corner of the 
 
 You can explicitly disable and re-enable synchronization by clicking on the synchronization indicator: [[/ScreenShots/SynchronizationStatusNotConnected.png|alt=Synchronization status]]
 
-When the client opens a repository file connecting to a shared repository, it will always attempt to reconnect to the server, regardless of whether the synchronization had been disabled before.
+When the client re-opens a repository file connecting to a shared repository, it will always attempt to reconnect to the server again, regardless of whether the synchronization had been disabled before, or not.
+
+<a id="SynchronizationPerformance"></a>
+###Tuning client synchronization performance
+
+When reopening a previously saved repository file, the client will just need to download commands since the last session with the server. In contrast, [[connecting to the shared repository|Connect to shared Repository]] will always download from scratch the whole repository data again from the server.
+
+Therefore, to continue work on a shared repository, the locally saved repository file should be opened on the client, instead of re-connecting to the server again from scratch.
+
+Since [[Version 1.7|New in version 1.7]] SpecLog provides additional optimizations for improving synchronization performance between client and server:
+
+1. The server regularly generates a snapshot of the repository that is used for initializing clients from scratch.
+2. The client can request batches of commands to be downloaded from the server. The default batch size is 100, and can be overridden in the `SpecLog.exe.config` file of the client,
+using the `CommandBatchSize` setting:
+
+
+           <appSettings>
+                      <add key="CommandBatchSize" value="100"/>              <!-- optional; integer, default: 100   -->
+           </appSettings>
+
 
 ###Managing permissions to shared repositories
 
