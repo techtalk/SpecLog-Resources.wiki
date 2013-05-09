@@ -28,8 +28,8 @@ The following hot-keys are recognized, when the current tab is a [[requirement]]
 <tr><td>Ctrl-F4</td><td>Close current requirement detail</td></tr>
 <tr><td>Ctrl-Tab</td><td>Cycle to next tab</td></tr>
 <tr><td>Shift-Ctrl-Tab</td><td>Cycle to previous tab</td></tr>
-<tr><td>Ctr-F</td><td>Filter acceptance criteria and Gherkin</td></tr>
-<tr><td>Ctr-N</td><td>Add new acceptance criterion</td></tr>
+<tr><td>Ctrl-F</td><td>Filter acceptance criteria and Gherkin</td></tr>
+<tr><td>Ctrl-N</td><td>Add new acceptance criterion</td></tr>
 </table>
 
 ###Requirements Tool Widget
