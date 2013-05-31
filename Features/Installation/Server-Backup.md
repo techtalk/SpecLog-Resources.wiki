@@ -25,4 +25,4 @@ The server can be restored using the following steps:
 1. Restore the server binary folder with the configuration files and the server admin token file
 2. Restore the SQL server database of the SpecLog server instance
 3. Re-initialize the temporary state of the server calling: `SpecLog.ServerManager update` from the server bin directory. This will re-create the temporary snapshot files for the server and the plug-ins enabled on the server.
-
+4. Clients should discard their local repository files after a restore, that were connected to the server, and download a fresh snapshot from the server using the "[[Connect to shared repository]]"Shared-Repository command.
