@@ -114,3 +114,7 @@ Extended logging can be configured in `syncservice.entlib.config` for troublesho
             </errors>
 
 Don't forget to disable extend logging when finishing analysis!
+
+
+###Server backup and restore
+Don't  forget to configure a regular [[Server-Backup]]

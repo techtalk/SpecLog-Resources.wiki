@@ -6,6 +6,7 @@ To install a server for hosting shared repositories:
 * [[Configure access to the server for the clients|Server-Access-Management]]
 * [[Configure per-repository access for the clients|Repository-Access-Management]]
 * Decide for [[per-user or per-server licensing after the evaluation period|Licensing-And-Evaluation]]
+* Don't  forget to configure a regular [[Server-Backup]]
 
 Optionally you can also configure for shared repositories:  
 
