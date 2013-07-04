@@ -38,13 +38,12 @@ When a client connects to a server, the client has to present a matching user to
 
 The client matches the server address specified in the connection dialog to the `ServerUrl` property stored in the installed user token files.  
 
-The initial value of the `serverUrl` property is taken from the user token file of the administrator (e.g. `admin.sltoken`), who is executing [[SpecLog.UserManager.exe|Server-Access-Management]] to generate the new user token.
+The initial value of the `serverUrl` property is initialized from the `SpeclogServerUrl` key configured in the `<appSettings/>` of `SpecLog.UserManager.exe.config`, 
+when the user token is created with [[SpecLog.UserManager.exe|Server-Access-Management]].
 
 When the server URL changes, the clients need to update the `ServerUrl` property in their installed user token files. This can be done by manually editing the user token file with a text editor.  
 
-To have the new URL also used when generating further user tokens on the server, the administrator needs to update his own user token (e.g. `admin.sltoken`) accordingly. Also, if the administrator
-accesses the server through a different URL (e.g. `localhost`) as the users (e.g. `speclog.acme.org`), the generated user token files will contain this wrong URL and need to be updated manually. It is therefore
-recommended that the administrator accesses the SpecLog server through the same URL as the regular users.  
+To have the new URL also used when generating further user tokens on the server, the administrator needs to also update `SpecLog.UserManager.exe.config`.
 
 The SpecLog server also stores each generated user access token in the server database. You can update the `serverUrl` property of existing user access tokens stored in the server database with
 the `>SpecLog.ServerManager.exe rebase` command. However, this is only relevant when you extract an existing user token file from the server again, so that it already contains the

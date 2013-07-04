@@ -34,6 +34,9 @@ Whether you generate the user token file on the client or the server depends on 
 
 ###Creating users on the server
 
+* IMPORTANT: before using `SpecLog.UserManager.exe`, please update the `SpeclogServerUrl` key that is configured in the `<appSettings/>` of `SpecLog.UserManager.exe.config` to the correct server URL. This URL
+will be also written to the user token files, and should be the same URL that users are specifying to connect to the server.
+
 * When the user token file has been generated on the client, you can create a new user on the server and register the generated token file on the server for that user:  
 `>SpecLog.UserManager.exe register myEmail@email.com MyFirstname MyLastname myToken.sltoken`  
 You can also use this command to re-register a previously server generated user token file that has been deleted from the server.
