@@ -22,9 +22,16 @@ A workspace can be opened in a [[Tab]]. You can open multiple workspaces  in mul
 
 Requirements are displayed on a workspace with cards. To arrange cards on a workspace, you can either drag existing requirements from the [[Requirements Tool Widget]] or create new requirements with the [[New Requirement Tool Widget]].
 
-### Mapping requirements (story maps, impact maps)
+<a id="Mapping"></a>
+### Mapping requirements on a workspace (story maps, impact maps)
 
-To create a story map or impact map, you have to create a workspace and [[map requirements on the workspace|Requirement#wiki-MappingOnWorkspaces]].
+To create a [[story-map]] or impact map, you have to create a workspace and [[map requirements on the workspace|Requirement#wiki-MappingOnWorkspaces]].
+
+The number of requirements mapped on a workspace and their estimate sum is displayed at the top of the workspace.
+The workspace also indicates, how many requirements are selected on the workspace.
+You can select requirements by Ctrl-clicking them, or dragging a rectangle on the workspace while holding the Ctrl key.
+
+[[/ScreenShots/StoryMapOnWorkspaceWithSelection.png]]
 
 ### Managing large maps
 
