@@ -3,7 +3,7 @@ Version 1.8.103, released on 23rd of July 2013
 
 New features:
 
-* Export requirements to searchable HTML (US557, US570, US575, US559, US584)
+* [[Export requirements to a searchable HTML document|Html-Export]]
 * Show total number and number of found requirements with estimate sum on workspace, in requirements tool widget and in search list (US548, US54, US331)
 * See actual user in TFS who modified requirement in SpecLog (Impersonation for TFS synchronization) (US564)
 * Search with leading wild card is now possible (US569)
