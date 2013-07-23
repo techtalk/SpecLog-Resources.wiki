@@ -24,6 +24,7 @@ Bugfixes
 * Search filter in requirements tool widget is preserved when switching tabs
 * Formatting of acceptance criteria was broken when copying them to another requirement
 * Card prefix was not kept when adding a new requirement template
+* Requirements with parents of another type were displayed as root in refinement tree of requirements tool widget
 * Various other usability fixes
 
 **Database schema changed:**
