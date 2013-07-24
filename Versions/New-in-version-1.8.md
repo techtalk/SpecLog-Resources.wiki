@@ -1,15 +1,15 @@
-Version 1.8.103, released on 23rd of July 2013
+Version 1.8.109, released on 24th of July 2013
 ***
 
 New features:
 
 * [[Export requirements to a searchable HTML document|Html-Export]]
 * Show total number and number of found requirements with estimate sum on [[workspace|workspace#wiki-Mapping]], in [[requirements tool widget|Requirements-Tool-Widget#wiki-Filtering]] and in [[search list]]
-* See actual user in TFS who modified requirement in SpecLog (Impersonation for TFS synchronization) (US564)
-* Search with leading wild card is now possible (US569)
-* Performance improvements for server command history (US573)
-* Updates to the same requirement or acceptance criterion are merged to the same TFS command (US541)
-* Warning when opening a client with a shared repository (US562)
+* See actual user in TFS who modified requirement in SpecLog (Impersonation for TFS synchronization)
+* Search with leading wild card is now possible
+* Performance improvements for server command history
+* Updates to the same requirement or acceptance criterion are merged to the same TFS command
+* Warning when opening a client with a shared repository
 * Links to requirements in Word Export can now be navigated 
 * Different indicator for server connection error and synchronization error
 
