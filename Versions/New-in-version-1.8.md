@@ -6,7 +6,7 @@ New features:
 * [[Export requirements to a searchable HTML document|Html-Export]]
 * Synchronization with JIRA
 * Show total number and number of found requirements with estimate sum on [[workspace|workspace#wiki-Mapping]], in [[requirements tool widget|Requirements-Tool-Widget#wiki-Filtering]] and in [[search list]]
-* See actual user in TFS who modified requirement in SpecLog (Impersonation for TFS synchronization)
+* See actual user in TFS who modified requirement in SpecLog ([[Impersonation for TFS synchronization|Synchronization-Workitems-TFS#wiki-Impersonation]])
 * Search with leading wild card is now possible
 * Performance improvements for server command history
 * Updates to the same requirement or acceptance criterion are merged to the same TFS command
