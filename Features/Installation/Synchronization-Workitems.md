@@ -16,7 +16,7 @@ The work item tracking synchronization service is executed as a plug-in for the 
 The setup procedure for the service depends on the type of work item tracking system used:
 
 * [[Setup instructions for Microsoft Team Foundation Server|Synchronization-Workitems-TFS]]
-* Setup instructions for Atlassian JIRA
+* [[Setup instructions for Atlassian JIRA|Synchronization-Workitems-JIRA]]
 
 ### Enable synchronization for specific requirement types
 
@@ -43,7 +43,7 @@ Select "Synchronize Requirements" from the plugin menu in the "Configure plugins
 Workitem synchronization currently provides the following mechanims:
 
 * Forward synchronization from SpecLog to the work item tracking system: requirements (title, actor, goal, value, tags, acceptance criteria with attachments, estimates, parent/refinements and relations)
-* Backward synchronization from the work item tracking system to SpecLog: requirement estimates only
+* Backward synchronization from the work item tracking system to SpecLog: requirement estimates only in TFS, estimates and tags in JIRA  
 
 The plugin works like yet another SpecLog client that connects to the shared repository. Updates received from the server are forwarded to the configured work item tracking system as updates.
 The plugin might combine individual updates before forwarding them to work item tracking systems, in order to shorten the change history (this depends on the individual plugin implementation).

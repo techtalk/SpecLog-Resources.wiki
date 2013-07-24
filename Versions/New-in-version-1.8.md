@@ -4,7 +4,7 @@ Version 1.8.109, released on 24th of July 2013
 New features:
 
 * [[Export requirements to a searchable HTML document|Html-Export]]
-* Synchronization with JIRA
+* [[Synchronization with JIRA|Synchronization-Workitems-JIRA]]
 * Show total number and number of found requirements with estimate sum on [[workspace|workspace#wiki-Mapping]], in [[requirements tool widget|Requirements-Tool-Widget#wiki-Filtering]] and in [[search list]]
 * See actual user in TFS who modified requirement in SpecLog ([[Impersonation for TFS synchronization|Synchronization-Workitems-TFS#wiki-Impersonation]])
 * Search with leading wild card is now possible
