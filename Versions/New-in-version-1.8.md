@@ -30,7 +30,7 @@ Bugfixes
 
 **Database schema changed:**
 This release requires the server database schema to be upgraded. Please refer to the [[upgrading the server section|Upgrade-Installation]] for further details.  
-Please note that you need to upgrade server and client: version 1.7 clients are NOT able to connect to version 1.6   servers and vice-versa.  
+Please note that you need to upgrade server and client: version 1.8 clients are NOT able to connect to version 1.7   servers and vice-versa.  
 
 **Upgrading from older releases than v1.7**: 
 Please review all release notes from [[previous releases|Previous-Versions]]!
