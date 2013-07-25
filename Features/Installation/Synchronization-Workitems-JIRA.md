@@ -8,7 +8,9 @@ Note: that is a documentation stub that will be further refined.
 
 The following versions are currently supported by the SpecLog workitem synchronization:
 
-* Atlassian JIRA V5.2
+* Atlassian JIRA V5.2 or later
+
+The plugin uses the v2 rest API of JIRA for synchronization.
 
 Later versions might be supported already. The synchronization requires the following core fields in the template: __to be defined__
 
