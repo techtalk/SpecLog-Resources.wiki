@@ -1,4 +1,6 @@
-Version 1.8.109, released on 24th of July 2013
+Version 1.8.118, released on 9th of August 2013  
+Version 1.8.117, released on 5th of August 2013  
+Version 1.8.109, released on 24th of July 2013  
 ***
 
 New features:
@@ -13,8 +15,10 @@ New features:
 * Warning when opening a client with a shared repository
 * Links to requirements in Word Export can now be navigated 
 * Different indicator for server connection error and synchronization error
+* Plugin shows correct status when starting up
+* Warning when attachment or pasted image is larger than 1 MB
 
-Bugfixes
+Bugfixes and changes
 
 * Health monitoring and error resolution for SpecLog server plugins
 * Improvements in robustness of TFS synchronization plugin
@@ -27,6 +31,8 @@ Bugfixes
 * Card prefix was not kept when adding a new requirement template
 * Requirements with parents of another type were displayed as root in refinement tree of requirements tool widget
 * Various other usability fixes
+* Upgrade to SQLite v1.0.87.0
+* Fixed out of memory exception on initial indexing of requirements
 
 **Database schema changed:**
 This release requires the server database schema to be upgraded. Please refer to the [[upgrading the server section|Upgrade-Installation]] for further details.  
