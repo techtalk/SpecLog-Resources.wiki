@@ -13,9 +13,12 @@ To setup a SpecLog server, you need to initialize the server database and config
 	- Open a command prompt with administrator permissions
 	- Change directory to the SpecLog server folder, e.g.:  
 	  `>cd C:\Program Files\TechTalk\SpecLog\Server`  
-	- initialize the SpecLog server database with the command line, e.g.:  
-    `>SpecLog.ServerManager.exe initialize http://myserver:4242 /connection:"Data Source=MyServer;Initial Catalog=SpecLog;Integrated Security=True"`  
-    (use `>SpecLog.ServerManager.exe help initialize` for a detailed description of the parameters)  
+	- initialize the SpecLog server database with the command line, e.g.:
+	
+````>SpecLog.ServerManager.exe initialize http://myserver:4242 /connection:"Data Source=MyServer;Initial Catalog=SpecLog;Integrated Security=True"````
+
+  - use `>SpecLog.ServerManager.exe help initialize` for a detailed description of the parameters
+  - the `connection:` is specified with [a standard ASP.NET connection string for SQL Server](http://www.connectionstrings.com/sql-server/))  
   - the URL used for initializing the server database (e.g. http://myserver:4242) is the default URL that will be used for clients when trying to authenticate with this server
   - backup the `admin.sltoken` file generated at this step. It is required for [[managing users on the server with SpecLog.UserManager.exe|Server-Access-Management]]
 
