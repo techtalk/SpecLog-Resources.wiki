@@ -15,12 +15,11 @@ New features:
 * Warning when opening a client with a shared repository
 * Links to requirements in Word Export can now be navigated 
 * Different indicator for server connection error and synchronization error
-* Plugin shows correct status when starting up
 * Warning when attachment or pasted image is larger than 1 MB
 
 Bugfixes and changes
 
-* Health monitoring and error resolution for SpecLog server plugins
+* [[Health monitoring and error resolution for SpecLog server plugins|Plugin-Health-Monitoring]]
 * Improvements in robustness of TFS synchronization plugin
 * Maximum length for requirement fields is now enforced also in the UI
 * Repositories with "-" in the name can now be managed with SpecLog.AccessManager
