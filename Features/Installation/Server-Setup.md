@@ -3,7 +3,7 @@ To setup a SpecLog server, you need to initialize the server database and config
 ###Prerequisites
 
 - .NET 4.0 runtime installed on the server machine
-- Microsoft SQL Server 2008 accessible from the server machine for hosting repositories
+- Microsoft SQL Server 2008 (or later, any edition) accessible from the server machine for hosting repositories
 
 ###Setup steps
 
@@ -15,18 +15,25 @@ To setup a SpecLog server, you need to initialize the server database and config
 	  `>cd C:\Program Files\TechTalk\SpecLog\Server`  
 	- initialize the SpecLog server database with the command line, e.g.:
 	
-````>SpecLog.ServerManager.exe initialize http://myserver:4242 /connection:"Data Source=MyServer;Initial Catalog=SpecLog;Integrated Security=True"````
+````>SpecLog.ServerManager.exe initialize http://myserver:4242 /connection:"Data Source=MyServer;Database=SpecLog;Trusted_Connection=True"````
 
-  - use `>SpecLog.ServerManager.exe help initialize` for a detailed description of the parameters
-  - the `connection:` is specified with [a standard ASP.NET connection string for SQL Server](http://www.connectionstrings.com/sql-server/))  
-  - the URL used for initializing the server database (e.g. http://myserver:4242) is the default URL that will be used for clients when trying to authenticate with this server
-  - backup the `admin.sltoken` file generated at this step. It is required for [[managing users on the server with SpecLog.UserManager.exe|Server-Access-Management]]
+  - The first parameter is the URL of the SpecLog server service (e.g http://mySpecLogServerUrl:4242) that is written to the `admin.sltoken` file that is generated when initializing the server database.
+  The SpecLog server service URL is configured in step 4. 
+  If you change the server URL later, you can update the generated `admin.sltoken` file manually.
+  - The second parameter (`/connection:`) specifies a [a standard ASP.NET connection string for SQL Server](http://www.connectionstrings.com/sql-server/)). The SQL server needs to be installed already and running.
+  The user specified in the connection string needs to have admin permissions on the SQL server.
+  The database specified in the connection string will be created or overwritten (if existing already) on the server.
+  You can also omit the `/connection:` parameter - in that case the connection string specified in `SpecLog.Server.exe.config` will be used (see step 3).
+  Example for using a local SQL Express instance: `/connection:localhost\SQLExpress;Database=SpecLog;Trusted_Connection=True`. Make sure the user account running the console has sufficient permissions for the SQL Server instance.
+  - Backup the `admin.sltoken` file generated during initialization. It is required for [[managing users on the server with SpecLog.UserManager.exe|Server-Access-Management]]
+  - Use `>SpecLog.ServerManager.exe help initialize` for a detailed description of the parameters
+
 
 <a id="ServerServiceDBConnection"></a>
 3. Set the database connection string in the `SpecLog.Server.exe.config` file, e.g.:
 
            <connectionStrings>
-                      <add name="database" connectionString="Data Source=MyServer;Initial Catalog=SpecLog;Integrated Security=True" />
+                      <add name="database" connectionString="Data Source=MyServer;Database=SpecLog;Trusted_Connection=True" />
            </connectionStrings>
 
 <a id="ServerServiceSettings"></a>
