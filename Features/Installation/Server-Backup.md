@@ -2,7 +2,7 @@ SpecLog server stores all repositories in a central SQL server database.
 
 Each client holds a local snapshot with a copy of the repository. However, not all commands that were received by the server are necessarily synchronized to all clients.
 
-###State to backup for desaster recovery
+###State that needs to be backed up for desaster recovery
 The following state has to be backed up regularly:
 
 - repository data: the SQL sever database used by the SpecLog server instance

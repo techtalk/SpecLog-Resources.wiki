@@ -7,6 +7,7 @@ To install a server for hosting shared repositories:
 * [[Configure per-repository access for the clients|Repository-Access-Management]]
 * Decide for [[per-user or per-server licensing after the evaluation period|Licensing-And-Evaluation]]
 * Don't  forget to configure a regular [[Server-Backup]]
+* Review our [[recommendations for operating a SpecLog server|Server-Operations]].
 
 Optionally you can also configure for shared repositories:  
 
