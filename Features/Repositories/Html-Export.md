@@ -24,10 +24,32 @@ You can select, which requirements should be exported into the Word document:
 If you select "Include Acceptance Criteria", requirements details such as acceptance criteria and images will exported as well.
 (Note: linked Gherkin will be exported in an upcoming release)
 
+<a id="PeriodicExport"></a>
+###Periodic requirement export from the server
+
+The SpecLog server can periodically export the current version of the repository as Html.
+This allows to offer a read-only version of the repository to users not using the SpecLog client (e.g. through a web server).
+The export is performed through a plugin, that runs on the SpecLog server.
+
+To configure and enable the plugin:
+
+1. Open [[/ScreenShots/ManageRepositoriesCommand.png]] from the main menu and connect to the server hosting the repository that you want to publish
+2. Select "Configure plugins" for the desired repository
+
+[[/ScreenShots/ManageRepositoriesConfigurePlugins.png]]
+
+3. Select "Configure" for the `SpecLog.HtmlExportPlugin`
+
+[[/ScreenShots/ManageRepositoriesPluginConfigurationHtml.png]]
+
+4. Configure the output folder for the export and the interval (in minutes), and enable the plugin.
+
+[[/ScreenShots/HtmlExportPluginConfiguration.png]]
+
+Note that the SpecLog service user account requires access permissions (NTFS, file sharing) to be able to write to the specified output folder.
 
 ###Further evolution of this feature
 
 This feature will be further evolved in the next releases:
-* Gherkin files attached to a requirement will be exported as well
-* HTML generation will be able to be triggered centrally for providing an always up-to-date read-only HTML repository to users without the SpecLog client
+
 * Requirement list on the left side will show requirement hierarchies in a tree view
