@@ -4,6 +4,15 @@ The requirement list on the left hand-side can be fully/partly hidden using the 
 
 [[/ScreenShots/HTMLExportResult.png]]
 
+###Gherkin export
+Gherkin files attached to requirements are included in the HTML export.
+
+<a id="ScenarioOutlinePreview"></a>
+####Preview of scenario outlines
+Gherkin Scenario outlines can be previewed with filled in example rows. Just select the "Preview" cell for one of the example rows to see the scenario filled in with the values:
+
+[[/ScreenShots/GherkinScenarioOutlinePreviewHtml.png]]
+
 ###Manual requirement export
 
 You can trigger the export from the main menu: "Export to HTML"

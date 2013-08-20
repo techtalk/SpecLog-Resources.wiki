@@ -4,7 +4,7 @@ Version 1.9.50, released on 20th of August 2013
 New features:
 
 * [[Export requirements as Html periodically from the server|Html-Export#wiki-PeriodicExport]]
-* [[Gherkin export to Html|Html-Export]]
+* [[Gherkin export to Html|Html-Export#wiki-ScenarioOutlinePreview]] with scenario outline preview
 * [[Select and view scenario outline examples in generated Gherkin Html|Html-Export]]
 * Integration with Microsoft Team Foundation Service (http://tfs.visualstudio.com/)
 * Plugin shows correct status when starting up
