@@ -1,6 +1,6 @@
 In SpecLog you can export requirements into a single HTML file, that contains all data serialized as JSON. The generated HTML allows to display and navigate the exported requirements.
 
-The requirement list on the left hand-side can be fully/partly hidden using the arrows in the upper left corner of the requirement detail. When the requirement list is fully expanded, you can full text search in the requirements list.
+The requirement list on the left hand-side can be fully/partly hidden using the arrows in the upper left corner of the requirement detail. 
 
 [[/ScreenShots/HTMLExportResult.png]]
 
@@ -47,6 +47,11 @@ To configure and enable the plugin:
 [[/ScreenShots/HtmlExportPluginConfiguration.png]]
 
 Note that the SpecLog service user account requires access permissions (NTFS, file sharing) to be able to write to the specified output folder.
+
+###Searching in exported requirements
+
+You can full text search in the requirement titles and other fields (Actor, Goal, Value, Title, Acceptance Criteria).
+Requirements that match in the title are displayed first in the result list, with the matching part highlighted. Other matching requirements are listed below.
 
 ###Further evolution of this feature
 
