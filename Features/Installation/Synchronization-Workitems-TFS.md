@@ -8,6 +8,7 @@ The following TFS versions and templates are currently supported by the SpecLog 
 
 * Microsoft Team Foundation Server 2010 - with the following templates (English): __MSF for Agile Software Development v5.x__, __Microsoft Visual Studio Scrum 1.x__ 
 * Microsoft Team Foundation Server 2012 - with the following templates (English): __MSF for Agile Software Development v6.x__, __Microsoft Visual Studio Scrum 2.x__ 
+* Microsoft Team Foundation Services (tfs.visualstudio.com)
 
 Later versions might be supported already, as well as customized templates. The TFS synchronization requires the following core fields in the template:
 
@@ -21,10 +22,10 @@ Additional validation rules in custom templates can cause errors in the synchron
 When synchronization errors are encountered, the plugin logs the error messages (exceptions received from TFS) to the SpecLog server logs, which usually helps to identify compatibility issues with a customized template.
 
 
-###Configuring the service
-To configure the service:
+###Configuring the SpecLog server plugin
+To configure the plugin:
 
-1. Copy the service plugin assembly to the servers `/Plugins` folder (note: TFS2010/TFS2012 plugins are already there after installation)
+1. Copy the service plugin assembly to the servers `/Plugins` folder (note: TFS2010/TFS2012 plugins are already there after installation, unless you deselected them during installation)
 2. Select [[/ScreenShots/ManageRepositoriesCommand.png]] and connect to the server
 3. Select __Configure plugins__ for the repository you want to synchronize work items with:  
 [[/Screenshots/ManageRepositoriesConfigurePlugins.png]]
@@ -33,12 +34,43 @@ To configure the service:
 5. Fill in the necessary information to allow the service to access the TFS project:  
 [[/Screenshots/TFSSynchronizationConfiguration.png]]
 
-TFS configuration parameters (step 5):
+####Configuration parameters (step 5) when using TFS on-premise:
+
+The following parameters have to be set in step 5:
 
 * "TFS URL": name of the TFS collection where the project is hosted (the default collection name in TFS is: `https://YourTFSServerName/tfs/DefaultCollection`)
 * "Project": name of the project in TFS
 * "Project template": the project template type configured for the project. The version number doesn't need to match exactly, read above notes about supported templates.
 * "TFS User": the TFS user name and password, which the plugin will use to connect to TFS. Read the notes below regarding required permissions.
+* "Enable Impersonation": if enabled, the plugin tries to map the SpecLog user to an according TFS user, when synchronizing updates
+* "TFS polling interval": interval in minutes, which the plugin uses for synchronizing changes back from TFS into SpecLog. See [[Workitem Synchronization Mechanism|Synchronization-Workitems#wiki-Mechanism]] for further details.
+
+<a id="TFSService"></a>
+####Configuration parameters when using Microsoft Team Foundation Service (tfs.visualstudio.com):
+
+TFS Service synchronization has to be configured with the TFS2012 plugin of SpecLog.
+
+Before setting up synchronization, you need to enable alternate credentials for your TFS Service account:
+
+1. Select "My Profile" from the accounts control panel:
+
+[[/ScreenShots/TFS_Service_MyProfile.png]]
+
+2. Select "Enable alternate credentials" on the "CREDENTIALS" tab of the profile:
+
+[[/ScreenShots/TFS_Service_EnableAlternateCredentialsDialog.png]]
+
+3. Specify a password for the alternate credentials
+
+[[/ScreenShots/TFS_Service_SetAlternateCredentialsDialog.png]]
+
+The following parameters have to be set in step 5 for plugin configuration:
+
+* "TFS URL": name of the TFS collection of your TFS account subscription (this should be: `https://YourAccountName.visualstudio.com/DefaultCollection` - listed under `https://tfs.visualstudio.com/en-us/account/tfs-subscriptions`)
+* "Project": name of the team project, as created under this account
+* "Project template": the project template type configured for the project. The version number doesn't need to match exactly, read above notes about supported templates.
+* "TFS User - Username": the (Live-Id) user name under which the TFS account was registered (this is usually an Email address, e.g. `test.user999@outlook.com`
+* "TFS User - Domain": the domain under which the TFS account was registered for. (e.g. `Windows Live ID`)
 * "Enable Impersonation": if enabled, the plugin tries to map the SpecLog user to an according TFS user, when synchronizing updates
 * "TFS polling interval": interval in minutes, which the plugin uses for synchronizing changes back from TFS into SpecLog. See [[Workitem Synchronization Mechanism|Synchronization-Workitems#wiki-Mechanism]] for further details.
 
@@ -51,6 +83,8 @@ The user configured for the plugin to perform synchronization with TFS should ha
 
 In order to troubleshoot permission problems in TFS synchronization, we recommend to first test synchroniation with your own TFS user account as the plugin service user:
 You can first verify, that this user can access the TFS project interactively. Then the sync service should be also able to synchronize requirements from SpecLog to TFS with that user(impersonation might not work, though).
+
+
 
 
 <a id="Impersonation"></a>

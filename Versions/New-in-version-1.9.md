@@ -5,8 +5,7 @@ New features:
 
 * [[Export requirements as Html periodically from the server|Html-Export#wiki-PeriodicExport]]
 * [[Gherkin export to Html|Html-Export#wiki-ScenarioOutlinePreview]] with scenario outline preview
-* [[Select and view scenario outline examples in generated Gherkin Html|Html-Export]]
-* Integration with Microsoft Team Foundation Service (http://tfs.visualstudio.com/)
+* [[Integration with Microsoft Team Foundation Service|Synchronization-Workitems-TFS#wiki-TFSService]] (http://tfs.visualstudio.com/)
 * Plugin shows correct status when starting up
 
 Bugfixes and changes
