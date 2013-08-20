@@ -46,7 +46,7 @@ The following parameters have to be set in step 5:
 * "TFS polling interval": interval in minutes, which the plugin uses for synchronizing changes back from TFS into SpecLog. See [[Workitem Synchronization Mechanism|Synchronization-Workitems#wiki-Mechanism]] for further details.
 
 <a id="TFSService"></a>
-####Configuration parameters when using Microsoft Team Foundation Service (tfs.visualstudio.com):
+####Configuration parameters (step 5) when using Microsoft Team Foundation Service (tfs.visualstudio.com):
 
 TFS Service synchronization has to be configured with the TFS2012 plugin of SpecLog.
 
@@ -71,6 +71,7 @@ The following parameters have to be set in step 5 for plugin configuration:
 * "Project template": the project template type configured for the project. The version number doesn't need to match exactly, read above notes about supported templates.
 * "TFS User - Username": the (Live-Id) user name under which the TFS account was registered (this is usually an Email address, e.g. `test.user999@outlook.com`
 * "TFS User - Domain": the domain under which the TFS account was registered for. (e.g. `Windows Live ID`)
+* "TFS User - Password": the password you have specified in the alternate credentials
 * "Enable Impersonation": if enabled, the plugin tries to map the SpecLog user to an according TFS user, when synchronizing updates
 * "TFS polling interval": interval in minutes, which the plugin uses for synchronizing changes back from TFS into SpecLog. See [[Workitem Synchronization Mechanism|Synchronization-Workitems#wiki-Mechanism]] for further details.
 
