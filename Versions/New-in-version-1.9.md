@@ -18,6 +18,7 @@ Bugfixes and changes
 * Html export fixed to work with 1024x768 resolution
 * Upgrade for repositories with requirements which have no refinement type defined fixed
 * JIRA synchronized tickets are moved to closed state when deleted in SpecLog (instead of deleting them in JIRA)
+* Support for linking Gherkin files from Git-Tfs repositories (http://tfs.visualstudio.com/)
 
 **Database schema changed:**
 This release requires the server database schema to be upgraded. Please refer to the [[upgrading the server section|Upgrade-Installation]] for further details.  
