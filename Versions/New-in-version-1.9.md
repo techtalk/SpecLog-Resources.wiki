@@ -1,3 +1,4 @@
+Version 1.9.55, released on 28th of August 2013  
 Version 1.9.50, released on 20th of August 2013  
 ***
 
@@ -16,6 +17,7 @@ Bugfixes and changes
 * Added [[server operation recommendations documentation|Server-Operations]]
 * Html export fixed to work with 1024x768 resolution
 * Upgrade for repositories with requirements which have no refinement type defined fixed
+* JIRA synchronized tickets are moved to closed state when deleted in SpecLog (instead of deleting them in JIRA)
 
 **Database schema changed:**
 This release requires the server database schema to be upgraded. Please refer to the [[upgrading the server section|Upgrade-Installation]] for further details.  
