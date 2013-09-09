@@ -9,8 +9,8 @@ To work with SpecLog, you need to [[install the client|Client-Installation]].
 To work with [[shared repositories|Shared-Repository]], you need to additionally [[install the server|Server-Installation-Overview]] and configure [[server access permissions|Server-Access-Management]] and [[repository access permissions|Repository-Access-Management]].
 
 Shared repositories can be also connected to work item tracking and version control:  
--  [[synchronize Gherkin files with a version control system|Synchronizing Gherkin files from version control]]  
--  [[synchronize requirements with a work item tracking system|Synchronizing requirements to work item tracking systems]]
+-  [[synchronize Gherkin files with a version control system|Gherkin-Attachments-For-Acceptance-Criteria]]  
+-  [[synchronize requirements with a work item tracking system|Synchronization-Workitems]]
 
 ###Licensing and Evaluation
 

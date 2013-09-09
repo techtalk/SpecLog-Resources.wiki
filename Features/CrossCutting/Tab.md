@@ -3,7 +3,7 @@ You can open multiple tabs in SpecLog, to display different aspects of a reposit
 [[/ScreenShots/Tabs.png]]
 
 * [[Workspaces|Workspace]]
-* [[Requirement Details]]
+* [[Requirement Details|Acceptance-Criteria]]
 * [[Search Lists|Search List]]
 
 You can change the order of tabs by dragging them. SpecLog saves the currently opened  tabs and their order in the local repository file.

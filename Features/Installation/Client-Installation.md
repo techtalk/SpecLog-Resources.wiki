@@ -2,7 +2,7 @@ The latest client installer can be [downloaded from the SpecLog website](http://
 
 Simply run the installer to setup SpecLog. You might need to [download and install .NET framework 4 runtime](http://www.microsoft.com/net/) before.
 
-The client installer also contains the server program files to [[install the server|Server-Installation]].
+The client installer also contains the server program files to [[setup the server|Server-Installation-Overview]].
 
 ###Licensing and Evaluation
 
