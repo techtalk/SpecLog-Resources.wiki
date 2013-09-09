@@ -9,4 +9,14 @@ Tool widgets hover over the currently opened tab and can be opened and closed in
 
 [[/Screenshots/ToolWidgetsToolBar.png]]
 
- The open/close state of each tool widget is remembered individually by tab type and stored in the local repository file.
+<a id="OpenClose">
+###Opening and closing tool widgets</a>
+
+The open/close state of each tool widget is remembered individually by tab type and stored in the local repository file.
+Tool widgets are disabled automatically, when the current viewed tab does not require that tool widget (e.g. the [[Navigator|Navigator-Tool-Widget]] when viewing [[requirement details|Acceptance-Criteria]].
+
+<a id="Stick">
+###Sticking tool widgets to screen borders</a>
+
+Moving tool widgets to the screen border will stick them to the border, even when the main window is resized. You can also stick tool widgets to a corner,
+which makes them stick to both borders.
