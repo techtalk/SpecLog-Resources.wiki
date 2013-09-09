@@ -51,7 +51,7 @@ You can use the Manage Repositories command from the client main menu ([[/Screen
 
 [[/ScreenShots/ManageRepositoriesDialog.png|alt=Manage Repositories Command]]
 
-You can also [[configure the server plugins|Configure-Server-Plugins]] from this dialog for repositories you have access to.
+You can also [[configure the server plugins|Server-Plugins]] from this dialog for repositories you have access to.
 
 ####Managing repository permissions using the SpecLog.AccessManager command line tool
 
