@@ -13,6 +13,13 @@ The requirement list can be fully/partly hidden using the arrows in the upper le
 
 Search is currently performed in requirement fields and acceptance criteria head and body. Future releases will also search in attached Gherkin.
 
+<a id="DirectLinking"></a>
+###Linking requirements from other documentation
+
+Each requirement in the Html export can be directly addressed through the URL, using `#{RequirementId}`.
+E.g. you can directly link _US3_ with the following URL: `http://myserver/Bookshop.html#US3`
+
+
 ###Gherkin export
 Gherkin files attached to requirements are included in the HTML export.
 
