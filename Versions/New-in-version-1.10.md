@@ -4,7 +4,7 @@ Version 1.10.?, released on ??th of September 2013
 New features:
 
 * Tool widgets can be [[sticked to screen borders and corners|Tool-Widget#wiki-Stick]]
-* Cards snap to grid when being arranged on workspace
+* Cards snap to grid when being [[arranged on workspace|Requirement#wiki-MappingOnWorkspace]]
 * Additional list of all requirements in hierarchical view of requirements tool widget
 * HTML export lists requirements in hierarchical tree
 * HTML export allows direct linking of individual requirements

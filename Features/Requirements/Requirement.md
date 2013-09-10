@@ -15,7 +15,9 @@ The [[Requirements Tool Widget]] lists all requirements contained in the [[Repos
 You can map requirements on workspaces to provide a better overview of your backlog. 
 
 A requirement can be mapped on multiple (or no) workspaces, and you can map the same requirement multiple times on the same workspace. Requirements are mapped on a workspace, 
-by dragging existing requirements from the [[requirements tool widget]] on the workspace, or by dragging new requirements from the [[new requirement tool widget]].
+by dragging existing requirements from the [[requirements tool widget]] on the workspace, or by dragging new requirements from the [[new requirement tool widget]].  
+
+Requirements are automatically aligned to a fine grid on the workspace (snap to grid).  
 
 When a requirement is mapped on a [[workspace]], it is displayed with a card:
 
