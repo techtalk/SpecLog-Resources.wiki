@@ -6,7 +6,7 @@ New features:
 * Tool widgets can be [[sticked to screen borders and corners|Tool-Widget#wiki-Stick]]
 * Cards snap to grid when being [[arranged on workspace|Requirement#wiki-MappingOnWorkspace]]
 * Additional list of [[all requirements in hierarchical view of requirements tool widget|Requirements-Tool-Widget#wiki-HierarchicalDisplay]]
-* HTML export lists requirements in hierarchical tree
+* [[HTML export]] lists requirements also in hierarchical tree (or flat list)
 * HTML export allows direct linking of individual requirements
 * Servers know by client through installed user tokens are listed in the connection dialog
 * Improved synchronization performance: clients and plugins can now synchronize multiple commands at once to the server
