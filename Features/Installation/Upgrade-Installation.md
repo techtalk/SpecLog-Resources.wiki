@@ -3,7 +3,7 @@ SpecLog automatically upgrades data from previous versions.
 Depending on the changes in the new version, there might be some new concepts to be considered before upgrading:  
 
 * Upgrade from v1.0.x to v1.1.x  
-  * [[Repository access permissions]] have been introduced. When upgrading a server, all existing [["regular" server users|Server-Access-Management]] are granted "regular" role on each repository.
+  * [[Repository access permissions|Repository-Access-Management]] have been introduced. When upgrading a server, all existing [["regular" server users|Server-Access-Management]] are granted "regular" role on each repository.
   * The `.config` file structure for the server has changed. It is necessary to merge the previous server configuration into the new config files (update server URL and database connection strings).
   
 
