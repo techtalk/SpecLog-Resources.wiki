@@ -47,6 +47,7 @@ You can paste a group of requirements that have been copied from the workspace t
 You can also export requirements to [[Excel|Excel-ImportExport]] and [[Word|Word-Export]].
 
 
+<a id="RequirementIdAndType"></a>
 ###Deleting requirements, changing Id and Type
 
 **Deleting requirements** means that they are removed from the repository as well as from all workspaces where they have been mapped to.

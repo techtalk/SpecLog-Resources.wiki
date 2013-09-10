@@ -15,19 +15,18 @@ New features:
 
 Bugfixes and small improvements
 
-* Card connectors routed across other cards are now always rendered behind the cards
 * [[Tool widgets are disabled automatically|Tool-Widget#wiki-OpenClose]] when not required in the current view context
-* Search now also works for Umlauts and other diacritics
-* Noise words are not filtered in search anymore
-* Scroll up/down buttons for requirement list
-* Requirements can have longer Ids
+* [[Search|Query-Expressions]] now also works for Umlauts and other diacritics
+* Noise words are not filtered in [[search|Query-Expressions]] anymore
+* Scroll up/down buttons for [[requirement list|Search-List]]
+* Requirements can have [[longer Ids|Requirement#wiki-RequirementIdAndType]]
 
 
 
 **Upgrading server and client**
 This version does not require an update of the database schema.
 Clients using version version 1.10 can also access servers running version 1.9 and vice-versa.
-However, we strongly recommend also to upgrade the server to version 1.10, 
+However, we strongly recommend also to upgrade the server to version 1.10 to take advantage of the improved synchronization mechanisms provided with this release.
 
 **Upgrading from older releases than v1.9**: 
 Please review all release notes from [[previous releases|Previous-Versions]]!
