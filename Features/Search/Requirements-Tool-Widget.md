@@ -31,11 +31,18 @@ You can also open a dedicated [[Search list]] for requirements through the requi
 
 [[/ScreenShots/RequirementsToolWidgetSearchList.png]]
 
+
+<a id="HierarchicalDisplay"></a>
 ###Hierarchical display
 
 Requirements can be also displayed hierarchically through selecting "Show refinement tree":
 
 [[/ScreenShots/RequirementsToolWidgetHierarchy.png]]
+
+A root node is displayed for [[each requirement type configured for the repository|Customize-Card-Templates]]. The top level of each root node lists all requirements that do not 
+have a parent of the same type assigned.
+
+An additional root node _All requirements_ is always displayed. The top level of this root node lists all requirements that do not have parent of any type assigned.
 
 ###Editing requirement tags
 
