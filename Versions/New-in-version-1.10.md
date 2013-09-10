@@ -8,7 +8,7 @@ New features:
 * Additional list of [[all requirements in hierarchical view of requirements tool widget|Requirements-Tool-Widget#wiki-HierarchicalDisplay]]
 * [[HTML export]] lists requirements also in hierarchical tree (or flat list)
 * HTML export allows [[direct linking of individual requirements|Html-Export#wiki-DiretcLinking]]
-* Servers know by client through installed user tokens are listed in the connection dialog
+* Servers known by the client from installed user tokens are [[listed in the connection dialog|Connect-To-Shared-Repository]]
 * Improved synchronization performance: clients and plugins can now synchronize multiple commands at once to the server
 * More explicit notification for clients when there is a synchronization error
 * Documentation for source control and work-item synchronization plugin infrastructure

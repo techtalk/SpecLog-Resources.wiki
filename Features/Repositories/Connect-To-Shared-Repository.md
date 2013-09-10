@@ -2,6 +2,10 @@ You can connect to an existing [[shared repository]] hosted on a server with the
 
 [[/ScreenShots/ConnectToSharedRepositoryDialog.png]]
 
+You can browse all servers known to the client from the installed [[user access tokens|User-Token-File]]:
+
+[[/ScreenShots/ConnectToSharedRepositoryDialogListServers.png]]
+
 To list the repositories available on the server, you need to fill in the connection details and select "List repositories".
 
 * The option "Secure connection" enables https. Refer to [[Secure-Server-Connection]] to learn more about using https.
