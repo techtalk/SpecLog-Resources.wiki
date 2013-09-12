@@ -1,4 +1,4 @@
-Version 1.10.?, released on ??th of September 2013  
+Version 1.10.45, released on 12th of September 2013  
 ***
 
 New features:
