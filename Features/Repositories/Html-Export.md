@@ -82,4 +82,4 @@ Requirements that match in the title are displayed first in the result list, wit
 
 This feature will be further evolved in the next releases:
 
-* Requirement list on the left side will show requirement hierarchies in a tree view
+* Workspaces will be visualized in the HTML
