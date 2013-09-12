@@ -18,7 +18,7 @@ Access permissions to a repository depend on the configured repository role for 
       see the repository in the list of server repositories<br/>
       rename or delete the repository on the server<br/>
       manage repository permissions and roles for the repository<br/>
-      [[configure server plugins]] for the repository (from SpecLog client only)
+      start/stop [[plugins|server-plugins]] for the repository (from SpecLog client only)
   </td>
 </tr>
 
@@ -27,7 +27,7 @@ Access permissions to a repository depend on the configured repository role for 
   <td>rename or delete the repository on the server<br/>
       see the repository in the list of server repositories<br/>
       manage repository permissions and roles<br/>
-      [[configure server plugins]] for the repository (from SpecLog client only)
+      start/stop and configure [[plugins|server-plugins]] for the repository (from SpecLog client only)
   </td>
 </tr>
 
