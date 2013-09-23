@@ -7,7 +7,9 @@ To setup a SpecLog server, you need to initialize the server database and config
 
 ###Setup steps
 
-1. Install SpecLog on the server machine using the [[downloaded installer package|Client-Installation]] with the "SpecLog Server" installer option enabled:    
+1. Install SpecLog on the server machine using the [[downloaded installer package|Client-Installation]] with the "SpecLog Server" installer option enabled. 
+Make sure all the plug-ins you require are selected.
+Select "SpecLog Management" to have the administrative command line tools of the server installed as well.  
 [[/Screenshots/SetupComponentSelectionDialog.png]]  
 
 Alternatively you can also just copy the files of the `/Server` directory created by the installer on another machine to the desired location on the server (the installer does not update any configuration during installation that would need to be transferred additionally).
