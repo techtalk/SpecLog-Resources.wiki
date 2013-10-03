@@ -1,3 +1,4 @@
+Version 1.10.48, released on 3rd of October 2013  
 Version 1.10.45, released on 12th of September 2013  
 ***
 
@@ -20,7 +21,9 @@ Bugfixes and small improvements
 * Noise words are not filtered in [[search|Query-Expressions]] anymore
 * Scroll up/down buttons for [[requirement list|Search-List]]
 * Requirements can have [[longer Ids|Requirement#wiki-RequirementIdAndType]]
-
+* Relations between requirements are now always drawn behind cards  
+* Fixed TFS plugin authentication issues  
+* Better logging for failed plugins commands  
 
 
 **Upgrading server and client**
