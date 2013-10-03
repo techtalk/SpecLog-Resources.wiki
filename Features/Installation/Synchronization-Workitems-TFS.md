@@ -26,7 +26,7 @@ When synchronization errors are encountered, the plugin logs the error messages 
 To configure the plugin:
 
 1. Copy the service plugin assembly to the servers `/Plugins` folder (note: TFS2010/TFS2012 plugins are already there after installation, unless you deselected them during installation)
-2. Select [[/ScreenShots/ManageRepositoriesCommand.png]] and connect to the server
+2. Select [[/ScreenShots/ManageRepositoriesCommand.png]] and connect to the SpecLog server
 3. Select __Configure plugins__ for the repository you want to synchronize work items with:  
 [[/Screenshots/ManageRepositoriesConfigurePlugins.png]]
 4. Select __Configure__ for the desired plugin you want to configure from the menu on the right:  
