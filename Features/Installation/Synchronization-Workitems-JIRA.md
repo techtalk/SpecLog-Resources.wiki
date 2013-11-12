@@ -22,7 +22,7 @@ To configure the service:
 3. Select __Configure plugins__ for the repository you want to synchronize work items with:  
 [[/Screenshots/ManageRepositoriesConfigurePlugins.png]]
 4. Select __Configure__ for the desired plugin you want to configure from the menu on the right:  
-[[/Screenshots/ManageRepositoriesPluginConfiguration.png]]
+[[/Screenshots/ManageRepositoriesPluginConfigurationJIRA.png]]
 5. Fill in the necessary information to allow the service to access the JIRA project:  
 [[/Screenshots/JIRASynchronizationConfiguration.png]]
 6. Create the association link type in JIRA (see below)  
@@ -33,7 +33,7 @@ To configure the service:
 * "Project code": the JIRA Key of the project (project page: Summary, Description - Key)
 * "Issue type": the type of the issue, SpecLog requirements should be synchronized to (`Story` exists by default)
 * "Link type": association link type (there is no fitting link type by default, see below how a new type `Refinement` can be created for the project)
-* "TFS User": the TFS user name and password, which the plugin will use to connect to TFS. Read the notes below regarding required permissions.
+* "User name": the user name and password, which the plugin will use to connect to JIRA. Read the notes below regarding required permissions.
 * "Update interval": interval in minutes, which the plugin uses for synchronizing changes back from JIRA into SpecLog. See [[Workitem Synchronization Mechanism|Synchronization-Workitems#wiki-Mechanism]] for further details.
 * "User name": the synchronizing user (needs to have `jira-developers` membership for the project)
 
