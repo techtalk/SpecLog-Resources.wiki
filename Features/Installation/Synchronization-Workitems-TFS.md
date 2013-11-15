@@ -4,11 +4,16 @@ Learn more about the [[work item tracking synchronization in general here|Synchr
 
 ###Supported TFS versions and templates
 
-The following TFS versions and templates are currently supported by the SpecLog workitem synchronization:
+The following TFS versions are currently supported by the SpecLog workitem synchronization:
 
-* Microsoft Team Foundation Server 2010 - with the following templates (English): __MSF for Agile Software Development v5.x__, __Microsoft Visual Studio Scrum 1.x__ 
-* Microsoft Team Foundation Server 2012 - with the following templates (English): __MSF for Agile Software Development v6.x__, __Microsoft Visual Studio Scrum 2.x__ 
+* Microsoft Team Foundation Server 2010, 2012 and 2013
 * Microsoft Team Foundation Services (tfs.visualstudio.com)
+
+The following TFS templates are supported:
+
+* __MSF for Agile Software Development v5.x__ or newer
+* __Microsoft Visual Studio Scrum 1.x__ or newer
+
 
 Later versions might be supported already, as well as customized templates. The TFS synchronization requires the following core fields in the template:
 
@@ -25,7 +30,7 @@ When synchronization errors are encountered, the plugin logs the error messages 
 ###Configuring the SpecLog server plugin
 To configure the plugin:
 
-1. Copy the service plugin assembly to the servers `/Plugins` folder (note: TFS2010/TFS2012 plugins are already there after installation, unless you deselected them during installation)
+1. Copy the service plugin assembly to the servers `/Plugins` folder (note: the plugins are already there after installation, unless you deselected them during installation)
 2. Select [[/ScreenShots/ManageRepositoriesCommand.png]] and connect to the SpecLog server
 3. Select __Configure plugins__ for the repository you want to synchronize work items with:  
 [[/Screenshots/ManageRepositoriesConfigurePlugins.png]]
