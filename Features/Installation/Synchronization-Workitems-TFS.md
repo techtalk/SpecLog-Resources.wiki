@@ -113,7 +113,7 @@ If a TFS user cannot be matched and impersonation is enabled, the plugin will fa
 
 
 
-<a id="SyncSChedule"></a>
+<a id="SyncSchedule"></a>
 ###Configure synchronization schedule
 
 Since SpecLog continously saves user input as update commands (implicit save), and TFS requires to explicitly save changes to a work item, 
