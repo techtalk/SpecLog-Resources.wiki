@@ -3,12 +3,12 @@ Version 1.11.67, released on 15th of November 2013
 
 New features:
 
-* Spell checking (US399)
-* Display user who last modified a requirement or acceptance criterion (US610)
-* Review recent history of sent and received commands (US585)
-* Create copy of existing requirement (US611)
-* Support NTLM authentication for GIT plugin (GIT hosted on TFS) (US627)
-* SpecLog usage statistics (US617)
+* Spell checking for requirements and acceptance criteria
+* Display user who last modified a requirement or acceptance criterion 
+* Review recent history of sent and received commands 
+* Create copy of existing requirement 
+* Support NTLM authentication for GIT plugin (GIT hosted on TFS) 
+* SpecLog usage statistics 
 * Unified [[TFS plugins, support for TFS2013|Synchronization-Workitems-TFS]]
 * [[Customizable synchronization schedule|Synchronization-Workitems-TFS#wiki-SyncSchedule]] for the TFS plugin
 * Example for [[building your own SpecLog plugin|Custom-Plugins]]
