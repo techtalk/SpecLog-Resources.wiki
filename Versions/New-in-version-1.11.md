@@ -11,7 +11,7 @@ New features:
 * SpecLog usage statistics (US617)
 * Unified TFS plugins, support for TFS2013 (US618)
 * [[Customizable synchronization schedule|Synchronization-Workitems-TFS#wiki-SyncSchedule]] for the TFS plugin
-* Example for building your own SpecLog plugin
+* Example for [[building your own SpecLog plugin|Custom-Plugins]]
 * Auto complete in Html search
 
 Bugfixes and small improvements
