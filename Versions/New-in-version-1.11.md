@@ -10,7 +10,7 @@ New features:
 * Support NTLM authentication for GIT plugin (GIT hosted on TFS) (US627)
 * SpecLog usage statistics (US617)
 * Unified TFS plugins, support for TFS2013 (US618)
-* Customizable synchronization schedule for the TFS plugin (US628)
+* [[Customizable synchronization schedule|Synchronization-Workitems-TFS#wiki-SyncSchedule]] for the TFS plugin
 * Example for building your own SpecLog plugin
 * Auto complete in Html search
 

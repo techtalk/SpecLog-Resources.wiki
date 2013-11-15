@@ -105,3 +105,15 @@ The SpecLog plugin will try to impersonate the update with a TFS user. The useri
 3. TFS user and domain name: the Active Directory Domain User Name of the TFS user with the domain name. (E.g. `MyName@MyCompany.com` is matched to the domain account `MyCompany\MyName`)
 
 If a TFS user cannot be matched and impersonation is enabled, the plugin will fall-back to updates without impersonation.
+
+
+
+<a id="SyncSChedule"></a>
+###Configure synchronization schedule
+
+Since SpecLog continously saves user input as update commands (implicit save), and TFS requires to explicitly save changes to a work item, 
+the synchronization plugin needs to follow a specific schedule, after which implicitly saved SpecLog updates are written to TFS.
+
+Modifying this schedule affects how quickly changes are synchronized from SpecLog to TFS, and also how big the update history of the work items in TFS grow (shorter update intervals yield a longer history).
+
+The synchronization schedule can be configured with the [[PluginSynchronizationSettings|Server-Plugins-SyncSchedule]] located in `SpecLog.server.exe.config`.
