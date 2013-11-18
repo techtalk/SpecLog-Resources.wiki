@@ -1,4 +1,3 @@
-
 The synchronization schedule can be configured in `speclog.server.exe.config`:
 
     
@@ -16,10 +15,10 @@ The synchronization schedule can be configured in `speclog.server.exe.config`:
  
  * `idle wait time`:  ... when there were no new updates found previously
  * `success wait time`:  ... when updates have been applied successfully previously
- * `failure wait time`: ... when there were updates, but the synchronization target was not available (e.g. target server is temporarily not reachable)
+ * `failure wait time`: ... when there were updates, but the synchronization failed for some reason (e.g. target server is temporarily not reachable)
  
- The `batch size` is the maximum number of commands, that are requested by the server in one synchronization round. Updates received for a single 
- requirement within a single batch are squashed down to a single update, when synchronized to the target system.
+ The `batch size` is the maximum number of commands that are requested from the server in one synchronization round. Consecutive updates received for a single 
+ requirement within a single batch are squashed down to a single update when synchronized to the target system.
  
  
  You can configure a default synchronization schedule, and a specific schedule for each individual synchronization plugin.
