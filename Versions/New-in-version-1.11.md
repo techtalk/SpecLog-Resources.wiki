@@ -1,3 +1,5 @@
+Version 1.11.72, released on 3rd of December 2013  
+Version 1.11.69, released on 18th of November 2013  
 Version 1.11.67, released on 15th of November 2013  
 ***
 
@@ -22,11 +24,16 @@ Bugfixes and small improvements
 * Serveral bug fixes in JIRA integration plugin
 * Several improvements in robustness of synchronization
 * Several improvements in responsiveness of user interface
+* TFS plugin authentication to TFS didn't work with the new TFS client API in some scenarios (1.11.69)
+* TFS plugin impersonation didn't work with the new TFS client API in some scenarios (1.11.69)
+* "Resynchronize all" on TFS didn't complete in some cases, when Gherkin files were linked to a requirement (1.11.72)
+* Rare case where TFS synchronization updated an outdated requirement to TFS (1.11.72)
 
 
 **Upgrading server and client**
 This release requires the server database schema to be upgraded. Please refer to the [[upgrading the server section|Upgrade-Installation]] for further details.  
 Please note that you need to upgrade server and client: version 1.11 clients are NOT able to connect to version 1.10 servers and vice-versa.  
+
 
 **Upgrading from older releases than v1.10**: 
 Please review all release notes from [[previous releases|Previous-Versions]]!
