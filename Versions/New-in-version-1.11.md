@@ -6,7 +6,7 @@ Version 1.11.67, released on 15th of November 2013
 New features:
 
 * [[Spell checking]] for requirements and acceptance criteria
-* Display user who last modified a requirement or acceptance criterion 
+* Display user who last modified a [[requirement or acceptance criterion|Acceptance-Criteria]]
 * Review recent history of sent and received commands 
 * Create copy of existing requirement 
 * Support NTLM authentication for GIT plugin (GIT hosted on TFS) 
