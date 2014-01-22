@@ -48,7 +48,7 @@ You can also export requirements to [[Excel|Excel-ImportExport]] and [[Word|Word
 
 
 <a id="RequirementIdAndType"></a>
-###Deleting requirements, changing Id and Type
+###Further requirement actions: copy, delete, change Id and Type
 
 **Deleting requirements** means that they are removed from the repository as well as from all workspaces where they have been mapped to.
 
@@ -61,6 +61,8 @@ You can **change the Id of a requirement**. Ids need to be unique within a given
 
 You can **change the type of an existing requirement**. When changing the type of a requirement, the field values are are kept. However, depending on the [[card layout defined for the requirement type|Customize Card Templates]],
 some field values might be hidden or become visible again after changing the requirement type. Also the Id of a requirement might be updated when changing the type to avoid duplicate requirement Ids withing a certain type. 
+
+**Creating a copy** duplicates the requirement and opens the details of it, but does not create a card of it on the workspace.
 
 
 ###Relations of requirements
