@@ -22,6 +22,7 @@ To manage users:
 
 * The SpecLog server service has to be running and must be accessible for the client over the network.
 * A valid `admin.sltoken` file has to be located in the application startup directory. This token is generated during [[server setup]]. You can specify to use another administrative user token file using the `/admintoken:` option. 
+* Validate that `SpecLog.UserManager.exe.config` points to the valid URL of the SpecLog server to be managed (`SpeclogServerUrl`) and that this Url matches the Url in the administrative user token you are using.
 
 To learn about all options use `SpecLog.UserManager help`.
 
