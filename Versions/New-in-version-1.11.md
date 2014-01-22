@@ -10,7 +10,7 @@ New features:
 * Review [[recent history of sent and received commands|View-Repository-Changes]] 
 * [[Create copy|Requirement#wiki-RequirementIdAndType]] of existing requirement 
 * Support NTLM authentication for GIT plugin (GIT hosted on TFS) 
-* SpecLog usage statistics 
+* SpecLog [[usage statistics]] 
 * Unified [[TFS plugins, support for TFS2013|Synchronization-Workitems-TFS]]
 * [[Customizable synchronization schedule|Synchronization-Workitems-TFS#wiki-SyncSchedule]] for the TFS plugin
 * Example for [[building your own SpecLog plugin|Custom-Plugins]]
