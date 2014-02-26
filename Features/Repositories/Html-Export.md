@@ -78,6 +78,12 @@ Note that the SpecLog service user account requires access permissions (NTFS, fi
 You can full text search in the requirement titles and other fields (Actor, Goal, Value, Title, Acceptance Criteria).
 Requirements that match in the title are displayed first in the result list, with the matching part highlighted. Other matching requirements are listed below.
 
+###Customizing Html export
+
+Currently there is no possibility for customizing the Html export. However, we've published the source code of the Html export plugin in a tutorial for developing custom SpecLog plugins:
+The [tutorial is published on GitHub](https://github.com/techtalk/SpecLog-Resources-PluginSample), consisting of a step-by-step description as well as git repository, that contains individual commits for each step.
+
+
 ###Further evolution of this feature
 
 This feature will be further evolved in the next releases:
