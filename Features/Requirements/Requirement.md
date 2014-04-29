@@ -65,6 +65,7 @@ some field values might be hidden or become visible again after changing the req
 **Creating a copy** duplicates the requirement and opens the details of it, but does not create a card of it on the workspace.
 
 
+<a id="Relations"></a>
 ###Relations of requirements
 
 You can assign or create **refinements of a requirement**, e.g. when you split a user story into smaller stories:
