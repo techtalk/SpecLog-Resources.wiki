@@ -44,11 +44,11 @@ To configure the plugin:
 1. The plugin assemblies need to be located in the SpecLgo server's `/Plugins` folder (note: the plugins are already there after installation, unless you deselected them during installation)
 2. Select [[/ScreenShots/ManageRepositoriesCommand.png]] and connect to the SpecLog server
 3. Select __Configure plugins__ for the repository you want to synchronize work items with:  
-[[/Screenshots/ManageRepositoriesConfigurePlugins.png]]
+[[/Screenshots/ManageRepositoriesConfigurePlugins.png]]  
 4. Select __Configure__ for the desired plugin you want to configure from the menu on the right:  
-[[/Screenshots/ManageRepositoriesPluginConfiguration.png]]
+[[/Screenshots/ManageRepositoriesPluginConfiguration.png]]  
 5. Fill in the necessary information to allow the service to access the TFS project:  
-[[/Screenshots/TFSSynchronizationConfiguration.png]]
+[[/Screenshots/TFSSynchronizationConfiguration.png]]  
 
 ####Configuration parameters (step 5) when using TFS on-premise:
 
