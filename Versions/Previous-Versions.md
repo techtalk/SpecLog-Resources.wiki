@@ -1,6 +1,8 @@
 Full SpecLog releases change history
 ***
 
+* [[Version 1.13.82, released on 4th of July 2014|New in version 1.13]]
+* [[Version 1.11.72 - released on 3rd of December 2013|New in version 1.11]]
 * [[Version 1.10.48 - released on 3rd of October 2013|New in version 1.10]]
 * [[Version 1.9.50 - released on 20th of August 2013|New in version 1.9]]
 * [[Version 1.8.109 - released on 24th of July 2013|New in version 1.8]]
