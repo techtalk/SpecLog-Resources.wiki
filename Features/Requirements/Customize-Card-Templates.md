@@ -57,15 +57,16 @@ Example:
 ### <a id="Synchronization"></a>Synchronization
 
 Cards that should be synchronized to a work item tracking system need to have a `<SynchronisedTo/>` element. You can [[setup different workitem synchronization providers for a shared repository|Synchronization-Workitems]], which are referred to by the `<SynchTarget/>` element. Currently the following synchronization targets are supported out of the box:
-* TechTalk.TFS2010
-* TechTalk.TFS2012
+* TechTalk.TFSSync
+* SpecLog.JiraPlugin
 
 Example:
 
     <CardTemplate ...>
       ...
         <SynchronisedTo>
-            <SynchTarget>TechTalk.TFS2012</SynchTarget>
+            <SynchTarget>TechTalk.TFSSync</SynchTarget>
         </SynchronisedTo>
     </CardTemplate>
     
+Please review how to [[setup different workitem synchronization providers for a shared repository|Synchronization-Workitems]] for a complete and up-to-date list of synchronization providers.

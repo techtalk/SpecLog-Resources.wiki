@@ -6,8 +6,8 @@ Learn more about the [[work item tracking synchronization in general here|Synchr
 
 The following TFS versions are currently supported by the SpecLog workitem synchronization:
 
-* Microsoft Team Foundation Server 2010, 2012 and 2013
-* Microsoft Team Foundation Services (tfs.visualstudio.com)
+* Microsoft Team Foundation Server 2010, 2012 and 2013 (or later)
+* Microsoft Visual Studio Online (Team Foundation Services, visualstudio.com)
 
 The following TFS templates are supported:
 
@@ -26,11 +26,22 @@ Additional validation rules in custom templates can cause errors in the synchron
 
 When synchronization errors are encountered, the plugin logs the error messages (exceptions received from TFS) to the SpecLog server logs, which usually helps to identify compatibility issues with a customized template.
 
+<a id="pluginVersions"></a>
+###Different TFS synchronization plugins
+
+SpecLog provides two different plugins for synchronizing with TFS:  
+
+* "SpecLog.TFSPlugin.V2": This plugin is recommended to be used for TFS synchronization in general. It provides bi-directional synchronization and cumulates multiple SpecLog updates into single TFS workitem updates.
+* "SpecLog.TFSPlugin.V1": This plugin is provided for backwards compatibility with previous SpecLog releases. It provides uni-directional synchronization (SpecLog to TFS) for requirements and back synchronization of estimates (TFS to SpecLog). Also, SpecLog updates are only cumulated into single TFS workitem updates when they occur 
+
 
 ###Configuring the SpecLog server plugin
+
+
+
 To configure the plugin:
 
-1. Copy the service plugin assembly to the servers `/Plugins` folder (note: the plugins are already there after installation, unless you deselected them during installation)
+1. The plugin assemblies need to be located in the SpecLgo server's `/Plugins` folder (note: the plugins are already there after installation, unless you deselected them during installation)
 2. Select [[/ScreenShots/ManageRepositoriesCommand.png]] and connect to the SpecLog server
 3. Select __Configure plugins__ for the repository you want to synchronize work items with:  
 [[/Screenshots/ManageRepositoriesConfigurePlugins.png]]
@@ -51,11 +62,11 @@ The following parameters have to be set in step 5:
 * "TFS polling interval": interval in minutes, which the plugin uses for synchronizing changes back from TFS into SpecLog. See [[Workitem Synchronization Mechanism|Synchronization-Workitems#wiki-Mechanism]] for further details.
 
 <a id="TFSService"></a>
-####Configuration parameters (step 5) when using Microsoft Team Foundation Service (tfs.visualstudio.com):
+####Configuration parameters (step 5) for synchronizing with Visual Studio Online (TFS server, visualstudio.com):
 
-TFS Service synchronization has to be configured with the TFS2012 plugin of SpecLog.
+Both versions of the SpecLog.TFSPlugin can be also used to sync with Visual Studio online.
 
-Before setting up synchronization, you need to enable alternate credentials for your TFS Service account:
+Before setting up synchronization, you need to enable alternate credentials for your Visual Studio online account:
 
 1. Select "My Profile" from the accounts control panel:
 

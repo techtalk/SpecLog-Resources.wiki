@@ -4,8 +4,8 @@ SpecLog requirements can be synchronized with a work item tracking system throug
 
 The following work-item tracking systems are currently supported:
 
-* Microsoft Team Foundation Server 2010 and 2012
-* Atlassian JIRA 5.2
+* Microsoft Team Foundation Server 2010, 2012 and 2013 (or later)
+* Atlassian JIRA 5.2 (or later)
 
 Please <a href="http://www.speclog.net/discuss">contact us</a> if you require support for different templates or work item tracking systems.
 
@@ -43,16 +43,13 @@ Select "Synchronize Requirements" from the plugin menu in the "Configure plugins
 Workitem synchronization currently provides the following mechanims:
 
 * Forward synchronization from SpecLog to the work item tracking system: requirements (title, actor, goal, value, tags, acceptance criteria with attachments, estimates, parent/refinements and relations)
-* Backward synchronization from the work item tracking system to SpecLog: requirement estimates only in TFS, estimates and tags in JIRA  
+* Backward synchronization from the work item tracking system to SpecLog: updates to requirements created initially in SpecLog (TFS v2), estimates and tags (JIRA), requirement estimates only (TFS v1)  
 
 The plugin works like yet another SpecLog client that connects to the shared repository. Updates received from the server are forwarded to the configured work item tracking system as updates.
 The plugin might combine individual updates before forwarding them to work item tracking systems, in order to shorten the change history (this depends on the individual plugin implementation).
-Changes to work items, that are supported by the backward synchronization mechanism, are forwarded as updates to the SpecLog server.
+Changes to work items, that are supported by the backward synchronization mechanism, are forwarded as updates to the SpecLog server. Forward and backward synchronization are performed in a configured interval.  
 
 Each configured plugin instance (a seperate plugin instance for each repository that has synchronization enabled) hosts it's own repository file, like any other SpecLog client.
 The repository file is stored by default in `%ProgramData%\TechTalk\SpecLog\Plugins` (the location can be changed in `SpecLog.Server.exe.config`).
 
-While forward synchronization is triggered whenever an update occurs, backward synchronization is currently achieved through polling the work item tracking system. 
-Depending on the individual plugin implementations, this might be improved in future releases.
-
-Work items linked to SpecLog requirements are tracked with a special speclog:// identifier of the requirement.
+Work items linked to SpecLog requirements are tracked with a special speclog:// identifier of the requirement.  
