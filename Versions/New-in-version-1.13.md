@@ -23,7 +23,7 @@ Bugfixes and small improvements
 * Formatting of acceptance criteria is now retained in Word export
 * Performance improvements for cloning repositories
 * Progress indicator when cloning repositories
-* Ctrl-space now displays all available actors
+* Ctrl-space now displays all available tags
 * Change Requirement Type command is now also available in detail view
 * ServerManager.exe upgrade now displays error and prevents upgrade, if license key is missing or not valid for the new release to be upgraded to
 * SpecLog client does not upgrade repository file, when license is not valid with the new release anymore
