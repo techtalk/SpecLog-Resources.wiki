@@ -2,7 +2,7 @@ _Note:_ The GIT plugin currently only supports authentication with username/pass
 
 The plugin clones and regularly fetches the configured git repository to a folder in the SpecLog Server. The linked Gherkin files will be synchronized to the shared SpecLog repository from this folder based on the Gherkin file paths (relative to the git repository root) specified when linking a Gherkin file.
 
-If you have configured SpecLog to synchronize the requirements with TFS work items and the TFS project uses git source control, you have to configure this plugin as well in order to synchronize the Gherkin files. When linking the file, you have to chose `Git` as link type.
+If you have configured SpecLog to synchronize the requirements with TFS work items and the TFS project uses git source control, you have to configure this plugin as well in order to synchronize the Gherkin files. When linking the file, you have to chose `Git repository` as link type.
 
 ## Configuring the plugin
 
@@ -37,9 +37,9 @@ The user credential to be used to access the git repository (read-only), for non
 For accessing git repositories in TFS, you should specify the user name in `DOMAIN\user` form. If the user name is not specified, the plugin tries to access the TFS git repository with the SpecLog service user credentials.
 
 ## Linking a Gherkin file
- 
- local git repository c:\git\myProject
- link file c:\git\myProject\Specs\MyFeature.feature
- 
- path to enter into link dialog: Specs\MyFeature.feature
- SpecLog does not care about the client path, this is just an example
+
+The _Link Gherkin File_ button can be used to link a Gherkin file from a synchronized git repository. In the dialog, the `Git repository` has to be selected as a provider and the file path of the Gherkin (.feature) file has to be specified as path. The path has to be relative to the git repository root folder, e.g. `src\Specs\MyFeature.feature`. Both forward (`/`) and backslash (`\`) can be used in the path.
+
+_Note:_ While it is practical to take the file path from a local clone of the git repository, the plugin synchronizes the Gherkin files from the remote git repository, so you have to push changes in the Gherkin files in order to be visible in SpecLog. 
+
+After linking a gherkin file, you might need to wait a few minutes to see the linked result.
