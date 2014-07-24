@@ -1,40 +1,42 @@
+_Note:_ The GIT plugin currently only supports authentication with username/password over http and https. SSH authentication is not supported at the moment.
 
-The GIT plugin currently only supports authentication with username/password over http and https. SSH authentication is not supported at the moment.
+The plugin clones and regularly fetches the configured git repository to a folder in the SpecLog Server. The linked Gherkin files will be synchronized to the shared SpecLog repository from this folder based on the Gherkin file paths (relative to the git repository root) specified when linking a Gherkin file.
 
-will just clone repo without checking it out
+If you have configured SpecLog to synchronize the requirements with TFS work items and the TFS project uses git source control, you have to configure this plugin as well in order to synchronize the Gherkin files. When linking the file, you have to chose `Git` as link type.
 
-when it tries to sync, then it will check out
+## Configuring the plugin
 
-there should be a .git folder -> first link file
+### Remote Location
 
-location is relative path based on checkout path
+The git clone URL has to be specified here, e.g. `https://github.com/techtalk/SpecFlow.git`.
 
-when using TFS GIT, you also need to configure this plugin.
-when linking the feature file, you're specifying the type of plugin to use for sync
+### Repository Path
 
-----
+This setting should contain a folder path on the SpecLog server, that the plugin will use to checkout the git repository. If the folder does not exist, the plugin will create it. If the folder already exists, it has to be empty initially. The plugin will initialize this folder as a git repository.
 
-configuring the plugin
+_Note:_ If a non-empty folder is specified, the following error will be reported in the event log of the SpecLog Server:
 
-Repository Path
-server on the folder, which the plugin uses internally, maybe can be even left empty and we use a temp location then, needs to be empty initially! plugin exception-> clean it up ()
-12/5/2013 10:34:29 PM: [Error] The plugin 'SpecLog.GitPlugin' (repo: 0d1c903a-c4e3-4cdd-994d-1f5b5da0bdd7) failed to start: LibGit2Sharp.LibGit2SharpException: An error was raised by libgit2. Category = Invalid (Error).
+```
+[Error] The plugin 'SpecLog.GitPlugin' (repo: 0d1c903a-c4e3-4cdd-994d-1f5b5da0bdd7) failed to start: 
+LibGit2Sharp.LibGit2SharpException: An error was raised by libgit2. Category = Invalid (Error).
 'C:/speclog/git' exists and is not an empty directory
-   at LibGit2Sharp.Core.Ensure.HandleError(Int32 result)
-   at LibGit2Sharp.Core.Proxy.git_clone(String url, String workdir, GitCloneOptions opts)
-   at LibGit2Sharp.Repository.Clone(String sourceUrl, String workdirPath, Boolean bare, Boolean checkout, TransferProgressHandler onTransferProgress, CheckoutProgressHandler onCheckoutProgress, Credentials credentials)
-   at SpecLog.GitPlugin.Server.GitRepositoryGherkinFileProvider.<GetRepository>b__0(Credentials cred)
-   at SpecLog.GitPlugin.Server.GitRepositoryGherkinFileProvider.NetworkOperation(Action`1 action)
-   at SpecLog.GitPlugin.Server.GitRepositoryGherkinFileProvider.GetRepository()
-   at SpecLog.GitPlugin.Server.GitRepositoryGherkinFileProvider..ctor(ILogger logger, IGitRepositoryGherkinFileProviderConfiguration configuration)
-   at SpecLog.GitPlugin.Server.GherkinFileGitPollingSynchronizerFactory.CreateSynchronizer(IGherkinFilePollerConfiguration pollerConfiguration, IGitRepositoryGherkinFileProviderConfiguration providerConfiguration)
-   at SpecLog.GitPlugin.Server.GitGherkinLinkProvider.Start(GitPluginConfiguration config)
-   at SpecLog.GitPlugin.Server.GitPlugin.OnStart()
-   at TechTalk.SpecLog.Server.Services.PluginInfrastructure.PluginRuntime.StartPlugin(PluginEnvironment pluginEnvironment).
- 
- 
- ---
- linking a gherkin file
+```
+
+### Branch
+
+The git remote branch name has to be specified here, e.g. `master`.
+
+### Update Interval
+
+The polling interval in minutes.
+
+### Git User
+
+The user credential to be used to access the git repository (read-only), for non-public repositories.
+
+For accessing git repositories in TFS, you should specify the user name in `DOMAIN\user` form. If the user name is not specified, the plugin tries to access the TFS git repository with the SpecLog service user credentials.
+
+## Linking a Gherkin file
  
  local git repository c:\git\myProject
  link file c:\git\myProject\Specs\MyFeature.feature
