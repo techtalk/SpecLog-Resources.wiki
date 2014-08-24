@@ -1,4 +1,5 @@
-Version 1.13.82, released on 4th of July 2014
+Version 1.13.104, released on 24th of August 2014  
+Version 1.13.82, released on 4th of July 2014  
 ***
 Note: v1.12 has not been released publicly
 
@@ -39,6 +40,9 @@ Bugfixes and small improvements
 * Fixed: occassionally occuring synchronization errors (Could not perform synchronisation step 'UpdateChangesStep': System.InvalidOperationException: Collection was modified after the enumerator was instantiated.)
 * Fixed: rarely occuring "database locked" exceptions on client and server
 * Fixed: thread safety issue in RestSharp library caused error in JIRA synchronization (TechTalk.JiraRestClient.JiraClientException: Transport level error: Collection was modified; enumeration operation may not execute.)
+* Fixed: exception when pasting text from clipboard
+* Fixed: requirement details view not updated properly after synchronizing updates from server (UI refresh problem)
+
 
 **Upgrading server and client**
 This release requires the server database schema to be upgraded. Please refer to the [[upgrading the server section|Upgrade-Installation]] for further details.  
