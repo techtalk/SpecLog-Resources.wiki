@@ -32,6 +32,11 @@ Bugfixes and small improvements
 * Better error message when repository file cannot be created (e.g. trying to save to a readonly location)
 * Better error message when attempting to re-publish the same repository on the same server
 * Synchronization plugin automatically recovers from consistency errors with workitem tracking system (TFS, JIRA)
+* Image attachments are saved as jpeg instead of bmp
+* Warning/resize of image attachments wider than 1920px
+* Allow paranthesis in requirement id
+* Link to help in main menu
+* Simplified installer options (no sub-options for client/server installer components)
 * Fixed: default requirement Ids diverged after duplicating a requirement, causing requirement Ids to be suffixed with (2)
 * Fixed: memory leak on client
 * Fixed: occasionally occuring exception on client: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
@@ -40,6 +45,10 @@ Bugfixes and small improvements
 * Fixed: occassionally occuring synchronization errors (Could not perform synchronisation step 'UpdateChangesStep': System.InvalidOperationException: Collection was modified after the enumerator was instantiated.)
 * Fixed: rarely occuring "database locked" exceptions on client and server
 * Fixed: thread safety issue in RestSharp library caused error in JIRA synchronization (TechTalk.JiraRestClient.JiraClientException: Transport level error: Collection was modified; enumeration operation may not execute.)
+* Fixed: Labels disappear in SpecLog when requirement has been closed in JIRA
+* Fixed: Change requirement type should be also available in requirement detail view
+* Fixed: Exception when newly repository file cannot be written
+* Fixed: Wrong user story is opened when scrolling down a long requirement list and trying to open by clicking on user story id.
 * Fixed: exception when pasting text from clipboard
 * Fixed: requirement details view not updated properly after synchronizing updates from server (UI refresh problem)
 
