@@ -28,7 +28,7 @@ The synchronization requires the following core fields in the template:
 * `Summary` - will be synchronized with the [[field specified as header in the card template|Customize-Card-Templates]] (only SpecLog -> JIRA)  
 * `Description` - will be synchronized with the [[fields and prefixes specified in the card template to be displayed on the card|Customize-Card-Templates]] (only SpecLog -> JIRA)  
 * `Original Estimate` - will be synchronized with the estimate specified for the requirement (SpecLog -> JIRA and JIRA -> SpecLog)  
-* `Remaining Estimate` - will be synchronized with the estimate specified for the requirement (only SpecLog -> JIRA, updates in JIRA and NOT synchronized back to SpecLog)  
+* `Remaining Estimate` - will be synchronized with the estimate specified for the requirement (only SpecLog -> JIRA, updates in JIRA are NOT synchronized back to SpecLog)  
 * `Labels` - will be synchronized with the tags specified for the requirement (SpecLog -> JIRA and JIRA -> SpecLog)  
 
 For example, a requirement synchronized to an issue looks like this in the JIRA client:
