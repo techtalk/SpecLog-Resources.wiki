@@ -98,8 +98,8 @@ The user configured for the plugin to perform synchronization with TFS should ha
 * Member of the `tfs service accounts` group
 * For impersonation the account should have the `Make requests on behalf of others` permission (which is granted by default to users within the `tfs service accounts` group)
 
-In order to troubleshoot permission problems in TFS synchronization, we recommend to first test synchroniation with your own TFS user account as the plugin service user:
-You can first verify, that this user can access the TFS project interactively. Then the sync service should be also able to synchronize requirements from SpecLog to TFS with that user(impersonation might not work, though).
+In order to troubleshoot permission problems in TFS synchronization, we recommend to first test synchronization with your own TFS user account as the plugin service user:
+You can first verify, that this user can access the TFS project interactively. Then the sync service should be also able to synchronize requirements from SpecLog to TFS with that user (impersonation might not work, though).
 
 
 
@@ -127,7 +127,7 @@ If a TFS user cannot be matched and impersonation is enabled, the plugin will fa
 <a id="SyncSchedule"></a>
 ###Configure synchronization schedule
 
-Since SpecLog continously saves user input as update commands (implicit save), and TFS requires to explicitly save changes to a work item, 
+Since SpecLog continuously saves user input as update commands (implicit save), and TFS requires to explicitly save changes to a work item, 
 the synchronization plugin needs to follow a specific schedule, after which implicitly saved SpecLog updates are written to TFS.
 
 Modifying this schedule affects how quickly changes are synchronized from SpecLog to TFS, and also how big the update history of the work items in TFS grow (shorter update intervals yield a longer history).
