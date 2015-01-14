@@ -41,7 +41,7 @@ SpecLog provides two different plugins for synchronizing with TFS:
 
 To configure the plugin:
 
-1. The plugin assemblies need to be located in the SpecLgo server's `/Plugins` folder (note: the plugins are already there after installation, unless you deselected them during installation)
+1. The plugin assemblies need to be located in the SpecLog server's `/Plugins` folder (note: the plugins are already there after installation, unless you deselected them during installation)
 2. Select [[/ScreenShots/ManageRepositoriesCommand.png]] and connect to the SpecLog server
 3. Select __Configure plugins__ for the repository you want to synchronize work items with:  
 [[/Screenshots/ManageRepositoriesConfigurePlugins.png]]  
