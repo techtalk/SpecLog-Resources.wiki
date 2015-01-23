@@ -5,6 +5,7 @@ SpecLog requirements can be synchronized with a work item tracking system throug
 The following work-item tracking systems are currently supported:
 
 * Microsoft Team Foundation Server 2010, 2012 and 2013 (or later)
+* Microsoft Visual Studio Online (Team Foundation Services, visualstudio.com)
 * Atlassian JIRA 5.2 (or later)
 
 Please <a href="http://www.speclog.net/discuss">contact us</a> if you require support for different templates or work item tracking systems.
@@ -42,8 +43,19 @@ Select "Synchronize Requirements" from the plugin menu in the "Configure plugins
 
 Workitem synchronization currently provides the following mechanims:
 
-* Forward synchronization from SpecLog to the work item tracking system: requirements (title, actor, goal, value, tags, acceptance criteria with attachments, estimates, parent/refinements and relations)
-* Backward synchronization from the work item tracking system to SpecLog: updates to requirements created initially in SpecLog (TFS v2), estimates and tags (JIRA), requirement estimates only (TFS v1)  
+* Forward synchronization from SpecLog to the work item tracking system: 
+	* requirements:
+		* title, 
+		* actor, goal, value, 
+		* tags, 
+		* acceptance criteria with attachments, 
+		* estimates, 
+		* parent/refinements and relations
+* Backward synchronization from the work item tracking system to SpecLog: 
+	* estimates and tags (JIRA)
+	* requirement estimates only (TFS V1)  
+	* updates to requirements created initially in SpecLog (TFS V2)
+	* automatically create requirements from new TFS work items (TFS V2 with `Create requirements from new TFS Work Items` enabled) 
 
 The plugin works like yet another SpecLog client that connects to the shared repository. Updates received from the server are forwarded to the configured work item tracking system as updates.
 The plugin might combine individual updates before forwarding them to work item tracking systems, in order to shorten the change history (this depends on the individual plugin implementation).
