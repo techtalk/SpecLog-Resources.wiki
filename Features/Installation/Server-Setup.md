@@ -94,36 +94,36 @@ Note that the existing admin user will be overwritten and the previously generat
 
 ###Troubleshooting server setup problems
 
-To analyse problems during setup, it is recommended to run the server first from the console, before running as a service, as all errors are logged to the console then:  
+To analyse problems during setup, it is recommended to run the server first from the console, before running as a service, as all errors are logged to the console then. You can run the server from an *admin console* (cmd - Run as administrator) as follows:  
 `>SpecLog.Server.exe /console`
 
-Extended logging can be configured in `syncservice.entlib.config` for troubleshooting. For example, with the following configuration changes the server will provide detailed logging into: `%LOCALAPPDATA%\SpecLog\service.log`
+Extended logging can be configured in `service.entlib.config` for troubleshooting. For example, with the following configuration changes the server will provide detailed logging into: `%LOCALAPPDATA%\SpecLog\service.log`
 
 * Change `filter="Information"` to `filter="All"`
 
-            <add name="FlatFile TraceListener" fileName="%LOCALAPPDATA%\SpecLog\service.log"
+            <add name="FlatFileTraceListener" fileName="%LOCALAPPDATA%\SpecLog\service.log"
              filter="All"
              rollFileExistsBehavior="Increment" rollInterval="Day" rollSizeKB="1024" traceOutputOptions="None"
              formatter="Text Formatter" header="----------------------------------------" footer="----------------------------------------"
              listenerDataType="Microsoft.Practices.EnterpriseLibrary.Logging.Configuration.RollingFlatFileTraceListenerData, Microsoft.Practices.EnterpriseLibrary.Logging" type="Microsoft.Practices.EnterpriseLibrary.Logging.TraceListeners.RollingFlatFileTraceListener, Microsoft.Practices.EnterpriseLibrary.Logging" />
 
-* Add `<add name="FlatFile TraceListener" />`
+* Add `<add name="FlatFileTraceListener" />`
 
             <specialSources>
               <allEvents switchValue="All" name="All Events">
                 <listeners>
                   <add name="Console Writer Trace Listener" />
-                  <add name="FlatFile TraceListener" />
+                  <add name="FlatFileTraceListener" />
                   <!-- <add name="Email Trace Listener" />-->
                 </listeners>
               </allEvents>
 
-* Add `<add name="FlatFile TraceListener" />`
+* Add `<add name="FlatFileTraceListener" />`
 
             <errors switchValue="All" name="Logging Errors &amp; Warnings">
                 <listeners>
                     <add name="EventLogListener" />
-                    <add name="FlatFile TraceListener" />
+                    <add name="FlatFileTraceListener" />
                 </listeners>
             </errors>
 
