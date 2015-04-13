@@ -1,36 +1,35 @@
 A secure connection using https can be configured for:
 
 * communication between client and server
-* communication between server and tfs work item synchronization (see [[Synchronization-Workitems]])
-
+* communication between server and TFS work item synchronization (see [[Synchronization-Workitems]])
 
 
 ###Securing communication between client and server over https
 
-Preparation: the following instructions assume that you are familiar with setting up and using the certificate infrastructure of Windows.
+The following instructions assume that you are familiar with setting up and using the certificate infrastructure of Windows.
 
-#### Step 1: Install certificate on the server that is used for securing the connection
-You need to have a valid SSL certificate installed on the SpecLog server machine, to secure communication over https.
-It is recommended to use a certificate from a **trusted root certification authority**, so that clients can connect to the server without further configuration.
+#### Step 1: Install certificate on the server for securing the connection
+You need a valid SSL certificate installed on the SpecLog server machine to secure communication over https.
+We recommended using a certificate from a **trusted root certification authority** to allow clients to connect to the server without further configuration.
 
 You can also create your own SSL certificate on the server, using the makecert command:
    `>makecert -r -pe -n "CN=YourServerURL" -b 01/01/2000 -e 01/01/2050 -eku 1.3.6.1.5.5.7.3.1 -ss my -sr localMachine -sky exchange -sp "Microsoft RSA SChannel Cryptographic Provider" -sy 12
    
-* Replace `YourServerURL` with the address of the server. E.g. `CN=myspeclogserver.acme.org`
+* Replace `YourServerURL` with the address of the server, e.g. `CN=myspeclogserver.acme.org`
 
-If you create your own certificate, you will also need make sure that the clients connecting to the server trust this self-issued certificate. E.g. by importing the certificate on each client to the "Trusted Root Certification Authorities/Certificates" location of the "Local Computer" certificate store of the client.
+If you create your own certificate, you will also need ensure that clients connecting to the server trust this self-issued certificate, e.g. by importing the certificate into the "Trusted Root Certification Authorities/Certificates" location in the "Local Computer" certificate store on each client.
 
 
 #### Step 2: Bind the certificate to the server port
-You need to bind the certificate that should be used to the port the server is listening to.
+You need to bind the certificate to the port the server is listening to.
 
 Execute the following command on the server in an elevated rights command window to bind the certificate:
    `>netsh http add sslcert ipport=0.0.0.0:<port number> certhash=<thumbprint> appid={7a429750-90e5-4a04-b6dc-03b3338d7c83}
  
- * Replace `<port number>` with the port, the server is listening to. E.g. `ipport=0.0.0.0:4242'
- * Replace `<thumbprint>` with the thumbprint value of the certificate you are using (step1). E.g. `certhash=810bbbfd1a68f7a27bb0507f29e695ce164a5ca8`
+ * Replace `<port number>` with the port the server is listening to, e.g. `ipport=0.0.0.0:4242'
+ * Replace `<thumbprint>` with the thumbprint value of the certificate you are using (step1), e.g. `certhash=810bbbfd1a68f7a27bb0507f29e695ce164a5ca8`
  
- You can list already bound certificates at a given port using the following command:
+ To list those certificates already bound to a specific port, use the following command:
    `>netsh http show sslcert ipport=0.0.0.0:<port number>
  
  
@@ -50,14 +49,14 @@ If there are any existing http reservations for the port, you have to delete the
  To register the port with the correct URI scheme for the server user, use the following command:
     `>netsh http add urlacl url=https://+:4242/ user=<user>
     
- * You need to replace `<user>` with USERDOMAIN\USERNAME, e.g. `user=MyDomain\MyUserName`
- * If you want to register for the current interactive user, you can also use: `user=%USERDOMAIN%\%USERNAME%`
+ * Replace `<user>` with USERDOMAIN\USERNAME, e.g. `user=MyDomain\MyUserName`
+ * If you want to register for the current interactive user, you can also use `user=%USERDOMAIN%\%USERNAME%`
  
  
 #### Step 4: Enable transport level security in SpecLog.Server.exe.config
-The `SpecLog.Server.exe.config` file has to be modified to enable transport level security over http (https).
+YOu need to modify the `SpecLog.Server.exe.config` file to enable transport level security over http (https).
  
-In the `<appSettings/>` element, you need to set `SecureUrlSchema` to `true`:
+In the `<appSettings/>` element, set `SecureUrlSchema` to `true`:
 
 
            <appSettings>
@@ -70,7 +69,7 @@ In the `<appSettings/>` element, you need to set `SecureUrlSchema` to `true`:
 
 
 #### Step 5: Enable transport level security for Server Access und Repository Access management client
-Don't forget to also update the connection string for any server access and repository access client you are running from the command line:
+You also need to update the connection string for any server access and repository access client you are running from the command line:
 
 * [[Server Access Management]] in `SpecLog.UserManager.exe.config`
 * [[Repository Access Management]] in `SpecLog.AccessManager.exe.config`
