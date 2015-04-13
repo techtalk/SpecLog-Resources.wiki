@@ -1,16 +1,16 @@
-SpecLog allows [[sharing repositories|Shared-Repository]] between clients using a server.
+SpecLog allows [[repositories to be shared|Shared-Repository]] between clients using a server.
 
-To install a server for hosting shared repositories:  
+To install a server to host shared repositories:
 
-* [[Setup the SpecLog server|Server-Setup]]
-* [[Configure access to the server for the clients|Server-Access-Management]]
-* [[Configure per-repository access for the clients|Repository-Access-Management]]
-* Decide for [[per-user or per-server licensing after the evaluation period|Licensing-And-Evaluation]]
-* Don't  forget to configure a regular [[Server-Backup]]
-* Review our [[recommendations for operating a SpecLog server|Server-Operations]].
+1. [[Set up the SpecLog server|Server-Setup]]
+2. [[Grant clients access to the server|Server-Access-Management]]
+3. [[Configure per-repository access for the clients|Repository-Access-Management]]
+4. Configure regular [[server backups|Server-Backup]]
 
-Optionally you can also configure for shared repositories:  
+The following optional settings can also be configured for shared repositories:
+* [[Work item synchronisation|Synchronization-Workitems]]
+* Source control synchronisation for Gherkin feature files
 
-* [[Work item synchronization|Synchronization-Workitems]]
-* Source control synchronization for Gherkin feature files
+Two license models are available for granting access to shared repositories; server licenses and client licenses. [[Use the evaluation period|Licensing-And-Evaluation]] to determine which model best suits your needs.
 
+Review our [[recommendations for operating a SpecLog server|Server-Operations]] for more details.

@@ -1,7 +1,7 @@
-The SpecLog server provides an extensible plug-in infrastructure to connect with other systems
-and to allow configuring individual per-repository services.
+The SpecLog server provides an extensible plug-in infrastructure for connecting with other systems
+and configuring individual per-repository services.
 
-Currently the following plugins are available
+The following plugins are currently available:
 
 * Git Gherkin Synchronization (SpecLog.GitPlugin)  
 * [[Html Export|Html-Export]] (SpecLog.HtmlExport)  
@@ -12,13 +12,13 @@ Currently the following plugins are available
 
 ###Configuring plugins
 
-Plugins are configured per repository, as they are running as a separate instance for each repository.
+Plugins are configured per repository, as they run as a separate instance for each repository.
 
 To configure plugins:
 
 * Select "Manage repositories" from the main menu: [[/Screenshots/ManageRepositoriesCommand.png]]  
-* Select "Configure plugins" for the repository you want to configure a plugin for:  
+* Select "Configure plugins" for the repository whose plguins you want to configure:  
 [[/Screenshots/ManageRepositoriesConfigurePlugins.png]]  
 
-* Select "Configure" for the type of plugin you want to configure:  
+* Select "Configure" for the plugin you want to configure:  
 [[/ScreenShots/ManageRepositoriesPluginConfigurationHtml.png]]  

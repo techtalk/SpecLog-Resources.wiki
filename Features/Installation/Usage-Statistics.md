@@ -1,10 +1,7 @@
-You can enable that SpecLog sends anonymous usage statistics, which helps us improving SpecLog.
+When installing SpecLog, you will be asked whether you want to submit anonymous usage statistics to help imporve SpecLog.
 
-During installation you're asked whether you want to enable usage statistics.
-
-After installation, this setting can be reviewed and changed using [[/ScreenShots/MainMenuRepositorySettings.png]]  
-"Repository settings" - "Allow (anonymous) reporting":
+To review and change this setting after installation, open the Repository settings ([[/ScreenShots/MainMenuRepositorySettings.png]]). The option is called "Allow (anonymous) usage reporting".
 
 [[/ScreenShots/RepositorySettingsDialog.png]]  
 
-Note that allowing usage statistics is a global setting for each client, and does not depend on the repository opened by the client.
+Note that this setting applied to the client globally; it is not repository-specific.

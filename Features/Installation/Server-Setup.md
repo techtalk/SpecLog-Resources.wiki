@@ -1,24 +1,27 @@
-To setup a SpecLog server, you need to initialize the server database and configure a service URL and port where the server should listen for clients.
+To set up a SpecLog server, you need to initialize the server database and configure a service URL and port where the server should listen to requests from clients.
 
 ###Prerequisites
 
 - .NET 4.0 runtime installed on the server machine
 - Microsoft SQL Server 2008 (or later, any edition) accessible from the server machine for hosting repositories
 
-###Setup steps
+###Installing the SpecLog package
+You can install SpecLog using the installer wizard or by copying the files from another installation's `/Server` directory. To use the installer:
 
-1. Install SpecLog on the server machine using the [[downloaded installer package|Client-Installation]] with the "SpecLog Server" installer option enabled.
-Make sure all the plug-ins you require are selected.
-The "SpecLog Management" feature, containing the administrative command line tools, will always be automatically installed with the server component, but you can install them separately as well.<br/>
+1. Download the SpecLog installer from [[here|www.speclog.net/download]].
+2. Run the installer on the server.
+3. Enable the "SpecLog Server" installer option. The "SpecLog Management" feature (containing the administrative command line tools) is automatically installed if you install the SpecLog server. It is available as a separate option so you can install it without the server.
+4. Make sure all the plugins you require are selected and complete the installation.
+<br/>
 [[/Screenshots/SetupComponentSelectionDialog.png]]  
-Alternatively you can also just copy the files of the `/Server` directory created by the installer on another machine to the desired location on the server (the installer does not update any configuration during installation that would need to be transferred additionally).
 
-2. Initialize SpecLog server database with the [[SpecLog ServerManager]] tool
+###Setting up the server database
+
+1. Initialize SpecLog server database with the [[SpecLog ServerManager]] tool
 	- Open a command prompt with administrator permissions
 	- Change directory to the SpecLog server folder, e.g.:  
 	  `>cd C:\Program Files\TechTalk\SpecLog\Server`  
 	- initialize the SpecLog server database with the command line, e.g.:
-	
 ````>SpecLog.ServerManager.exe initialize http://myserver:4242 /connection:"Data Source=MyServer;Database=SpecLog;Trusted_Connection=True"````
 
   - The first parameter is the URL of the SpecLog server service (e.g http://mySpecLogServerUrl:4242) that is written to the `admin.sltoken` file that is generated when initializing the server database.
@@ -51,7 +54,7 @@ Alternatively you can also just copy the files of the `/Server` directory create
                       <!-- <add key="PluginRepositoryFolder" value="C:\ProgramData\TechTalk\SpecLog" /> -->
            </appSettings>
 
-5. Refer to [[Secure-Server-Connection]] if you want run the server using SSL/https.
+5. Refer to [[Secure Server Connection|Secure-Server-Connection]] if you want run the server using SSL/https.
 
 6. Configure the `SpeclogServerUrl` key in the files: `SpecLog.UserManager.exe.config` and `SpecLog.AccessManager.exe.config` according to the `ServiceUrlPort` configured in step 4 and the service URL configured in step 2.
 
@@ -94,36 +97,36 @@ Note that the existing admin user will be overwritten and the previously generat
 
 ###Troubleshooting server setup problems
 
-To analyse problems during setup, it is recommended to run the server first from the console, before running as a service, as all errors are logged to the console then:  
+To analyse problems during setup, it is recommended to run the server first from the console, before running as a service, as all errors are logged to the console then. You can run the server from an *admin console* (cmd - Run as administrator) as follows:  
 `>SpecLog.Server.exe /console`
 
-Extended logging can be configured in `syncservice.entlib.config` for troubleshooting. For example, with the following configuration changes the server will provide detailed logging into: `%LOCALAPPDATA%\SpecLog\service.log`
+Extended logging can be configured in `service.entlib.config` for troubleshooting. For example, with the following configuration changes the server will provide detailed logging into: `%LOCALAPPDATA%\SpecLog\service.log`
 
 * Change `filter="Information"` to `filter="All"`
 
-            <add name="FlatFile TraceListener" fileName="%LOCALAPPDATA%\SpecLog\service.log"
+            <add name="FlatFileTraceListener" fileName="%LOCALAPPDATA%\SpecLog\service.log"
              filter="All"
              rollFileExistsBehavior="Increment" rollInterval="Day" rollSizeKB="1024" traceOutputOptions="None"
              formatter="Text Formatter" header="----------------------------------------" footer="----------------------------------------"
              listenerDataType="Microsoft.Practices.EnterpriseLibrary.Logging.Configuration.RollingFlatFileTraceListenerData, Microsoft.Practices.EnterpriseLibrary.Logging" type="Microsoft.Practices.EnterpriseLibrary.Logging.TraceListeners.RollingFlatFileTraceListener, Microsoft.Practices.EnterpriseLibrary.Logging" />
 
-* Add `<add name="FlatFile TraceListener" />`
+* Add `<add name="FlatFileTraceListener" />`
 
             <specialSources>
               <allEvents switchValue="All" name="All Events">
                 <listeners>
                   <add name="Console Writer Trace Listener" />
-                  <add name="FlatFile TraceListener" />
+                  <add name="FlatFileTraceListener" />
                   <!-- <add name="Email Trace Listener" />-->
                 </listeners>
               </allEvents>
 
-* Add `<add name="FlatFile TraceListener" />`
+* Add `<add name="FlatFileTraceListener" />`
 
             <errors switchValue="All" name="Logging Errors &amp; Warnings">
                 <listeners>
                     <add name="EventLogListener" />
-                    <add name="FlatFile TraceListener" />
+                    <add name="FlatFileTraceListener" />
                 </listeners>
             </errors>
 
