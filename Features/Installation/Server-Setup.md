@@ -13,7 +13,7 @@ You can install SpecLog using the installer wizard or by copying the files from 
 3. Enable the "SpecLog Server" installer option. The "SpecLog Management" feature (containing the administrative command line tools) is automatically installed if you install the SpecLog server. It is available as a separate option so you can install it without the server.
 4. Make sure all the plugins you require are selected and complete the installation.
 <br/>
-[[/Screenshots/SetupComponentSelectionDialog.png]]  
+[[/ScreenShots/SetupComponentSelectionDialog.png]]  
 
 ###Setting up the server database
 
