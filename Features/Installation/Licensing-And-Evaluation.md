@@ -9,7 +9,7 @@ During the evaluation period, you can only use [[server generated user token fil
 
 There are two type of licenses available:
    - **Client license:** Clients with their own license can access any server without the server requiring an additional license (per-user licensing)
-   - **Server license:** Servers with their own license can grant access to up to 100 clients that do not have their own license (per-server licensing)
+   - **Server license:** Servers with their own license can grant access to up to a defined number of clients that do not have their own license (per-server licensing).
 
 Server and client licensing can be combined on a single server.
 
@@ -32,7 +32,7 @@ After successfully registering the license key, the client generates an `.sltoke
 
 ####Server license (per-server licensing)
 
-The server license is installed on the server and allows up to 100 users to access repositories on the server without requiring a separate client license.
+The server license is installed on the server and allows a defined number of users to access repositories on the server without requiring a separate client license.
 
 The server license is delivered as a license key that is issued to a specific licensee name.
 
