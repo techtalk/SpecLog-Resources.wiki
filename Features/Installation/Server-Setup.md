@@ -134,4 +134,4 @@ Don't forget to disable extend logging when finishing analysis!
 
 
 ###Server backup and restore
-Don't  forget to configure a regular [[Server-Backup]]
+Don't  forget to configure a regular [[Server Backup]]
