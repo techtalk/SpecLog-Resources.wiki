@@ -79,7 +79,7 @@ You can install SpecLog using the installer wizard or by copying the files from 
 
 ###Running the server without administrative permissions
 
-To allow running the server without administrator permissions, run the following command in an administrator command line (required only once). This will enable the server to run as the selected user's account.  
+To allow running the server without administrator permissions, run the following command in an administrator command line (required only once). This will enable the server to run under the selected user's account.  
 `> netsh http add urlacl url=http://+:4242/ user=%USERDOMAIN%\%USERNAME%`
 
 
