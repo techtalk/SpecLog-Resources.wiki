@@ -1,6 +1,4 @@
-Setup instructions for [[work item tracking synchronization |Synchronization-Workitems]] with Microsoft Team Foundation Server.
-
-Learn more about the [[work item tracking synchronization in general here|Synchronization-Workitems]].
+This section covers synchronising work items with with Microsoft Team Foundation Server. More information on work item tracking synchronization in general can be found [[here|Synchronization-Workitems]].
 
 ###Supported TFS versions and templates
 
