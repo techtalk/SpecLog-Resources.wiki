@@ -2,7 +2,7 @@ This section covers synchronising work items with with Microsoft Team Foundation
 
 ###Supported TFS versions and templates
 
-The following TFS versions are currently supported by the SpecLog workitem synchronization:
+The following TFS versions are currently supported:
 
 * Microsoft Team Foundation Server 2010, 2012 and 2013 (or later)
 * Microsoft Visual Studio Online (Team Foundation Services, visualstudio.com)
@@ -12,41 +12,40 @@ The following TFS templates are supported:
 * __MSF for Agile Software Development v5.x__ or newer
 * __Microsoft Visual Studio Scrum 1.x__ or newer
 
-
-Later versions might be supported already, as well as customized templates. The TFS synchronization requires the following core fields in the template:
+Later versions might be supported already, as well as customized templates. Synchronising work items with TFS requires the following core fields in the template:
 
 * Title
 * Description
 * Acceptance Criteria
 * Estimate
 
-Additional validation rules in custom templates can cause errors in the synchronization, when these rules are violated by updates synchronized from SpecLog.
+Additional validation rules in custom templates can cause synchronisation errors if these rules are violated by updates synchronised from SpecLog.
 
-When synchronization errors are encountered, the plugin could log these errors to the SpecLog server logs (if you enable the [[logging|Server-Setup#troubleshooting-server-setup-problems]]), which usually helps to identify compatibility issues with a customized template.
+Synchronization errors can be logged by the plugin could in the SpecLog server logs (if [[logs|Server-Setup#troubleshooting-server-setup-problems]] are enabled ), which can helps identify compatibility issues with customized templates.
 
 <a id="pluginVersions"></a>
-###Different TFS synchronization plugins
+###TFS Synchronization Plugin Versions
 
-SpecLog provides two different plugins for synchronizing with TFS:  
+SpecLog provides two different plugins for synchronising work items with TFS:  
 
-* "SpecLog.TFSPlugin.V2": This plugin is recommended to be used for TFS synchronization in general. It provides bi-directional synchronization (also supports creation of SpecLog requirements from newly created TFS work items) and cumulates multiple SpecLog updates into single TFS workitem updates.
-* "SpecLog.TFSPlugin.V1": This plugin is provided for backwards compatibility with previous SpecLog releases. It provides uni-directional synchronization (SpecLog to TFS) for requirements and back synchronization of estimates (TFS to SpecLog). Also, SpecLog updates are only cumulated into single TFS workitem updates when they occur 
+* "SpecLog.TFSPlugin.V2": This plugin is recommended for synchronisation with TFS. Synchronisation is bi-directional (including creating SpecLog requirements from new TFS work items) and collates multiple SpecLog updates into a single TFS workitem update.
+* "SpecLog.TFSPlugin.V1": This plugin is provided for backwards compatibility with previous SpecLog releases. It provides uni-directional synchronization (SpecLog to TFS) for requirements, and back synchronization of estimates (TFS to SpecLog). Furthermore, individual SpecLog updates are synchronised as TFS work item updates whenever they occur.
 
 
 ###Configuring the SpecLog server plugin
 
-
-
 To configure the plugin:
 
-1. The plugin assemblies need to be located in the SpecLog server's `/Plugins` folder (note: the plugins are already there after installation, unless you deselected them during installation)
-2. Select [[/ScreenShots/ManageRepositoriesCommand.png]] and connect to the SpecLog server
+1. The plugin assemblies need to be located in the SpecLog server's `/Plugins` folder.  
+**Note:** the plugins automatically installed here unless you deselected them during installation.
+2. Select __Manage repositories__ from the menu and connect to the SpecLog server.
 3. Select __Configure plugins__ for the repository you want to synchronize work items with:  
 [[/ScreenShots/ManageRepositoriesConfigurePlugins.png]]  
-4. Select __Configure__ for the desired plugin you want to configure from the menu on the right:  
+4. Select __Configure__ for the plugin you want to configure from the menu on the right:  
 [[/ScreenShots/ManageRepositoriesPluginConfiguration.png]]  
-5. Fill in the necessary information to allow the service to access the TFS project:  
+5. Enter the necessary information to allow the service to access the TFS project:  
 [[/ScreenShots/TFSSynchronizationConfiguration.png]]  
+
 
 ####Configuration parameters (step 5) when using TFS on-premise:
 
