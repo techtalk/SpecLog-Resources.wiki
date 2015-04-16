@@ -28,7 +28,7 @@ Synchronization errors can be logged by the plugin in the SpecLog server logs (i
 
 SpecLog provides two different plugins for synchronising work items with TFS:  
 
-* "SpecLog.TFSPlugin.V2": This plugin is recommended for synchronisation with TFS. Synchronisation is bi-directional (including creating SpecLog requirements from new TFS work items) and collates multiple SpecLog updates into a single TFS workitem update.
+* "SpecLog.TFSPlugin.V2": This plugin is recommended for synchronisation with TFS. Synchronisation is bi-directional (including creating SpecLog requirements from new TFS work items) and collates multiple SpecLog updates into a single TFS work item update.
 * "SpecLog.TFSPlugin.V1": This plugin is provided for backwards compatibility with previous SpecLog releases. It provides uni-directional synchronization (SpecLog to TFS) for requirements, and back synchronization of estimates (TFS to SpecLog). Furthermore, individual SpecLog updates are synchronised as TFS work item updates whenever they occur.
 
 
