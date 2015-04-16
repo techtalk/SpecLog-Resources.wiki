@@ -79,28 +79,27 @@ You can install SpecLog using the installer wizard or by copying the files from 
 
 ###Running the server without administrative permissions
 
-To allow running the server without administrator permissions, run the following command in an administrator command line (required only once). This will enable the server to run under the selected user's account.  
-`> netsh http add urlacl url=http://+:4242/ user=%USERDOMAIN%\%USERNAME%`
+To allow the server to run without requiring administrator permissions, execute the following command from an administrator command prompt (required only once):  
+`> netsh http add urlacl url=http://+:4242/ user=%USERDOMAIN%\%USERNAME%`  
+This allows the server to run under the selected user's account.
 
-
-###Configuring the server for using https (secure transport protocol)
+###Configuring the server for HTTPS (secure transport protocol)
 
 You can enable a [[secure server connection]] using https for communication between client and server.
 
-
 ###Resetting the admin server token
 
-To [[manage users on the server|Server-Access-Management]], an administrator user token is required (`admin.sltoken`). The first admin user is created when the server database is initialized. If you lose this token, you can re-create a new admin user and token using the [[SpecLog ServerManager]], provided that you have access to the server database:  
+An administrator user token (`admin.sltoken`) is required to [[manage users on the server|Server-Access-Management]]. An administrator user is created when initializing the server database. If you lose this token, you can re-create a new admin user and token using the [[SpecLog ServerManager]] (provided that you have access to the server database) using the following command:  
 `>SpecLog.ServerManager.exe resetadmin http://MyServerURL`
 
-Note that the existing admin user will be overwritten and the previously generated `admin.sltoken` file will become invalid on the server.
+The existing admin user is overwritten and the previously generated `admin.sltoken` file is no longer valid on the server.
 
 ###Troubleshooting server setup problems
 
-To analyse problems during setup, it is recommended to run the server first from the console, before running as a service, as all errors are logged to the console then. You can run the server from an *admin console* (cmd - Run as administrator) as follows:  
+To analyse problems during setup, we recommended you first run the server from the console instead of as a service, as all errors are logged to the console in this case. Use the following command to run the server from an *admin console* (cmd - Run as administrator):  
 `>SpecLog.Server.exe /console`
 
-Extended logging can be configured in `service.entlib.config` for troubleshooting. For example, with the following configuration changes the server will provide detailed logging into: `%LOCALAPPDATA%\SpecLog\service.log`
+Logs are generated using Microsoft's Enterprise Library and can be configured in `service.entlib.config` for troubleshooting purposes. For example, the following configuration changes cause the server to write detailed logs to: `%LOCALAPPDATA%\SpecLog\service.log`
 
 * Change `filter="Information"` to `filter="All"`
 
@@ -130,8 +129,8 @@ Extended logging can be configured in `service.entlib.config` for troubleshootin
                 </listeners>
             </errors>
 
-Don't forget to disable extend logging when finishing analysis!
+**Note:** Don't forget to disable extend logging once you have finished analysing and troubleshooting!
 
 
 ###Server backup and restore
-Don't  forget to configure a regular [[Server Backup]]
+**Note:** Don't  forget to configure regular [[server backups|Server Backup]]!
