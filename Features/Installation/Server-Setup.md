@@ -9,11 +9,11 @@ To set up a SpecLog server, you need to initialize the server database and confi
 You can install SpecLog using the installer wizard or by copying the files from another installation's `/Server` directory. To use the installer:
 
 1. Download the SpecLog installer from [[here|www.speclog.net/download]].
-2. Run the installer on the server.
-3. Enable the "SpecLog Server" installer option. 
-**Note:** The "SpecLog Management" feature includes administrative command line tools, and is automatically installed along with the SpecLog server. This option is available separately to allow these tools to be installed without installing the server as well.
-<br>
-[[/ScreenShots/SetupComponentSelectionDialog.png]]  
+1. Run the installer on the server.
+1. Click on *Next* and accept the EULA.
+1. Enable the *SpecLog Server* installer option on the *Custom Setup* page.  
+**Note:** The *SpecLog Management* feature includes administrative command line tools, and is automatically installed along with the SpecLog server. This option is available separately to allow these tools to be installed without installing the server as well.
+1. Choose whether to you want to send anonymous analytical data to the development team at TechTalk to help improve SpecLog.
 
 ###Setting up the server database
 
