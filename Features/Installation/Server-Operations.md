@@ -5,7 +5,7 @@ The following contains some recommendations for operating a SpecLog server.
 The SpecLog server should run on a well-maintained and well-monitored server machine. The server should run as a Windows service for normal use, although it can also be run in a console for troubleshooting purposes.
 
 ###Backup
-Ensure that you configure regular backups of important system states (see [[Server-Backup]]).
+Ensure that you configure regular backups of important system states (see [[Server Backup]]).
 
 ###Logging and Monitoring
 Warnings and errors are logged using Microsoft Enterprise Library, and can be configured in `service.entlib.config` to help you troubleshoot any issues. For example, you can define that both warnings and errors are logged to file, while any errors are also sent to your administrator's e-mail address.
