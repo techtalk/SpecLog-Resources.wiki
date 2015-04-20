@@ -1,17 +1,10 @@
-SpecLog automatically upgrades data from previous versions.
-
-Depending on the changes in the new version, there might be some new concepts to be considered before upgrading:  
-
-* Upgrading from v1.0.x to v1.1.x  
-  * [[Repository access permissions|Repository-Access-Management]] have been introduced. When upgrading a server, all existing [["regular" server users|Server-Access-Management]] are granted "regular" role on each repository.
-  * The `.config` file structure for the server has changed. It is necessary to merge the previous server configuration into the new config files (update server URL and database connection strings).
-  
+SpecLog automatically upgrades data from previous versions. The structure of the `.config` files may however change between version, in which case you will need to update the new `.config` file with your settings after upgrading. If this step is required, it will be mentioned in the [[release notes|Previous-Versions]].  
 
 ###Upgrading the Client
  
-Newer clients will detect older repository files when opening and offer to upgrade the repository file. A backup of the original repository file is saved in the same directory with the `.bak` extension and will not be overwritten.
+When opening a repository file created in an older version of SpecLog, the client offers to upgrade the repository file. A backup of the original repository file is saved in the same directory with the `.bak` extension.
 
-[[Stand alone repositories|Stand-Alone-repository]] are upgraded by the client. In the case of [[shared repositories|Shared-Repository]], the client attempts to download a new local repository file cache from the server. If the server is unreachable or does not match the client version, the shared repository file cannot be upgraded and the client fails to open the local repository file.
+[[Stand alone repositories|Stand-Alone-repository]] are upgraded by the client. In the case of [[shared repositories|Shared-Repository]], the client attempts to download a new version of the repository from the server. If the server is unreachable or does not match the client version, the shared repository file cannot be upgraded and cannot be opened on the client.
  
  
 ###Upgrading the Server
