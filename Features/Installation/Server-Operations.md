@@ -8,7 +8,7 @@ The SpecLog server should run on a well-maintained and well-monitored server mac
 Ensure that you configure regular backups of important system states (see [[Server-Backup]]).
 
 ###Logging and Monitoring
-Warnings and errors are logged using Microsoft Enterprise library, and can be configured in `service.entlib.config` to help you troubleshoot any issues. For example, you can define that both warnings and errors are logged to file, while any errors are also sent to your administrator's e-mail address.
+Warnings and errors are logged using Microsoft Enterprise Library, and can be configured in `service.entlib.config` to help you troubleshoot any issues. For example, you can define that both warnings and errors are logged to file, while any errors are also sent to your administrator's e-mail address.
 
 The default e-mail address for error reports is `speclog-support@techtalk.at`.
 
