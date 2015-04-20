@@ -11,24 +11,20 @@ When opening a repository file created in an older version of SpecLog, the clien
  
 When upgrading the server:
  
-1. Synchronise outstanding changes on the clients:
-- Ensure that all outstanding changes are synchronized from the clients to the server **before** upgrading the server. Outstanding changes cannot be synchronized from older clients to the upgraded server!
+1. Synchronise outstanding changes on the clients: Ensure that all outstanding changes are synchronized from the clients to the server **before** upgrading the server, as you may not be able to synchronise them after upgrading the server.
 
 2. Create a backup of the following:
 - The server's database
 - The `.config` files from the server directory
 - The `admin.sltoken` from the server directory
-- Any files you have stored in the server directory (and its sub-directories)
+- Any other files you have added to the server directory (and its sub-directories) you want to keep
 - Local repository files used by plugins (e.g. TFS synchronization). By default, these are located in `%ALLUSERSPROFILE%\TechTalk\SpecLog`
 
 3. Install the new SpecLog version:
 - Stop the server service.
-- Install the new SpecLog release on the server.
-(Or just copy the contents of the server directory from a machine where you installed the new release into the directory where you run the service from on the server. In this it is recommended to clear the target directory before copying the new release files into it.)
+- Install the new SpecLog release on the server. (If you have installed the release on another machine, you can also copy the contents of the server directory from there to the appropriate directory on the server. In this case, delete all content from the target directory before copying the files.)
 
-4) Update the config files:
-- Most of the time, you will only need to copy your config files from the previous release (backed up in step 2) back to the server directory.
-- If the file structure has changed, you need to tranfer your previous settings (database connection string, server URL) to the new config files.
+4) Update the config files: In most cases, you can simply copy your old config files (backed up in step 2) back to the server directory. However if the file structure has changed, you will need to update the new config file with your previous settings (database connection string, server URL).
 
 5) Migrate the database:
 - Use SpecLog.ServerManager to upgrade the server database to the schema of the new SpecLog release:
