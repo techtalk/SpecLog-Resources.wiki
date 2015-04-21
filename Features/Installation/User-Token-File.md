@@ -66,9 +66,9 @@ The user token file contains the following information:
   <tr><th>Element name </th><th>Description</th></tr>
   <tr>
      <td valign="top"><code>ServerUrl</code></td>
-     <td>The URL of the server where the token is used for authentication. This value must match the _Server name_ specified in the connection dialog (which is also stored in the local repository cache file).
+     <td>The URL of the server where the token is used for authentication. This value must match the _Server name_ specified in the connection dialog (also stored in the local repository cache file).
      <p/>
-     Enter `*` as the URL to use the token for authentication on any server, unless a more specific token is installed.</td>
+     Token files generated on the client contain `*` as the URL. These tokens can be used to access any server.</td>
   </tr>
   
   <tr>
