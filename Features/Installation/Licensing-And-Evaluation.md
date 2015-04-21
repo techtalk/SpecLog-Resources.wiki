@@ -15,7 +15,7 @@ You can thus access the same server using both server and client licenses.
 
 You can [[purchase licenses|http://www.speclog.net/buy/]] directly through the SpecLog website.
 
-####Client License (per-user licensing)
+####Client License (Per-user Licensing)
 
 A client license is registered on the client and allows a single person to use SpecLog on any number of clients and to connect to any number of servers.
 
@@ -32,7 +32,7 @@ To register a client license:
 
 After successfully registering the license key, the client generates an `.sltoken` file in the `%AppData%\SpecLog\Tokens` directory, which can be used to [[authenticate the client with a SpecLog server|Server-Access-Management]].
 
-####Server License (per-server licensing)
+####Server License (Per-server Licensing)
 
 The server license is installed on the server and allows a certain number of users to access repositories on the server without requiring a separate client license. The server license is delivered as a license key issued to a specific licensee.
 
