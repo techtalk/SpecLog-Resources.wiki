@@ -3,7 +3,7 @@
 
 The evaluation period lasts for 30 days starting from the date of installation. During this period, both the client and server are fully functional, however you can only use [[server generated user token files|User-Token-File]] to work with [[shared repositories|Shared-Repository]]. Once the evaluation period is over, you can still open repositories, but the client will shut down after 5 minutes of use, and server generated licenses are no longer valid.
 
-Once the server evaluation period has expired, the server can only host repositories for clients with own valid user license. 
+Once the server evaluation period has expired, the server can only host repositories for clients with their own valid user license. 
 
 ###License Models
 
