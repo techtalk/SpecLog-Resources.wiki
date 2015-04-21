@@ -7,7 +7,7 @@ Once the server evaluation period has expired, the server can only host reposito
 
 ###License Models
 
-Two type of SpecLog licenses are available:
+Two types of SpecLog licenses are available:
    - **Client license:** A client license allows the client to access any server; no server-specific license is required (per-user licensing).
    - **Server license:** A server license allows you to grant access to the server to a specific number of clients; these clients do not require their own license (per-server licensing).
 
