@@ -26,13 +26,13 @@ You need to enable synchronisation for each individual requirement type using th
 <a id="ReSyncWorkItems"></a>
 ### Re-synchronising existing requirements to work items
 
-SpecLog only synchronises requirements from the repository to the work item tracking system when they are updated in SpecLog. If the associated work item exists already, it will be updated, otherwise the work item is added.
+SpecLog only synchronises requirements from the repository to the work item tracking system when they are updated in SpecLog. Existing work items are updated while new work items are added.
 
-You can force SpecLog to resynchronise all existing repository requirements to the configured work item system. To do so, select "Synchronize Requirements" from the plugin menu in the "Configure plugins" dialog of the repository.
+You can force SpecLog to resynchronise all existing repository requirements with your work item system. To do so, select "Synchronize Requirements" from the plugin menu in the "Configure plugins" dialog of the repository.
 
-This can be useful when:
+This can be useful if:
 
-* You already have a shared repository and configure work item synchronisation after having already added some requirements.
+* You already have a shared repository and have configured the synchronisation of work items after some requirements have been added.
 * You are [[publishing|publish-repository]] a [[stand-alone repository]] to a [[shared repository]] (where you can only set up work item synchronization after publishing).
 
 <a id="Mechanism"></a>
