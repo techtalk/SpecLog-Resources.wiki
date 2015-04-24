@@ -13,45 +13,45 @@ New features:
 * Read-only access for repositories
 * Publish repository as HTML on a (protected) server Url
 * Search for requirements that have specific properties defined
-* Advanced requirement search extended with new search options
+* New advanced requirement search options
 * Option to prevent regular users from publishing new repositories on the server (raised repository security)
 * Configure maximum allowed attachment size
 * New Word export template for printing story cards
 * Tool for troubleshooting TFS connection problems
 
-Bugfixes and small improvements
+Bug fixes and small improvements
 
 * Unsynchronised changes are not lost when upgrading a client to a newer SpecLog release
 * Formatting of acceptance criteria is now retained in Word export
-* Performance improvements for cloning repositories
+* Improved performance when cloning repositories
 * Progress indicator when cloning repositories
-* Ctrl-space now displays all available tags
+* Ctrl+Space now displays all available tags
 * Change Requirement Type command is now also available in detail view
-* ServerManager.exe upgrade now displays error and prevents upgrade, if license key is missing or not valid for the new release to be upgraded to
-* SpecLog client does not upgrade repository file, when license is not valid with the new release anymore
-* Splash screen does not stay on top of every other window anymore, while SpecLog client is starting
-* Better error message when repository file cannot be created (e.g. trying to save to a readonly location)
-* Better error message when attempting to re-publish the same repository on the same server
-* Synchronization plugin automatically recovers from consistency errors with workitem tracking system (TFS, JIRA)
+* ServerManager.exe upgrade now displays an error message if the license key is missing or not valid for the new version, and SpecLog is not upgraded
+* The SpecLog client no longer upgrades repository files if the license is not valid for the new version
+* The splash screen is no longer displayed on top of other windows while starting the SpecLog client
+* Improved error message if a repository file cannot be created (e.g. trying to save to a read-only location)
+* Improved error message when attempting to re-publish the same repository on the same server
+* Synchronisation plugin automatically recovers from consistency errors with work item tracking system (TFS, JIRA)
 * Image attachments are saved as jpeg instead of bmp
 * Warning/resize of image attachments wider than 1920px
-* Allow paranthesis in requirement id
-* Link to help in main menu
+* Allow parentheses in requirement ID
+* Link to help from main menu
 * Simplified installer options (no sub-options for client/server installer components)
-* Fixed: default requirement Ids diverged after duplicating a requirement, causing requirement Ids to be suffixed with (2)
+* Fixed: default requirement IDs diverged after duplicating a requirement, causing requirement IDs to be suffixed with (2)
 * Fixed: memory leak on client
-* Fixed: occasionally occuring exception on client: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
-* Fixed: occasionally occuring exception on client: Add value to collection of type 'System.Windows.Interactivity.BehaviorCollection' threw an exception (related to Colligo installations on client)
-* Fixed: remove formatting in acceptance criteria did not remove all text formatting
-* Fixed: occassionally occuring synchronization errors (Could not perform synchronisation step 'UpdateChangesStep': System.InvalidOperationException: Collection was modified after the enumerator was instantiated.)
-* Fixed: rarely occuring "database locked" exceptions on client and server
-* Fixed: thread safety issue in RestSharp library caused error in JIRA synchronization (TechTalk.JiraRestClient.JiraClientException: Transport level error: Collection was modified; enumeration operation may not execute.)
+* Fixed: occasional exception on client: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+* Fixed: occasional exception on client: Add value to collection of type 'System.Windows.Interactivity.BehaviorCollection' threw an exception (related to Colligo installations on the client)
+* Fixed: removing formatting in acceptance criteria did not remove all text formatting
+* Fixed: occasional synchronisation errors (Could not perform synchronisation step 'UpdateChangesStep': System.InvalidOperationException: Collection was modified after the enumerator was instantiated.)
+* Fixed: rare "database locked" exceptions on client and server
+* Fixed: thread safety issue in RestSharp library caused JIRA synchronization error (TechTalk.JiraRestClient.JiraClientException: Transport level error: Collection was modified; enumeration operation may not execute.)
 * Fixed: Labels disappear in SpecLog when requirement has been closed in JIRA
-* Fixed: Change requirement type should be also available in requirement detail view
-* Fixed: Exception when newly repository file cannot be written
-* Fixed: Wrong user story is opened when scrolling down a long requirement list and trying to open by clicking on user story id.
+* Fixed: Change requirement type should also be available in requirement detail view
+* Fixed: Exception when unable to write to a new repository file
+* Fixed: Opening wrong user story when scrolling down a long requirement list and clicking on user story ID.
 * Fixed: exception when pasting text from clipboard
-* Fixed: requirement details view not updated properly after synchronizing updates from server (UI refresh problem)
+* Fixed: requirement details view not updated properly after synchronising updates from server (UI refresh problem)
 * Fixed: acceptance criterion shows old value after receiving update from server (UI refresh problem)
 
 
