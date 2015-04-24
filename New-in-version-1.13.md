@@ -11,7 +11,7 @@ New features:
 * [[Bi-directional TFS synchronization|Synchronization-Workitems-TFS#wiki-pluginVersions]]
 * [[Undo|View-Repository-Changes#wiki-Undo]] 
 * Read-only access for repositories
-* Publish repository as Html on a (protected) server Url
+* Publish repository as HTML on a (protected) server Url
 * Search for requirements that have specific properties defined
 * Advanced requirement search extended with new search options
 * Option to prevent regular users from publishing new repositories on the server (raised repository security)
@@ -21,7 +21,7 @@ New features:
 
 Bugfixes and small improvements
 
-* Unsynchronized changes are not lost when upgrading a client to a newer SpecLog release
+* Unsynchronised changes are not lost when upgrading a client to a newer SpecLog release
 * Formatting of acceptance criteria is now retained in Word export
 * Performance improvements for cloning repositories
 * Progress indicator when cloning repositories
