@@ -12,7 +12,9 @@ The following TFS templates are supported:
 * __MSF for Agile Software Development v5.x__ or newer
 * __Microsoft Visual Studio Scrum 1.x__ or newer
 
-Later versions might be supported already, as well as customized templates. Synchronising work items with TFS requires the following core fields in the template:
+Later versions may already be supported, as well as customized templates. 
+
+Synchronising work items with TFS requires the following core fields in the template:
 
 * Title
 * Description
