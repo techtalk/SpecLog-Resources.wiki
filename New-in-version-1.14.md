@@ -5,8 +5,7 @@ Version 1.14.1, released on 20th of February 2015
 New features:
 
 * Display warning when modifying a read-only repository
-* Improvements in robustness and usability of the [[TFS synchronization plugin (SpecLog.TFSPlugin.V2)|Synchronization-Workitems-TFS#different-tfs-synchronization-plugins]]
-* [[TFS plugin (SpecLog.TFSPlugin.V2)|Synchronization-Workitems-TFS#different-tfs-synchronization-plugins]] now can create SpecLog requirements from work items originally created in TFS
+* Improvements in robustness and usability of the [[TFS synchronization plugin (SpecLog.TFSPlugin.V2)|Synchronization-Workitems-TFS#different-tfs-synchronization-plugins]], including the ability to create SpecLog requirements from work items originally created in TFS
 
 Bugfixes and small improvements
 
