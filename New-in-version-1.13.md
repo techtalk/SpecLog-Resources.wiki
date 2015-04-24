@@ -57,7 +57,7 @@ Bug fixes and small improvements
 
 **Upgrading server and client**
 This release requires the server database schema to be upgraded. Please refer to the [[upgrading the server section|Upgrade-Installation]] for further details.  
-Please note that you need to upgrade server and client: version 1.11 clients are NOT able to connect to version 1.10 servers and vice-versa.  
+Please note that you need to upgrade both the server and client; version 1.11 clients CANNOT connect to version 1.10 servers and vice versa.  
 
 
 **Upgrading from older releases than v1.11**:  
