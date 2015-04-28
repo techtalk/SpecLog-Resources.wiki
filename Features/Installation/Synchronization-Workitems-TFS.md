@@ -104,7 +104,7 @@ The user configured for the plugin to perform synchronization with TFS should ha
 * Member of the `tfs service accounts` group
 * For impersonation the account should have the `Make requests on behalf of others` permission (which is granted by default to users within the `tfs service accounts` group)
 
-In order to troubleshoot permission problems in TFS synchronization, we recommend to first test synchronization with your own TFS user account as the plugin service user:
+In order to troubleshoot permission problems, we recommend to first testing the synchronisation with your own TFS user account as the plugin service user:
 You can first verify, that this user can access the TFS project interactively. Then the sync service should be also able to synchronize requirements from SpecLog to TFS with that user (impersonation might not work, though).
 
 
@@ -120,7 +120,7 @@ The mapping of the user is derived from:
 * the Email address [[registered for the user account|Server-Access-Management]] on the SpecLog server (E.g. `MyName@MyCompany.com`)
 
 
-The SpecLog plugin will try to impersonate the update with a TFS user. The useris matched to the Email address in different ways, in the following order:
+The SpecLog plugin will try to impersonate the update with a TFS user. The user is matched to the Email address in different ways, in the following order:
 
 1. TFS user Email address: the Active Directory Domain User Email Address, that is synchronized to the TFS user (note that a __Preferred Email Adress__ configured for the user in TFS is currently not recognized, this will be supported in v1.9)
 2. TFS user name: the Active Directory Domain User Name of the TFS user. (E.g. the Email `MyName@MyCompany.com` is matched to the domain account `MyName`)
