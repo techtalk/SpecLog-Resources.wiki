@@ -53,25 +53,25 @@ To configure the plugin:
 
 The following parameters have to be set in step 5:
 
-* **TFS URL**: name of the TFS collection where the project is hosted (the default collection name in TFS is: `https://YourTFSServerName/tfs/DefaultCollection`)
-* **Project**: name of the project in TFS
-* **Project template**: the project template type configured for the project. The version number doesn't need to match exactly, read above notes about supported templates.
-* **TFS User**: the TFS user name and password, which the plugin will use to connect to TFS. Read the notes below regarding required permissions.
-* **Enable Impersonation**: if enabled, the plugin tries to map the SpecLog user to an according TFS user, when synchronizing updates
-* **TFS polling interval** (only in `SpecLog.TFSPlugin.V1`): interval in minutes, which the plugin uses for synchronizing changes back from TFS into SpecLog. See [[Workitem Synchronization Mechanism|Synchronization-Workitems#wiki-Mechanism]] for further details.
-* **Polling interval** (only in `SpecLog.TFSPlugin.V2`): interval in minutes, which the plugin uses for synchronizing changes between TFS and SpecLog in both directions. If the back-synchronization from TFS is disabled then this setting is equivalent to the "TFS polling interval" setting of V1. See [[Workitem Synchronization Mechanism|Synchronization-Workitems#wiki-Mechanism]] for further details.
-* **Enable back-synchronization from TFS** (only in `SpecLog.TFSPlugin.V2`): if enabled, the plugin tries to synchronize back the changes of the linked work items from TFS to SpecLog.
-	* **Create requirements from new TFS Work Items**: if enabled, the plugin will create new requirements in SpecLog for every work item created in TFS
-		* **Card template for created requirements**: the requirement type which the plugin will use when creating requirements from new work items in TFS. 
-		The default setting is `UserStory` which means that a new User Story is created in SpecLog for every work item created in TFS. This setting contains the ID of the requirement type (e.g. `UserStory`) which you can check in the [[card templates|Customize-Card-Templates]] of the given repository. If the ID of the default card template is changed in the repository then the plugin configuration has to be updated accordingly.       
-		* **Idle time in TFS before requirement creation**: An amount of time in minutes. This time must elapse without any changes in TFS for the work item before the plugin creates the respective requirement in SpecLog. The default setting is 15 minutes. This means if you have just created a work item in TFS, you have to wait at least 15 minutes without touching that work item in TFS to see the new requirement in SpecLog.
+* **TFS URL**: Name of the TFS collection where the project is hosted (the default collection name in TFS is: `https://<YourTFSServerName>/tfs/DefaultCollection`)
+* **Project**: Name of the project in TFS
+* **Project template**: The project template type configured for the project. The version number doesn't need to match exactly. For information on the supported templates, see [[above|Synchronization-Workitems-TFS#supported-tfs-versions-and-templates]].
+* **TFS User**: The TFS user name and password, used by the plugin to connect to TFS. See the notes [[below|Synchronization-Workitems-TFS#required-permissions-for-synchronizing-with-tfs]] for information on the required permissions.
+* **Enable Impersonation**: If enabled, the plugin tries to map the SpecLog user to a matching TFS user when synchronising updates
+* **TFS polling interval** (SpecLog.TFSPlugin.V1 only): The interval in minutes used by the plugin to synchronizing changes back from TFS to SpecLog. See [[Workitem Synchronization Mechanism|Synchronization-Workitems#wiki-Mechanism]] for further details.
+* **Polling interval** (SpecLog.TFSPlugin.V2 only): The interval in minutes used by the plugin to synchronize changes between TFS and SpecLog in both directions. If back synchronization from TFS to SpecLog is disabled, this setting is the same as the "TFS polling interval" setting in  SpecLog.TFSPlugin.V1. See [[Workitem Synchronization Mechanism|Synchronization-Workitems#wiki-Mechanism]] for further details.
+* **Enable back-synchronization from TFS** (SpecLog.TFSPlugin.V2 only): If enabled, the plugin tries to synchronize back changes to linked work items from TFS to SpecLog.
+	* **Create requirements from new TFS Work Items**: If enabled, the plugin creates new requirements in SpecLog for each work item created in TFS
+		* **Card template for created requirements**: The requirement type used by the plugin to create requirements from new work items in TFS. 
+		The default setting is `UserStory`, meaning that a new User Story is created in SpecLog for each work item created in TFS. This setting contains the ID of the requirement type (e.g. `UserStory`) which you can check in the [[card templates|Customize-Card-Templates]] of the given repository. If the ID of the default card template is changed in the repository, the plugin's configuration has to be updated accordingly.       
+		* **Idle time in TFS before requirement creation**: Duration in minutes that must elapse without any changes to the work item in TFS before the corresponding requirements are created in SpecLog by the plugin. The default setting is 15 minutes, which means that you need to wait 15 minutes without making any changes before work items created in TFS are visible as requirements in SpecLog.
 
 <a id="TFSService"></a>
 ####Configuration parameters (step 5) for synchronizing with Visual Studio Online (TFS server, visualstudio.com):
 
-Both versions of the SpecLog.TFSPlugin can be also used to sync with Visual Studio online.
+Both versions of the SpecLog.TFSPlugin can be also used to synchronise with Visual Studio online.
 
-Before setting up synchronization, you need to enable alternate credentials for your Visual Studio online account:
+Before configuring the synchronisation, you need to enable alternate credentials for your Visual Studio online account:
 
 1. Select "My Profile" from the accounts control panel:
 
