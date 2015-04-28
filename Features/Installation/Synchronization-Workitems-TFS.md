@@ -73,16 +73,11 @@ Both versions of the SpecLog.TFSPlugin can be also used to synchronise with Visu
 
 Before configuring the synchronisation, you need to enable alternate credentials for your Visual Studio online account:
 
-1. Select "My Profile" from the accounts control panel:
-
+1. Select **My profile** from the accounts control panel:  
 [[/ScreenShots/TFS_Service_MyProfile.png]]
-
-2. Select "Enable alternate credentials" on the "CREDENTIALS" tab of the profile:
-
+1. Select **Enable alternate credentials** on the "CREDENTIALS" tab of the profile:  
 [[/ScreenShots/TFS_Service_EnableAlternateCredentialsDialog.png]]
-
-3. Specify a password for the alternate credentials
-
+1. Specify a password for the alternate credentials  
 [[/ScreenShots/TFS_Service_SetAlternateCredentialsDialog.png]]
 
 The following parameters have to be set in step 5 for plugin configuration:
