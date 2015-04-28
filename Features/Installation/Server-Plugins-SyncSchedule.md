@@ -11,15 +11,12 @@ The synchronization schedule can be configured in `speclog.server.exe.config`:
       </pluginSynchronizationSettings>
     
   
- The invidual parameters govern how long the plugin waits (in seconds), until checking again for new updates and trying to synchronize pending changes:
+The individual parameters govern how long the plugin waits (in seconds), until checking again for new updates and trying to synchronize pending changes:
  
- * `idle wait time`:  ... when there were no new updates found previously
- * `success wait time`:  ... when updates have been applied successfully previously
- * `failure wait time`: ... when there were updates, but the synchronization failed for some reason (e.g. target server is temporarily not reachable)
+* `idle wait time`: when there were no new updates found previously
+* `success wait time`: when updates have been applied successfully previously
+* `failure wait time`: when there were updates, but the synchronization failed for some reason (e.g. target server is temporarily not reachable)
+* `batch size`: The maximum number of commands that are requested from the server in one synchronization round. Consecutive updates received for a single requirement within a single batch are squashed down to a single update when synchronized to the target system.
  
- The `batch size` is the maximum number of commands that are requested from the server in one synchronization round. Consecutive updates received for a single 
- requirement within a single batch are squashed down to a single update when synchronized to the target system.
- 
- 
- You can configure a default synchronization schedule, and a specific schedule for each individual synchronization plugin.
- E.g. the following element adds a specific schedule for the `TechTalk.TFSSync` plugin: `<add key="TechTalk.TFSSync" value="60:15:300:100" />`
+You can configure a default synchronization schedule, and a specific schedule for each individual synchronization plugin. For example, the following element adds a specific schedule for the `TechTalk.TFSSync` plugin: 
+`<add key="TechTalk.TFSSync" value="60:15:300:100" />`
