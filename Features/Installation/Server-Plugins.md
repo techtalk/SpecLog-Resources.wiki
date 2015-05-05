@@ -18,7 +18,7 @@ To configure plugins:
 
 * Select "Manage repositories" from the main menu  
 * Select "Configure plugins" for the repository whose plugins you want to configure:  
-[[/Screenshots/ManageRepositoriesConfigurePlugins.png]]  
+[[/ScreenShots/ManageRepositoriesConfigurePlugins.png]]  
 
 * Select "Configure" for the plugin you want to configure:  
 [[/ScreenShots/ManageRepositoriesPluginConfigurationHtml.png]]  
