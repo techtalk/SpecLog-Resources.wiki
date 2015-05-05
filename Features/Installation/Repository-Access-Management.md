@@ -59,7 +59,7 @@ You can use the SpecLog.AccessManager command line tool to list, grant or revoke
 
 In order to manage permissions, you need to provide a user token file that has sufficient permissions for the server and repository. By default, a file with the name `admin.sltoken` is expected in the startup directory; you can explicitly specify another token file path using the `/adminToken:` parameter.
 
-Like the SpecLog client, the command line tool requires network access to the SpecLog server service, and the network name of the user token file used has to match the `SpeclogServerUrl` value configured in the `SpecLog.AccessManager.exe.config` file name.
+Like the SpecLog client, the command line tool requires network access to the SpecLog server service, and the network name of the user token file used has to match the `SpeclogServerUrl` value configured in the `SpecLog.AccessManager.exe.config` file.
 
 For more information on specific commands, enter:
 `>SpecLog.AccessManager.exe help`
