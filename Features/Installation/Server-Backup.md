@@ -10,7 +10,7 @@ Back up the following state regularly:
 <!-- Backing up the following files in the server intance's program directory (default: `%programfiles%\TechTalk\SpecLog\Server`) after each change to the configuration is also recommended:-->
 It is recommended, to additionally backup the following state after each configuration change from the server instance program directory (default: `%programfiles%\TechTalk\SpecLog\Server`):
 
-- Server configuration files: `*.config files`
+- Server configuration files: `*.config` files
 - Server binaries: These can be also re-installed by simply copying the files from another installation
 - Server admin token file: Can be also re-initialized using `SpecLog.ServerManager resetadmin` (see [[SpecLog-ServerManager]])
 - User token files, as they are created: These can be also recovered from the server using `SpecLog.UserManager gettoken` (see [[Server-Access-Management]])
