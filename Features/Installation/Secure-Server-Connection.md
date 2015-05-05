@@ -1,23 +1,23 @@
-A secure connection using https can be configured for:
+You can configure a secure HTTPS connection to:
 
-* communication between client and server
-* communication between server and TFS work item synchronization (see [[Synchronization-Workitems]])
+* communicate between client and server
+* communicate between server and TFS work item synchronization (see [[Synchronization-Workitems]])
 
 
-###Securing communication between client and server over https
+###Secure communication between client and server
 
 The following instructions assume that you are familiar with setting up and using the certificate infrastructure of Windows.
 
-#### Step 1: Install certificate on the server for securing the connection
-You need a valid SSL certificate installed on the SpecLog server machine to secure communication over https.
+#### Step 1: Install the security certificate on the server
+You need a valid SSL certificate installed on the SpecLog server for secure communication via HTTPS.
 We recommended using a certificate from a **trusted root certification authority** to allow clients to connect to the server without further configuration.
 
 You can also create your own SSL certificate on the server, using the makecert command:
-   `>makecert -r -pe -n "CN=YourServerURL" -b 01/01/2000 -e 01/01/2050 -eku 1.3.6.1.5.5.7.3.1 -ss my -sr localMachine -sky exchange -sp "Microsoft RSA SChannel Cryptographic Provider" -sy 12
+   `>makecert -r -pe -n "CN=<YourServerURL>" -b 01/01/2000 -e 01/01/2050 -eku 1.3.6.1.5.5.7.3.1 -ss my -sr localMachine -sky exchange -sp "Microsoft RSA SChannel Cryptographic Provider" -sy 12
    
-* Replace `YourServerURL` with the address of the server, e.g. `CN=myspeclogserver.acme.org`
+* Replace `<YourServerURL>` with the address of the server, e.g. `CN=myspeclogserver.acme.org`
 
-If you create your own certificate, you will also need ensure that clients connecting to the server trust this self-issued certificate, e.g. by importing the certificate into the "Trusted Root Certification Authorities/Certificates" location in the "Local Computer" certificate store on each client.
+If you create your own certificate, you need to ensure that clients connecting to the server trust this certificate, e.g. by importing the certificate into the "Trusted Root Certification Authorities/Certificates" location in the "Local Computer" certificate store on each client.
 
 
 #### Step 2: Bind the certificate to the server port
