@@ -13,7 +13,7 @@ You need a valid SSL certificate installed on the SpecLog server for secure comm
 We recommended using a certificate from a **trusted root certification authority** to allow clients to connect to the server without further configuration.
 
 You can also create your own SSL certificate on the server, using the makecert command:
-   `>makecert -r -pe -n "CN=YourServerURL" -b 01/01/2000 -e 01/01/2050 -eku 1.3.6.1.5.5.7.3.1 -ss my -sr localMachine -sky exchange -sp "Microsoft RSA SChannel Cryptographic Provider" -sy 12`
+   `>makecert -r -pe -n "CN=<YourServerURL>" -b 01/01/2000 -e 01/01/2050 -eku 1.3.6.1.5.5.7.3.1 -ss my -sr localMachine -sky exchange -sp "Microsoft RSA SChannel Cryptographic Provider" -sy 12`
    
 * Replace `YourServerURL` with the address of the server, e.g. `CN=myspeclogserver.acme.org`
 
@@ -24,13 +24,13 @@ If you create your own certificate, you need to ensure that clients connecting t
 You need to bind the certificate to the port the server is listening to.
 
 Execute the following command on the server in an elevated rights command window to bind the certificate:
-   `>netsh http add sslcert ipport=0.0.0.0:port number certhash=thumbprint appid={7a429750-90e5-4a04-b6dc-03b3338d7c83}`
+   `>netsh http add sslcert ipport=0.0.0.0:<port number> certhash=<thumbprint> appid={7a429750-90e5-4a04-b6dc-03b3338d7c83}`
  
- * Replace `port number` with the port the server is listening to, e.g. `ipport=0.0.0.0:4242'
- * Replace `thumbprint` with the thumbprint value of the certificate you are using (step1), e.g. `certhash=810bbbfd1a68f7a27bb0507f29e695ce164a5ca8`
+ * Replace `<port number>` with the port the server is listening to, e.g. `ipport=0.0.0.0:4242'
+ * Replace `<thumbprint>` with the thumbprint value of the certificate you are using (step1), e.g. `certhash=810bbbfd1a68f7a27bb0507f29e695ce164a5ca8`
  
  To list those certificates already bound to a specific port, use the following command:
-   `>netsh http show sslcert ipport=0.0.0.0:port number
+   `>netsh http show sslcert ipport=0.0.0.0:<port number>`
  
  
 #### Step 3: Allow port access with the https URI scheme for the service user
@@ -41,20 +41,20 @@ This can be the interactive user, when you run the server from the console, or t
 * The following examples assume that you want to register the https transport for port 4242.
 
 To list any existing http reservations on the port, use the following command:
-   `>netsh http show urlacl url=http://+:4242/
+   `>netsh http show urlacl url=http://+:4242/`
 
 If there are any existing http reservations for the port, you have to delete them with the following command:
-   `>netsh http delete urlacl url=http://+:4242/
+   `>netsh http delete urlacl url=http://+:4242/`
    
  To register the port with the correct URI scheme for the server user, use the following command:
-    `>netsh http add urlacl url=https://+:4242/ user=<user>
+    `>netsh http add urlacl url=https://+:4242/ user=<user>`
     
  * Replace `<user>` with USERDOMAIN\USERNAME, e.g. `user=MyDomain\MyUserName`
  * If you want to register for the current interactive user, you can also use `user=%USERDOMAIN%\%USERNAME%`
  
  
 #### Step 4: Enable transport level security in SpecLog.Server.exe.config
-YOu need to modify the `SpecLog.Server.exe.config` file to enable transport level security over http (https).
+You need to modify the `SpecLog.Server.exe.config` file to enable transport level security over http (https).
  
 In the `<appSettings/>` element, set `SecureUrlSchema` to `true`:
 
