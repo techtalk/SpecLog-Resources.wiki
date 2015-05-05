@@ -16,7 +16,7 @@ Plugins are configured per repository, as they run as a separate instance for ea
 
 To configure plugins:
 
-* Select "Manage repositories" from the main menu: [[/Screenshots/ManageRepositoriesCommand.png]]  
+* Select "Manage repositories" from the main menu  
 * Select "Configure plugins" for the repository whose plguins you want to configure:  
 [[/Screenshots/ManageRepositoriesConfigurePlugins.png]]  
 
