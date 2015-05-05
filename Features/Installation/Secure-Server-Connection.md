@@ -13,9 +13,9 @@ You need a valid SSL certificate installed on the SpecLog server for secure comm
 We recommended using a certificate from a **trusted root certification authority** to allow clients to connect to the server without further configuration.
 
 You can also create your own SSL certificate on the server, using the makecert command:
-   `>makecert -r -pe -n "CN=<YourServerURL>" -b 01/01/2000 -e 01/01/2050 -eku 1.3.6.1.5.5.7.3.1 -ss my -sr localMachine -sky exchange -sp "Microsoft RSA SChannel Cryptographic Provider" -sy 12
+   `>makecert -r -pe -n "CN=YourServerURL" -b 01/01/2000 -e 01/01/2050 -eku 1.3.6.1.5.5.7.3.1 -ss my -sr localMachine -sky exchange -sp "Microsoft RSA SChannel Cryptographic Provider" -sy 12
    
-* Replace `<YourServerURL>` with the address of the server, e.g. `CN=myspeclogserver.acme.org`
+* Replace `YourServerURL` with the address of the server, e.g. `CN=myspeclogserver.acme.org`
 
 If you create your own certificate, you need to ensure that clients connecting to the server trust this certificate, e.g. by importing the certificate into the "Trusted Root Certification Authorities/Certificates" location in the "Local Computer" certificate store on each client.
 
@@ -24,13 +24,13 @@ If you create your own certificate, you need to ensure that clients connecting t
 You need to bind the certificate to the port the server is listening to.
 
 Execute the following command on the server in an elevated rights command window to bind the certificate:
-   `>netsh http add sslcert ipport=0.0.0.0:<port number> certhash=<thumbprint> appid={7a429750-90e5-4a04-b6dc-03b3338d7c83}
+   `>netsh http add sslcert ipport=0.0.0.0:port number certhash=thumbprint appid={7a429750-90e5-4a04-b6dc-03b3338d7c83}
  
- * Replace `<port number>` with the port the server is listening to, e.g. `ipport=0.0.0.0:4242'
- * Replace `<thumbprint>` with the thumbprint value of the certificate you are using (step1), e.g. `certhash=810bbbfd1a68f7a27bb0507f29e695ce164a5ca8`
+ * Replace `port number` with the port the server is listening to, e.g. `ipport=0.0.0.0:4242'
+ * Replace `thumbprint` with the thumbprint value of the certificate you are using (step1), e.g. `certhash=810bbbfd1a68f7a27bb0507f29e695ce164a5ca8`
  
  To list those certificates already bound to a specific port, use the following command:
-   `>netsh http show sslcert ipport=0.0.0.0:<port number>
+   `>netsh http show sslcert ipport=0.0.0.0:port number
  
  
 #### Step 3: Allow port access with the https URI scheme for the service user
