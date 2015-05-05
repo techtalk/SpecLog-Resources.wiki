@@ -17,7 +17,7 @@ The following versions are currently supported by the SpecLog's work item synchr
 
 * Atlassian JIRA V5.2 or later (cloud hosted or on-premise)
 
-The plugin uses the v2 rest API of JIRA for synchronization. Later versions might be supported already.
+The plugin uses the version 2 of JIRA's REST API for synchronization. Later versions might be supported already.
 
 ###Synchronization mechanism
 
