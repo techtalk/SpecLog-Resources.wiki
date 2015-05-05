@@ -1,4 +1,4 @@
-Setup instructions for [[work item tracking synchronization |Synchronization-Workitems]] with Altassian JIRA.
+This section covers setting up work item synchronisation with Altassian JIRA. More information on synchronising work items in general is available [[here|Synchronization-Workitems]].
 
 SpecLog's JIRA integration allows any SpecLog card type to be mapped to exactly one issue type in JIRA. This means, no matter what number and hierarchy of requirement types you setup in SpecLog, it will be synced as issues of a single type in JIRA (e.g. Story, but you can configure any other type in JIRA as well).
 
