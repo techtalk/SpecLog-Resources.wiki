@@ -1,12 +1,12 @@
-You can create a new repository using the "Create Repository" command from the main menu:  
+Select **Create Repository** from the main menu to create a new repository:  
 
 [[/ScreenShots/CreateRepositoryDialog.png]]
 
-The repository file will be used to store all data of a [[stand-alone repository|Stand alone Repository]], or a local cache of a [[shared repository|Shared Repository]].  
+The repository file is used to store all data in a [[stand-alone repository|Stand alone Repository]] or a local cache of a [[shared repository|Shared Repository]].  
 
-The repository language is used to determine the default [[Gherkin parsing language|Gherkin parsing language]] and to configure the behaviour of the [[search|Query-Expressions]].
+The repository language determines the default [[Gherkin parsing language|Gherkin parsing language]] and the behaviour of the [[search|Query-Expressions]].
 
-If you want to create a shared repository, fill in server name (without any prefix) and fill in the port number.
-Enable the "Secure connection" option to use https as transport protocol. Refer to [[Secure-Server-Connection]] to learn more about configuring https on the server.
+To create a shared repository, enter the server name (without a prefix) and port number.
+Enable the **Secure connection** option to use HTTPS as the transport protocol. Refer to [[Secure-Server-Connection]] for more information on configuring HTTPS on the server.
 
-To create a shared repository on a server, you need to be a [[registered user on the server|Server-Access-Management]].
+**Note:** You can only create a shared repository on a server if you are a [[registered user on the server|Server-Access-Management]].
