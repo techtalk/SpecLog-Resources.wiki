@@ -61,7 +61,7 @@ The following parameters have to be set in step 5:
 * **Enable back-synchronization from TFS** (SpecLog.TFSPlugin.V2 only): If enabled, the plugin tries to synchronize back changes to linked work items from TFS to SpecLog.
 	* **Create requirements from new TFS Work Items**: If enabled, the plugin creates new requirements in SpecLog for each work item created in TFS
 		* **Card template for created requirements**: The requirement type used by the plugin to create requirements from new work items in TFS. 
-		The default setting is `UserStory`, meaning that a new User Story is created in SpecLog for each work item created in TFS. This setting contains the ID of the requirement type (e.g. `UserStory`) which you can look up in the [[card templates|Customize-Card-Templates]] of the given repository. If the ID of the default card template is changed in the repository, the plugin's configuration has to be updated accordingly.       
+		The default setting is `UserStory`, meaning that a new User Story is created in SpecLog for each work item created in TFS. Enter the ID of the requirement type (e.g. `UserStory`). You can look up the ID in the repository's [[card templates|Customize-Card-Templates]]. Note that if you change the template's ID in the repository, you need to update the value here as well.       
 		* **Idle time in TFS before requirement creation**: Duration in minutes that must elapse without any changes to the work item in TFS before the corresponding requirements are created in SpecLog by the plugin. The default setting is 15 minutes, which means that you need to wait 15 minutes without making any changes before work items created in TFS are visible as requirements in SpecLog.
 
 <a id="TFSService"></a>
@@ -93,7 +93,7 @@ The following parameters need to be set in step 5 above to configure the plugin:
 * **Enable back-synchronization from TFS** (SpecLog.TFSPlugin.V2 only): If enabled, the plugin tries to synchronize back changes to linked work items from TFS to SpecLog.
 	* **Create requirements from new TFS Work Items**: If enabled, the plugin creates new requirements in SpecLog for each work item created in TFS
 		* **Card template for created requirements**: The requirement type used by the plugin to create requirements from new work items in TFS. 
-		The default setting is `UserStory`, meaning that a new User Story is created in SpecLog for each work item created in TFS. This setting contains the ID of the requirement type (e.g. `UserStory`) which you can look up in the [[card templates|Customize-Card-Templates]] of the given repository. If the ID of the default card template is changed in the repository, the plugin's configuration has to be updated accordingly.       
+		The default setting is `UserStory`, meaning that a new User Story is created in SpecLog for each work item created in TFS. Enter the ID of the requirement type (e.g. `UserStory`). You can look up the ID in the repository's [[card templates|Customize-Card-Templates]]. Note that if you change the template's ID in the repository, you need to update the value here as well.       
 		* **Idle time in TFS before requirement creation**: Duration in minutes that must elapse without any changes to the work item in TFS before the corresponding requirements are created in SpecLog by the plugin. The default setting is 15 minutes, which means that you need to wait 15 minutes without making any changes before work items created in TFS are visible as requirements in SpecLog.
 
 ###Required permissions for synchronizing with TFS
