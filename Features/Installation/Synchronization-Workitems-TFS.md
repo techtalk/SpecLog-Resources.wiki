@@ -53,7 +53,7 @@ The following parameters have to be set in step 5:
 
 * **TFS URL**: Name of the TFS collection where the project is hosted (the default collection name in TFS is: `https://<YourTFSServerName>/tfs/DefaultCollection`)
 * **Project**: Name of the project in TFS
-* **Project template**: The project template type configured for the project. The version number doesn't need to match exactly. For information on the supported templates, see [[above|Synchronization-Workitems-TFS#supported-tfs-versions-and-templates]].
+* **Project template**: The project template type configured for the project. The version number doesn't need to match exactly; choose the option that matches your template. For information on the supported templates, see [[above|Synchronization-Workitems-TFS#supported-tfs-versions-and-templates]].
 * **TFS User**: The TFS user name and password, used by the plugin to connect to TFS. See the notes [[below|Synchronization-Workitems-TFS#required-permissions-for-synchronizing-with-tfs]] for information on the required permissions.
 * **Enable Impersonation**: If enabled, the plugin tries to map the SpecLog user to a matching TFS user when synchronising updates
 * **TFS polling interval** (SpecLog.TFSPlugin.V1 only): The interval in minutes used by the plugin to synchronizing changes back from TFS to SpecLog. See [[Workitem Synchronization Mechanism|Synchronization-Workitems#wiki-Mechanism]] for further details.
@@ -61,7 +61,7 @@ The following parameters have to be set in step 5:
 * **Enable back-synchronization from TFS** (SpecLog.TFSPlugin.V2 only): If enabled, the plugin tries to synchronize back changes to linked work items from TFS to SpecLog.
 	* **Create requirements from new TFS Work Items**: If enabled, the plugin creates new requirements in SpecLog for each work item created in TFS
 		* **Card template for created requirements**: The requirement type used by the plugin to create requirements from new work items in TFS. 
-		The default setting is `UserStory`, meaning that a new User Story is created in SpecLog for each work item created in TFS. This setting contains the ID of the requirement type (e.g. `UserStory`) which you can check in the [[card templates|Customize-Card-Templates]] of the given repository. If the ID of the default card template is changed in the repository, the plugin's configuration has to be updated accordingly.       
+		The default setting is `UserStory`, meaning that a new User Story is created in SpecLog for each work item created in TFS. This setting contains the ID of the requirement type (e.g. `UserStory`) which you can look up in the [[card templates|Customize-Card-Templates]] of the given repository. If the ID of the default card template is changed in the repository, the plugin's configuration has to be updated accordingly.       
 		* **Idle time in TFS before requirement creation**: Duration in minutes that must elapse without any changes to the work item in TFS before the corresponding requirements are created in SpecLog by the plugin. The default setting is 15 minutes, which means that you need to wait 15 minutes without making any changes before work items created in TFS are visible as requirements in SpecLog.
 
 <a id="TFSService"></a>
@@ -82,7 +82,7 @@ The following parameters need to be set in step 5 above to configure the plugin:
 
 * **TFS URL**: The name of the TFS collection of your TFS account subscription (this should be: `https://<YourAccountName>.visualstudio.com/DefaultCollection` - listed under `https://tfs.visualstudio.com/en-us/account/tfs-subscriptions`)
 * **Project**: The name of the team project, as created under this account
-* **Project template**: The project template type configured for the project. The version number doesn't need to match exactly. For information on the supported templates, see [[above|Synchronization-Workitems-TFS#supported-tfs-versions-and-templates]].
+* **Project template**: The project template type configured for the project. The version number doesn't need to match exactly; choose the option that matches your template. For information on the supported templates, see [[above|Synchronization-Workitems-TFS#supported-tfs-versions-and-templates]].
 * **TFS User**:
 	* **Username**: the (Live ID) user name the TFS account is registered to (this is usually an email address, e.g. `test.user999@outlook.com`)
 	* **Domain**: The domain the TFS account is registered for (e.g. `Windows Live ID`)
@@ -93,7 +93,7 @@ The following parameters need to be set in step 5 above to configure the plugin:
 * **Enable back-synchronization from TFS** (SpecLog.TFSPlugin.V2 only): If enabled, the plugin tries to synchronize back changes to linked work items from TFS to SpecLog.
 	* **Create requirements from new TFS Work Items**: If enabled, the plugin creates new requirements in SpecLog for each work item created in TFS
 		* **Card template for created requirements**: The requirement type used by the plugin to create requirements from new work items in TFS. 
-		The default setting is `UserStory`, meaning that a new User Story is created in SpecLog for each work item created in TFS. This setting contains the ID of the requirement type (e.g. `UserStory`) which you can check in the [[card templates|Customize-Card-Templates]] of the given repository. If the ID of the default card template is changed in the repository, the plugin's configuration has to be updated accordingly.       
+		The default setting is `UserStory`, meaning that a new User Story is created in SpecLog for each work item created in TFS. This setting contains the ID of the requirement type (e.g. `UserStory`) which you can look up in the [[card templates|Customize-Card-Templates]] of the given repository. If the ID of the default card template is changed in the repository, the plugin's configuration has to be updated accordingly.       
 		* **Idle time in TFS before requirement creation**: Duration in minutes that must elapse without any changes to the work item in TFS before the corresponding requirements are created in SpecLog by the plugin. The default setting is 15 minutes, which means that you need to wait 15 minutes without making any changes before work items created in TFS are visible as requirements in SpecLog.
 
 ###Required permissions for synchronizing with TFS
