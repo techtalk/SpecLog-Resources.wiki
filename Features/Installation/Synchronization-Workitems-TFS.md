@@ -97,13 +97,12 @@ The following parameters need to be set in step 5 above to configure the plugin:
 		* **Idle time in TFS before requirement creation**: Duration in minutes that must elapse without any changes to the work item in TFS before the corresponding requirements are created in SpecLog by the plugin. The default setting is 15 minutes, which means that you need to wait 15 minutes without making any changes before work items created in TFS are visible as requirements in SpecLog.
 
 ###Required permissions for synchronizing with TFS
-The user configured for the plugin to perform synchronization with TFS should have the following permissions (group memberships) in TFS:
+The TFS user assigned to the plugin is used to synchronise data with TFS, and requires the following permissions (group memberships) in TFS:
 
 * Member of the `tfs service accounts` group
-* For impersonation the account should have the `Make requests on behalf of others` permission (which is granted by default to users within the `tfs service accounts` group)
+* In order to impersonate other users (so that the correct user name appears in the history), the account requires the `Make requests on behalf of others` permission (granted by default to users in the `tfs service accounts` group)
 
-In order to troubleshoot permission problems, we recommend to first testing the synchronisation with your own TFS user account as the plugin service user:
-You can first verify, that this user can access the TFS project interactively. Then the sync service should be also able to synchronize requirements from SpecLog to TFS with that user (impersonation might not work, though).
+If you are experiencing problems relating to permissions, we recommend first verifying whether you can access the TFS project with your user account. If so, enter your account details in the plugin's settings and test the synchronisation. Provided you can access the TFS project, the synchornisation service should also be able to synchronise requirements from SpecLog to TFS using your account (although impersonation may not work).
 
 
 
