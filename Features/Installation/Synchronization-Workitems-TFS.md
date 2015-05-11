@@ -87,7 +87,7 @@ The following parameters need to be set in step 5 above to configure the plugin:
 	* **Username**: the (Live ID) user name the TFS account is registered to (this is usually an email address, e.g. `test.user999@outlook.com`)
 	* **Domain**: The domain the TFS account is registered for (e.g. `Windows Live ID`)
 	* **Password**: the password you specified in the alternate credentials
-* **Enable Impersonation**: if enabled, the plugin tries to map the SpecLog user to an according TFS user, when synchronizing updates
+* **Enable Impersonation**: If enabled, the plugin tries to map the SpecLog user to a matching TFS user when synchronising updates
 * **TFS polling interval** (SpecLog.TFSPlugin.V1 only): The interval in minutes used by the plugin to synchronizing changes back from TFS to SpecLog. See [[Workitem Synchronization Mechanism|Synchronization-Workitems#wiki-Mechanism]] for further details.
 * **Polling interval** (SpecLog.TFSPlugin.V2 only): The interval in minutes used by the plugin to synchronize changes between TFS and SpecLog in both directions. If back synchronization from TFS to SpecLog is disabled, this setting is the same as the "TFS polling interval" setting in  SpecLog.TFSPlugin.V1. See [[Workitem Synchronization Mechanism|Synchronization-Workitems#wiki-Mechanism]] for further details.
 * **Enable back-synchronization from TFS** (SpecLog.TFSPlugin.V2 only): If enabled, the plugin tries to synchronize back changes to linked work items from TFS to SpecLog.
@@ -110,20 +110,17 @@ If you are experiencing problems relating to permissions, we recommend first ver
 <a id="Impersonation"></a>
 ###Impersonation for TFS Users
 
-When impersonation is enabled, then the plugin will try to map the SpecLog user who modified a requirement to a TFS user, when writing that modification to TFS.
+If the **Enable Impersonation** option is enabled in the plugin settings, the plugin attempts to map the SpecLog user who modified a requirement to a matching TFS user. If a matching user is found, the change is synchronised with TFS using that user.
 
-The mapping of the user is derived from:
+Matching users are determined as follows:
 
-* the Email address [[registered for the user account|Server-Access-Management]] on the SpecLog server (E.g. `MyName@MyCompany.com`)
+1. The Email address [[of the user account|Server-Access-Management]] on the SpecLog server (e.g. `MyName@MyCompany.com`) is taken as a basis.
+1. Based on this email address, SpecLog searches for a matching TFS user in the following order:
+  1. A TFS user with a matching __Active Directory Domain User Email Address__ (note that the __Preferred Email Adress__ entered for the user in TFS is currently ignored)
+  1. A TFS user with an __Active Directory Domain User Name__ that matches the name in the email address (e.g. `MyName@MyCompany.com` corresponds to the domain user `MyName`)
+  1. TFS user and domain name: the Active Directory Domain User Name of the TFS user with the domain name. (E.g. `MyName@MyCompany.com` is matched to the domain account `MyCompany\MyName`)
 
-
-The SpecLog plugin will try to impersonate the update with a TFS user. The user is matched to the Email address in different ways, in the following order:
-
-1. TFS user Email address: the Active Directory Domain User Email Address, that is synchronized to the TFS user (note that a __Preferred Email Adress__ configured for the user in TFS is currently not recognized, this will be supported in v1.9)
-2. TFS user name: the Active Directory Domain User Name of the TFS user. (E.g. the Email `MyName@MyCompany.com` is matched to the domain account `MyName`)
-3. TFS user and domain name: the Active Directory Domain User Name of the TFS user with the domain name. (E.g. `MyName@MyCompany.com` is matched to the domain account `MyCompany\MyName`)
-
-If a TFS user cannot be matched and impersonation is enabled, the plugin will fall-back to updates without impersonation.
+If no matching TFS user can be found the plugin synchronises the updates without impersonation.
 
 
 
