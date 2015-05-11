@@ -3,19 +3,19 @@ SpecLog server stores all repositories in a central SQL server database.
 Each client stores a local snapshot with a copy of the repository. However, not all commands received by the server are synchronized with all clients.
 
 ###Regular Backups (Disaster Recovery)
-Back up the following state regularly:
+You should back up the following regularly:
 
-- Repository data: the SQL sever database used by the SpecLog server instance
+- **Repository data**: The SQL sever database used by the SpecLog server instance
 
 <!-- Backing up the following files in the server intance's program directory (default: `%programfiles%\TechTalk\SpecLog\Server`) after each change to the configuration is also recommended:-->
 It is recommended, to additionally backup the following state after each configuration change from the server instance program directory (default: `%programfiles%\TechTalk\SpecLog\Server`):
 
-- Server configuration files: `*.config` files
-- Server binaries: These can be also re-installed by simply copying the files from another installation
-- Server admin token file: Can be also re-initialized using `SpecLog.ServerManager resetadmin` (see [[SpecLog-ServerManager]])
-- User token files, as they are created: These can be also recovered from the server using `SpecLog.UserManager gettoken` (see [[Server-Access-Management]])
+- **Server configuration files**: `*.config` files
+- **Server binaries**: You can also reinstall by simply copying the files from another installation
+- **Server admin token file**: You can also recreate this file using `SpecLog.ServerManager resetadmin` (see [[SpecLog-ServerManager]])
+- **User token files**: Back these up as they are created. These files can be also recovered from the server using `SpecLog.UserManager gettoken` (see [[Server-Access-Management]])
 
-The following temporary state located in `%ProgramData%\TechTalk\{SpecLogInstanceName}` is not necessary to be backed up:
+You **do not** need to back up the temporary state stored by SpecLog in `%ProgramData%\TechTalk\{SpecLogInstanceName}`, which includes:
 
 - `\Snapshots`: Contains a snapshot cache file for each repository on the server
 - `\Plugins`: Contains a local repository for each repository/plugin active on the server
