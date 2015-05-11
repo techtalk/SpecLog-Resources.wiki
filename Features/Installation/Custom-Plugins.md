@@ -2,13 +2,7 @@ You can develop custom plugins in .NET for the server and the client to provide 
 
 ###Developing plugins
 
-The SpecLog installation includes a tutorial on writing custom plugins in C#, consisting of:
-
-* Step-by-step documentation describing how to develop a server plugin
-* A git repository providing the code for each step
-
-The [tutorial is published on GitHub](https://github.com/techtalk/SpecLog-Resources-PluginSample), consisting of a step-by-step description as well as git repository, that contains individual commits for each step.
-
+A tutorial on writing custom plugins in C# is available on [GitHub](https://github.com/techtalk/SpecLog-Resources-PluginSample). It consists of a step-by-step guide to developing a server plugin, and includes a git repository containing the individual commits for each step.
 
 ###Deploying plugins
 
