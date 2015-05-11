@@ -23,7 +23,7 @@ You **do not** need to back up the temporary state stored by SpecLog in `%Progra
 ###Restoring the Server
 To restore the server:
 
-1. Restore the server binary folder with the configuration files and the server admin token file
-2. Restore the SQL server database of the SpecLog server instance
-3. Re-initialize the temporary state of the server by executing `SpecLog.ServerManager update` from the server's bin directory. This re-creates the temporary snapshot files for the server and plug-ins enabled on the server.
-4. Clients should discard their local repository files after a restore, that were connected to the server, and download a fresh snapshot from the server using the "[[Connect to shared repository]]"Shared-Repository command.
+1. Restore the server binary folder with the configuration files and the server admin token file.
+2. Restore the SQL server database of the SpecLog server instance.
+3. Re-initialize the temporary state stored on the server by executing `SpecLog.ServerManager update` from the server's bin directory. This re-creates the temporary snapshot files for the server and plug-ins enabled on the server.
+4. Discard the local repository files on all clients after restoring the server. Download a fresh snapshot on each client by selecting using **[[Connect to shared repository]]** from the menu.
