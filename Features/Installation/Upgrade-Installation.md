@@ -1,6 +1,7 @@
 SpecLog automatically upgrades data from previous versions. The structure of the `.config` files may however change between version, in which case you will need to update the new `.config` file with your settings after upgrading. If this step is required, it will be mentioned in the [[release notes|Previous-Versions]].  
 
 ###Upgrading the Client
+To upgrade the client, simply run the installer.
  
 When opening a repository file created in an older version of SpecLog, the client offers to upgrade the repository file. A backup of the original repository file is saved in the same directory with the `.bak` extension.
 
