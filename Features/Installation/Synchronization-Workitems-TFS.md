@@ -2,17 +2,15 @@ This section covers synchronising work items with with Microsoft Team Foundation
 
 ###Supported TFS versions and templates
 
-The following TFS versions are currently supported:
+The following TFS versions are currently supported (more recent versions may also be supported):
 
-* Microsoft Team Foundation Server 2010, 2012 and 2013 (or later)
+* Microsoft Team Foundation Server 2010, 2012 and 2013
 * Microsoft Visual Studio Online (Team Foundation Services, visualstudio.com)
 
-The following TFS templates are supported:
+The following TFS templates are supported (customized templates and more recent versions may also be supported):
 
-* __MSF for Agile Software Development v5.x__ or newer
-* __Microsoft Visual Studio Scrum 1.x__ or newer
-
-Later versions may already be supported, as well as customized templates. 
+* __MSF for Agile Software Development v5.x__
+* __Microsoft Visual Studio Scrum 1.x__
 
 Synchronising work items with TFS requires the following core fields in the template:
 
