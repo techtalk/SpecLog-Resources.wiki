@@ -8,7 +8,7 @@ You should back up the following regularly:
 - **Repository data**: The SQL sever database used by the SpecLog server instance
 
 <!-- Backing up the following files in the server intance's program directory (default: `%programfiles%\TechTalk\SpecLog\Server`) after each change to the configuration is also recommended:-->
-It is recommended, to additionally backup the following state after each configuration change from the server instance program directory (default: `%programfiles%\TechTalk\SpecLog\Server`):
+You should also back up the following files data in the server's program directory (default: `%programfiles%\TechTalk\SpecLog\Server`) whenever the server's configuration is updated:
 
 - **Server configuration files**: `*.config` files
 - **Server binaries**: You can also reinstall by simply copying the files from another installation
