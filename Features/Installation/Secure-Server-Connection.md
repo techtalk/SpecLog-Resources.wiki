@@ -29,7 +29,7 @@ Execute the following command on the server in an elevated rights command window
  * Replace `<port number>` with the port the server is listening to, e.g. `ipport=0.0.0.0:4242'
  * Replace `<thumbprint>` with the thumbprint value of the certificate you are using (step1), e.g. `certhash=810bbbfd1a68f7a27bb0507f29e695ce164a5ca8`
  
- To list those certificates already bound to a specific port, use the following command:
+To list those certificates already bound to a specific port, use the following command:
    `>netsh http show sslcert ipport=0.0.0.0:<port number>`
  
  
