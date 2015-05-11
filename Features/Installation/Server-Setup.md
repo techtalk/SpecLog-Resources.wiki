@@ -79,7 +79,7 @@ You can enable a [[secure server connection]] using https for communication betw
 
 ###Resetting the admin server token
 
-An administrator user token (`admin.sltoken`) is required to [[manage users on the server|Server-Access-Management]]. An administrator user is created when initializing the server database. If you lose this token, you can re-create a new admin user and token using the [[SpecLog ServerManager]] (provided that you have access to the server database) using the following command:  
+An administrator user token (e.g. `admin.sltoken`) is required to [[manage users on the server|Server-Access-Management]]. An administrator user is created when initializing the server database. If you lose this token, you can re-create a new admin user and token using the [[SpecLog ServerManager]] (provided that you have access to the server database) using the following command:  
 `>SpecLog.ServerManager.exe resetadmin http://MyServerURL`
 
 The existing admin user is overwritten and the previously generated `admin.sltoken` file is no longer valid on the server.
