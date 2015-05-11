@@ -7,7 +7,7 @@ The following TFS versions are currently supported (more recent versions may als
 * Microsoft Team Foundation Server 2010, 2012 and 2013
 * Microsoft Visual Studio Online (Team Foundation Services, visualstudio.com)
 
-The following TFS templates are supported (customized templates and more recent versions may also be supported):
+The following TFS templates are supported (customised templates and more recent versions may also be supported):
 
 * __MSF for Agile Software Development v5.x__
 * __Microsoft Visual Studio Scrum 1.x__
