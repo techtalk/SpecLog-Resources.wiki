@@ -34,23 +34,20 @@ Execute the following command on the server in an elevated rights command window
  
  
 #### Step 3: Allow port access with the https URI scheme for the service user
-The user account under which the server is running needs to be registered for https on the desired port.
-This can be the interactive user, when you run the server from the console, or the service user assigned to run the server as a service.
+The user account the server is running under needs to be registered for HTTPS on the desired port.
+This user is either the service user assigned to run the server service, or the user running the server interactively from the console.
 
-* The following commands need to be executed from an elevated rights command window.
-* The following examples assume that you want to register the https transport for port 4242.
+The following assumes that you want to register HTTPS for port 4242. Execute the commands from an elevated rights command window:
 
-To list any existing http reservations on the port, use the following command:
+1. Execute the following command to list any existing HTTP reservations on the port:
    `>netsh http show urlacl url=http://+:4242/`
-
-If there are any existing http reservations for the port, you have to delete them with the following command:
+1. If HTTP reservations exist, delete them with the following command:
    `>netsh http delete urlacl url=http://+:4242/`
-   
- To register the port with the correct URI scheme for the server user, use the following command:
+1. Execute the following command to register the port with the correct URI scheme for the user:
     `>netsh http add urlacl url=https://+:4242/ user=<user>`
     
  * Replace `<user>` with USERDOMAIN\USERNAME, e.g. `user=MyDomain\MyUserName`
- * If you want to register for the current interactive user, you can also use `user=%USERDOMAIN%\%USERNAME%`
+ * When registering the current user (for console access), you can also use `user=%USERDOMAIN%\%USERNAME%` to specify the user
  
  
 #### Step 4: Enable transport level security in SpecLog.Server.exe.config
