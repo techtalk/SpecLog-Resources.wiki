@@ -16,7 +16,9 @@ The default e-mail address for error reports is `speclog-support@techtalk.at`.
 At least one administrator should be granted the ability to [[create/disable users on the server|Server-Access-Management]]. [[Access permissions for individual repositories|Repository-Access-Management]] can be managed by users themselves.
 
 ###Upgrading the server
-New releases of SpecLog generally require that both clients and the server are updated. *Before updating the server*, ensure that all clients synchronise their changes with the server.
+New releases of SpecLog generally require upgrading both the client and the server.
+
+**Note:** If you are updating to a version of SpecLog prior to 1.13, ensure that all clients synchronise their changes with the server *before updating the server*.
 
 Refer to the version's [[release notes|Previous-Versions]] for information on whether a release requires both clients and the server to be updated and details on how to perform the upgrade.
 
