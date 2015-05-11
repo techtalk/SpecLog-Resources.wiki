@@ -21,7 +21,7 @@ Synchronising work items with TFS requires the following core fields in the temp
 
 Additional validation rules in custom templates can cause synchronisation errors if these rules are violated by updates synchronised from SpecLog.
 
-Synchronization errors can be logged by the plugin in the SpecLog server logs (if [[logs|Server-Setup#troubleshooting-server-setup-problems]] are enabled ), which can helps identify compatibility issues with customized templates.
+Synchronization errors can be logged by the plugin in the SpecLog server logs (if [[logs|Server-Setup#troubleshooting-server-setup-problems]] are enabled), which can helps identify compatibility issues with customized templates.
 
 <a id="pluginVersions"></a>
 ###TFS Synchronization Plugin Versions
