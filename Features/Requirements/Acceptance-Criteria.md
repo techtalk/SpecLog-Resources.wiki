@@ -22,7 +22,7 @@ Select "EXPAND ALL" and "COLLAPSE ALL" to view or hide the body of all acceptanc
 
 You can change the display size for acceptance criteria using the resize icon: [[/ScreenShots/AcceptanceCriteriaResizeIcon.png|alt=Acceptance criteria resize icon]]
 
-You can expand acceptance criteria to full screen using the left arrow: [[/ScreenShots/AcceptanceCriteriaFullScreenIcon.png|alt=Acceptance criteria resize icon]]
+You can expand acceptance criteria to full screen using the left arrow: [[/ScreenShots/AcceptanceCriteriaFullscreenIcon.png|alt=Acceptance criteria resize icon]]
 
 ### <a id="FilterAcceptanceCriteria"></a>Filtering acceptance criteria
 
