@@ -2,7 +2,7 @@
 
 ### Editing acceptance criteria
 
-Press Ctrl-N or select "ADD CRITERION" for adding a new acceptance criterion:
+Press Ctrl+N or click on **ADD CRITERION** to add a new acceptance criterion:
 
 [[/ScreenShots/AcceptanceCriteria.png|alt=Acceptance criteria displayed in requirement details]]
 
