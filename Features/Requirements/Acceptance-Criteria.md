@@ -10,7 +10,7 @@ Acceptance criteria consist of a title and a body. The body supports rich text f
 
 To rearrange the order of acceptance criteria, drag-and-drop them with the mouse using the gray border on the left side of each acceptance criterion.
 
-Click on the small triangle to the right of a criterion and select **Attach file** to add [[attachments to acceptance criteria|File Attachments For Acceptance Criteria]].
+Click on the small triangle to the right of a criterion and select **Attach file** to add [[attachments to acceptance criteria|File Attachments For Acceptance Criteria]]. You can also paste the contents of your clipboard (Ctrl+V) to the body text.
 
 Hover your mouse cursor over a title to see when the criterion was last updated:
 
