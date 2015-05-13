@@ -2,13 +2,41 @@
 
 The synchronisation requires the following core fields in the template:
 
-* TDB
+* `Summary`: Synchronised with the [[field specified as the header in the card template|Customize-Card-Templates]]
+* `Description`: Synchronised with the [[fields and prefixes specified in the card template to be displayed on the card|Customize-Card-Templates]]
 
 For example, a requirement synchronized to an issue looks like this in the JIRA client:
 
 
 [[/ScreenShots/JIRAV2_Synced_WorkItem.png]]
 
+### How the information will be synced:
+
+###SpecLog -> JIRA
+  * The header field of the SpecLog requirement is synced to the `Summary` field in JIRA
+  * All the fields of the SpecLog requirement are formatted according to the requirement's card template and synced to the `Description` field in JIRA
+  * All the acceptance criteria of the requirement are synced to the `Description` field after the requirement fields
+  * Synced formatting options in acceptance criteria
+    * Bold
+    * Bulleted lists
+
+###JIRA -> SpecLog
+
+ * The JIRA plugin parses out the values of requirement fields from the `Description` field when the description is in a recognizable format (the format defined by the card template in SpecLog)
+ * The JIRA plugin uses JIRA issue `Summary` for the requirement header field when the `Description` is not in a recognizable format
+ * The JIRA plugin synchronizes the value of the `Description` field of the unrecognizable issues to SpecLog as a single acceptance criterion
+ * Acceptance criteria formatting
+  * Valid separators of acceptance criteria in JIRA (those syntactical elements which could separate 2 different ACs in the `Description` text)
+    * 4 dashes (----)
+    * 5 dashes (-----)
+  * Valid separators between the requirement details and the AC list
+    * The first line which is not empty or not a valid AC separator is the first line of AC part of the JIRA description  
+    * an empty lines separator
+    * multiple empty lines
+    * a valid AC separator is also a valid separator here
+    * empty lines followed by a valid AC separator
+  * Synced formatting options in acceptance criteria
+    * Bold
 
 ###Configuring the SpecLog->JIRA synchronization service
 To configure the service:
