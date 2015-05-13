@@ -1,4 +1,4 @@
-Acceptance criteria can be defined and viewed for [[requirements|Requirement]] in the requirements details screen.
+[[Requirements'|Requirement]] acceptance criteria can be defined and viewed for on the requirements details screen.
 
 ### Editing acceptance criteria
 
