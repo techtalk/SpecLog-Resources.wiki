@@ -1,8 +1,10 @@
-Files and images can be attached to [[Acceptance Criteria]]. There can be only one attachment per acceptance criterion.
+Files and images can be attached to [[Acceptance Criteria]]. Only one attachment can be stored per acceptance criterion.
 
-Attachments can be added using the clip-board (Ctrl-v) or browsing the file through the acceptance criterion menu.
+To add an attachment:
+* Open the menu (small triangle on the right of the criterion) and select **Attach File** from the menu. Browse to and select the desired file.
+* Paste the contents of your clipboard using Ctrl+V.
 
-Attachments can be opened by double-clicking on the image or attachment icon. Note that this just opens a temporary copy of the attachment and changesare not updated back to the attachment contained in the SpecLog repository.
+Double-click on an attachment or its icon to open it. Note that only a copy of the attachment is opened; any changes you made are not applied to the attachment in SpecLog.
 
 ###Example
 
