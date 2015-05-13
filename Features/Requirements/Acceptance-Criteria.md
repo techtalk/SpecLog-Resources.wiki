@@ -6,13 +6,13 @@ Press Ctrl+N or click on **ADD CRITERION** to add a new acceptance criterion:
 
 [[/ScreenShots/AcceptanceCriteria.png|alt=Acceptance criteria displayed in requirement details]]
 
-Acceptance criteria consist of a title and a body. The body supports rich text formatting, including URL hyperlinks that are opened with the default browser.
+Acceptance criteria consist of a title and a body. The body supports rich text formatting, including URL hyperlinks that are opened in your default web browser.
 
-To re-arrange the order of acceptance criteria, drag-and-drop them with the mouse using the gray border on the left side of each acceptance criterion.
+To rearrange the order of acceptance criteria, drag-and-drop them with the mouse using the gray border on the left side of each acceptance criterion.
 
 You can also add [[attachments to acceptance criteria|File Attachments For Acceptance Criteria]].
 
-You can see when an individual acceptance criteria has been last updated by hovering with the mouse over the acceptance criterion title:
+Hover your mouse cursor over a title to see when the criterion was last updated:
 
 [[/ScreenShots/AcceptanceCriterionLastUpdated.png|alt=Acceptance criterion last-updated timestamp]]
 
