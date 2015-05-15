@@ -16,7 +16,7 @@ For example, a requirement synchronized to an issue looks like this in the JIRA 
 * The field selected as the **Header** in the SpecLog requirement is transferred to the `Summary` field in JIRA
 * All fields in the SpecLog requirement are formatted according to the requirement's card template and transferred to the `Description` field in JIRA
 * All the requirement's acceptance criteria are also transferred to the `Description` field after the requirement fields
-* The following formatting in in acceptance criteria is synchronised:
+* The following formatting in acceptance criteria is synchronised:
   * Bold
   * Bulleted lists
 
