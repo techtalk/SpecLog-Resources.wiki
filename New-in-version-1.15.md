@@ -1,11 +1,11 @@
-Version 1.15, not yet released, currently in private beta   
+Version 1.15, not yet released, currently in private beta
 ***
 
 
 New features:
 
 * Improvements to the [[JIRA synchronization plugin (SpecLog.JiraPlugin.V2)|Synchronization-Workitems-JIRA#different-jira-synchronization-plugins]] include the ability to synchronise changes made in JIRA with Speclog and to create SpecLog requirements from issues originally created in JIRA
-* View SpecRun test execution statistics from SpecLog without direct access to the SpecRun server  
+* View [[SpecRun test execution statistics|Synchronization-SpecRun]] from SpecLog 
 
 Bugfixes and small improvements
 

@@ -1,11 +1,12 @@
-**Note: this feature is currently in experimental state and will be extended and changed significantly in upcoming releases.**
+The SpecLog server can store gherkin test execution statistics from any source. The product ships with a [[SpecRun plugin|Syncronization-SpecRun]]
+which can collect these execution statics from a <a href="http://www.specrun.com">SpecRun server</a>.
 
-SpecLog can be configured to gather test execution statistics from a <a href="http://www.specrun.com">SpecRun server</a>.
-The execution statistics can be displayed on [[workspaces|workspace]] and [[requirements|requirement]].
+The SpecLog client can be configured to show these test execution statistics stored in the SpecLog server.
 
-The statistics is currently polled from each client individually and stored in the local repository file only.
+The statistics is currently polled from each client individually by the `SpecLog.ServerGherkinStats` plugin which
+is **turned on by default**. The retrieved statics are stored also in the local repository file.
 
-### Configuring a SpecRun server for retrieving Gherkin execution statistics
+### Configuring the retrieving of the Gherkin execution statistics
 
 Select [[/ScreenShots/MainMenuRepositorySettings.png]] from the main menu, which will bring up the following dialog:
 
@@ -15,19 +16,17 @@ Select "Configure" for the "Gherkin stats plugins" which will display a list of 
 
 [[/ScreenShots/ClientSidePluginsDialog.png]]
 
-Select "Configure" for the TechTalk.SpecRun plugin to enable the plugin and configure a connection to a SpecRun server:
+Select "Configure" for the `SpecLog.ServerGherkinStats` plugin to configure the details of the plugin
 
 [[/ScreenShots/SpecRunStatsPlugInDialog.png]]
 
-You need to configure the http address of the SpecRun server and the project (from the SpecRun database).
-
-You can also configure through update interval in minutes, how often the client should poll the SpecRun server for updates.
+You can configure the update interval in minutes, how often the client should poll the SpecLog server for updates.
 
 ### Displaying Gherkin execution statistics on a workspace
 
-When 
+When
 
-* a requirement has [[Gherkin scenarios attached|Gherkin-Attachments-For-Acceptance-Criteria]] 
+* a requirement has [[Gherkin scenarios attached|Gherkin-Attachments-For-Acceptance-Criteria]]
 * and statistics for these scenarios can be retrieved from the SpecRun server
 
 then a tool tip shows how many scenarios are currently failing and passing for this requirement, when you hover over the Gherkin attachment icon on the card:
