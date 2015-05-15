@@ -1,6 +1,6 @@
 ###Synchronization mechanism
 
-The synchronisation requires the following core fields in the template:
+Synchronisation requires the following core fields in the template:
 
 * `Summary`: Synchronised with the [[field specified as the header in the card template|Customize-Card-Templates]]
 * `Description`: Synchronised with the [[fields and prefixes specified in the card template to be displayed on the card|Customize-Card-Templates]]
