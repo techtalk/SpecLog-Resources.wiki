@@ -13,30 +13,28 @@ For example, a requirement synchronized to an issue looks like this in the JIRA 
 ### How the information will be synced:
 
 ###SpecLog -> JIRA
-  * The field selected as the **Header** in the SpecLog requirement is transferred to the `Summary` field in JIRA
-  * All fields in the SpecLog requirement are formatted according to the requirement's card template and transferred to the `Description` field in JIRA
-  * All the requirement's acceptance criteria are also transferred to the `Description` field after the requirement fields
-  * The following formatting in in acceptance criteria is synchronised:
-    * Bold
-    * Bulleted lists
+* The field selected as the **Header** in the SpecLog requirement is transferred to the `Summary` field in JIRA
+* All fields in the SpecLog requirement are formatted according to the requirement's card template and transferred to the `Description` field in JIRA
+* All the requirement's acceptance criteria are also transferred to the `Description` field after the requirement fields
+* The following formatting in in acceptance criteria is synchronised:
+  * Bold
+  * Bulleted lists
 
 ###JIRA -> SpecLog
 
- * The JIRA plugin parses out the values of requirement fields from the `Description` field when the description is in a recognizable format (the format defined by the card template in SpecLog)
- * The JIRA plugin uses JIRA issue `Summary` for the requirement header field when the `Description` is not in a recognizable format
- * The JIRA plugin synchronizes the value of the `Description` field of the unrecognizable issues to SpecLog as a single acceptance criterion
- * Acceptance criteria formatting
-  * Valid separators of acceptance criteria in JIRA (those syntactical elements which could separate 2 different ACs in the `Description` text)
-    * 4 dashes (----)
-    * 5 dashes (-----)
-  * Valid separators between the requirement details and the AC list
-    * The first line which is not empty or not a valid AC separator is the first line of AC part of the JIRA description  
-    * an empty lines separator
-    * multiple empty lines
-    * a valid AC separator is also a valid separator here
-    * empty lines followed by a valid AC separator
-  * Synced formatting options in acceptance criteria
-    * Bold
+* The values transferred to the requirement fields in SpecLog are taken from the `Description` field in JIRA if the description is formatted according to the card template in SpecLog
+* If the data in the `Description` field is not in a recognised format, the `Summary` of the JIRA issue is entered in the field selected as the header in SpecLog
+* Issues in the `Description` field that cannot be mapped to a requirements field are added to SpecLog as a single acceptance criterion
+
+####Acceptance Criteria
+  
+The plugin parses the `Description` field in JIRA to determine the acceptance criteria. The first non-empty line following the requirements fields that is not a separator is treated as the start of the acceptance criteria. Use separators to separate individual acceptance criteria.
+The following separators are permitted:
+  * 4 dashes (----)
+  * 5 dashes (-----)
+
+The following formatting in acceptance criteria is transferred to SpecLog:
+  * Bold
 
 ###Configuring the SpecLog->JIRA synchronization service
 To configure the service:
