@@ -13,10 +13,10 @@ For example, a requirement synchronized to an issue looks like this in the JIRA 
 ### How the information will be synced:
 
 ###SpecLog -> JIRA
-  * The header field of the SpecLog requirement is synced to the `Summary` field in JIRA
-  * All the fields of the SpecLog requirement are formatted according to the requirement's card template and synced to the `Description` field in JIRA
-  * All the acceptance criteria of the requirement are synced to the `Description` field after the requirement fields
-  * Synced formatting options in acceptance criteria
+  * The field selected as the **Header** in the SpecLog requirement is transferred to the `Summary` field in JIRA
+  * All fields in the SpecLog requirement are formatted according to the requirement's card template and transferred to the `Description` field in JIRA
+  * All the requirement's acceptance criteria are also transferred to the `Description` field after the requirement fields
+  * The following formatting in in acceptance criteria is synchronised:
     * Bold
     * Bulleted lists
 
