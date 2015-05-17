@@ -1,10 +1,7 @@
-The SpecLog server can store gherkin test execution statistics from any source. The product ships with a [[SpecRun plugin|Synchronization-SpecRun]]
-which can collect these execution statics from a <a href="http://www.specrun.com">SpecRun server</a>.
+The SpecLog server can store gherkin test execution statistics from any source. The included [[SpecRun plugin|Synchronization-SpecRun]] can collect execution statics from a <a href="http://www.specrun.com">SpecRun server</a>. The SpecLog client can display these execution statistics.
 
-The SpecLog client can be configured to show these test execution statistics stored in the SpecLog server.
-
-The statistics is currently polled from each client individually by the `SpecLog.ServerGherkinStats` plugin which
-is **turned on by default**. The retrieved statics are stored also in the local repository file.
+Each client polls the server individually using the `SpecLog.ServerGherkinStats` plugin, which
+is **turned on by default**. The statistics are also stored in the local repository file.
 
 ### Configuring the retrieving of the Gherkin execution statistics
 
