@@ -21,7 +21,7 @@ To configure the Gherkin statistics plugin to collect execution statistics:
 Gherkin statistics are displayed in SpecLog when hovering your mouse cursor over the Gherkin attachment icon on a card on the workspace (provided the requirement is [[linked to a Gherkin scenario|Gherkin-Attachments-For-Acceptance-Criteria]] and execution statistics can be retrieved).
 [[/ScreenShots/RequirementCardWithGherkinResult.png]]
 
-When viewing the details of a [[requirement]] linked to Gherkin execution statistics, the execution state of each feature file is displayed accordingly to the collected SpecRun execution statistics:
+When viewing the details of a [[requirement]] linked to Gherkin execution statistics, the execution state of each feature file according to SpecRun's execution statistics is displayed:
 
 [[/ScreenShots/RequirementDetailsWithGherkinStats.png]]
 
