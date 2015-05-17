@@ -5,7 +5,7 @@ is **turned on by default**. The statistics are also stored in the local reposit
 
 ### Configuring the SpecRun Plugin
 
-To configure the SpecRun plugin to collect execution statistics:
+To configure the Gherkin statistics plugin to collect execution statistics:
 
 1. Select **Repository settings** from the main menu to open the following dialog:
 [[/ScreenShots/RepositorySettingsDialog.png]]
