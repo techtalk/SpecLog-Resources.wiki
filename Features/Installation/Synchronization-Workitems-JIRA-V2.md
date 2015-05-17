@@ -40,7 +40,7 @@ The following formatting in acceptance criteria is transferred to SpecLog:
 To configure the service:
 
 1. Copy the service plugin assembly to the server's `/Plugins` folder (note: JIRA plugins are already there after installation).
-2. Select [[/ScreenShots/ManageRepositoriesCommand.png]] and connect to the server.
+2. Select **Manage repositories** from the menu and connect to the server.
 3. Select __Configure plugins__ for the repository you want to synchronize work items with:  
 [[/ScreenShots/ManageRepositoriesConfigurePlugins.png]]
 4. Select __Configure__ for the plugin you want to configure from the menu on the right:  
