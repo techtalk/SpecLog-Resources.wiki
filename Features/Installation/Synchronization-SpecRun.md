@@ -13,9 +13,6 @@ To configure the plugin:
 [[/ScreenShots/ManageRepositoriesPluginConfigurationSpecRun.png]]  
 5. Enter the necessary information to allow the service to access the SpecRun server:  
 [[/ScreenShots/SpecRunSynchronizationConfiguration.png]]  
-
-####Configuration parameters for the SpecRun plugin (step 5):
-
-* **SpecRun Server URL**: the base URL of the SpecRun service
-* **Project ID (guid)**: the value of the `projectId` attribute of the `Settings` element in the `srprofile` file which identifies the project in the SpecRun server [[/ScreenShots/SpecRunProjectId.png]]  
-* **Update interval**: interval in minutes, how often the plugin should poll the SpecRun server for updates.
+  * **SpecRun Server URL**: The base URL of the SpecRun service
+  * **Project ID (guid)**: The value of the `projectId` attribute in the `Settings` element in the `srprofile` file. This value identifies the project on the SpecRun server [[/ScreenShots/SpecRunProjectId.png]]  
+  * **Update interval**: The polling interval in minutes. Determines how often the plugin polls the SpecRun server for updates.
