@@ -25,9 +25,9 @@ When viewing the details of a [[requirement]] linked to Gherkin execution statis
 
 [[/ScreenShots/RequirementDetailsWithGherkinStats.png]]
 
-### Searching requirements by execution result
+### Searching for Requirements by Execution Result
 
-You can also search for requirements by their test run status in the [[requirements tool widget]], by using the following query keywords:
+You can search for requirements by test run status in the [[requirements tool widget]] using the following syntax:
 
 * test:AllPassing
 * test:FewFailing
