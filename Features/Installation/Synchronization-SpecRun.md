@@ -1,6 +1,4 @@
-SpecLog can be configured to gather test execution statistics from a <a href="http://www.specrun.com">SpecRun server</a>.
-
-The execution statistics can be displayed by the [[Speclog client|Gherkin-stats-plugin]]
+SpecLog can be configured to gather test execution statistics from a <a href="http://www.specrun.com">SpecRun server</a>. These statistics can then be displayed in the [[Speclog client|Gherkin-stats-plugin]]
 
 ### Configuring the SpecLog server for retrieving Gherkin execution statistics from SpecRun
 
