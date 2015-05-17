@@ -3,17 +3,16 @@ The SpecLog server can store gherkin test execution statistics from any source. 
 Each client polls the server individually using the `SpecLog.ServerGherkinStats` plugin, which
 is **turned on by default**. The statistics are also stored in the local repository file.
 
-### Configuring the retrieving of the Gherkin execution statistics
+### Configuring the SpecRun Plugin
 
-Select **Repository settings** from the main menu to open the following dialog:
+To configure the SpecRun plugin to collect execution statistics:
+
+1. Select **Repository settings** from the main menu to open the following dialog:
 [[/ScreenShots/RepositorySettingsDialog.png]]
-
-Click on **Configure** next to **Gherkin stats plugins** to display a list of installed client-side plugins.
-
-Select **Configure** from the `SpecLog.ServerGherkinStats` plugin's menu to configure the plugin:
+1. Click on **Configure** next to **Gherkin stats plugins** to display a list of installed client-side plugins.
+1. Select **Configure** from the `SpecLog.ServerGherkinStats` plugin's menu to configure the plugin:
 [[/ScreenShots/ClientSidePluginsDialog.png]]
-
-Check that the plugin is enabled and enter the polling interval:
+1. Check that the plugin is enabled and enter the polling interval:  
 [[/ScreenShots/SpecRunStatsPluginDialog.png]]
 
 
