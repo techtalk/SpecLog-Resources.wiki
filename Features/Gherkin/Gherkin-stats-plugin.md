@@ -5,19 +5,17 @@ is **turned on by default**. The statistics are also stored in the local reposit
 
 ### Configuring the retrieving of the Gherkin execution statistics
 
-Select [[/ScreenShots/MainMenuRepositorySettings.png]] from the main menu, which will bring up the following dialog:
-
+Select **Repository settings** from the main menu to open the following dialog:
 [[/ScreenShots/RepositorySettingsDialog.png]]
 
-Select "Configure" for the "Gherkin stats plugins" which will display a list of all installed client-side plugins:
+Click on **Configure** next to **Gherkin stats plugins** to display a list of installed client-side plugins.
 
+Select **Configure** from the `SpecLog.ServerGherkinStats` plugin's menu to configure the plugin:
 [[/ScreenShots/ClientSidePluginsDialog.png]]
 
-Select "Configure" for the `SpecLog.ServerGherkinStats` plugin to configure the details of the plugin
-
+Check that the plugin is enabled and enter the polling interval:
 [[/ScreenShots/SpecRunStatsPluginDialog.png]]
 
-You can configure the update interval in minutes, how often the client should poll the SpecLog server for updates.
 
 ### Displaying Gherkin execution statistics on a workspace
 
