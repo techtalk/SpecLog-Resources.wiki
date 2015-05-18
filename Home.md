@@ -3,7 +3,8 @@
 # SpecLog documentation
 
 [[New in version 1.14]]  
-[[Installation and Configuration]]
+[[Installation and Configuration]]  
+[[Table of contents|Contents]]
 
 To download the latest SpecLog release, visit [[http://www.speclog.net/download]]
 
