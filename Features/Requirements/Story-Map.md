@@ -6,7 +6,7 @@ Story Mapping is a highly collaborative technique, that is best carried out thro
 SpecLog can support conserving Story Maps electronically and linking them into the Application Lifecycle Process.
 
 ### Pre defined requirement templates
-The [[pre-defined card templates|Customize-Card-Templates]] are reflecting the structure of story mapping:
+The [[pre-defined card templates|Customize-Card-Templates]] reflect the structure of story mapping:
 
 [[/ScreenShots/NewRequirementToolWidget.png]]
 
