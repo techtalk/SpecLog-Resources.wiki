@@ -13,6 +13,8 @@ Bugfixes and small improvements
 * The connected server's URL is displayed in tooltips and error messages when hovering over the synchronisation control
 * Improved logging for TFS plugins
 * Fixed exception when trying to save a local repository to a network share with UNC path
+* Improvement: a help icon added in requirements tool widget to link to the query syntax documentation
+* Improvement: the name of the currently displayed tab showed in window header
 
 **Upgrading the server and client**
 This release requires the server database schema to be upgraded. Please refer to the [[section on upgrading the server|Upgrade-Installation]] for further details.  
