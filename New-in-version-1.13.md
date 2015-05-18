@@ -2,8 +2,6 @@ Version 1.13.105, released on 10th of September 2014
 Version 1.13.104, released on 24th of August 2014  
 Version 1.13.82, released on 4th of July 2014  
 ***
-Note: v1.12 has not been released publicly
-
 
 New features:
 
