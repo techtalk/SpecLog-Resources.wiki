@@ -32,7 +32,7 @@ SpecLog expects the `Description` field in JIRA to contain the following section
 Requirements in the `Description` field in JIRA are assigned to SpecLog fields based on the prefix defined in the card template in SpecLog as follows. 
 
 1. Starting from the first line in the `Description` field, the plugin compares the beginning of each line to the prefixes defined in SpecLog. If a matching prefix is found, the data after the prefix in the `Summary` field is transferred to the corresponding field in SpecLog. Each requirement needs to be defined on a separate line.
-1. If a line does not contain a prefix, it is treated as the start of the acceptance criteria section.
+1. If a line does not contain a prefix, it is treated as the start of the acceptance criteria section (see below).
 1. If no suitable prefix is found, the entry in the `Summary` field in JIRA is entered is entered in the requirements field defined as the header in SpecLog.
 
 #### Transferring Acceptance Criteria from JIRA to SpecLog
