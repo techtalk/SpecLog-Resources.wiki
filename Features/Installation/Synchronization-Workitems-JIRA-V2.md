@@ -67,7 +67,7 @@ To configure synchronisation with JIRA:
 [[/ScreenShots/JIRAV2SynchronizationConfiguration.png]]
   * **Server URL**: the base URL of the JIRA service
   * **Project code**: the JIRA Key of the project (project page: Summary, Description - Key)
-  * **Issue type**: the type of the issue, SpecLog requirements should be synchronized to (e.g. `Story`, which exists already in JIRA)
+  * **Issue type**: the type of the issue SpecLog requirements should be synchronized to (e.g. `Story`, which exists already in JIRA)
   * **User name**: the user name and password, which the plugin will use to connect to JIRA. Read the notes below regarding required permissions.
   * **Update interval**: interval in minutes, which the plugin uses for synchronizing changes back from JIRA into SpecLog. See [[Workitem Synchronization Mechanism|Synchronization-Workitems#wiki-Mechanism]] for further details.
   * **User name**: the synchronizing user (needs to have `jira-developers` membership for the project)
