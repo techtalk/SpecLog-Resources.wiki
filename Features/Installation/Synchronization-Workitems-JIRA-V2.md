@@ -11,9 +11,7 @@ For example, a requirement synchronized to an issue looks like this in the JIRA 
 
 Once a requirement in SpecLog has been synchronised with an issue in JIRA, the link is remembered and stored in the database to ensure that the same issue is not duplicated if it is modified.
 
-### How the information will be synced:
-
-###SpecLog -> JIRA
+### Synchronising Requirements in SpecLog with JIRA
 * The field selected as the **Header** in the SpecLog requirement is transferred to the `Summary` field in JIRA
 * All fields in the SpecLog requirement are formatted according to the requirement's card template and transferred to the `Description` field in JIRA
 * All the requirement's acceptance criteria are also transferred to the `Description` field after the requirement fields
@@ -21,7 +19,7 @@ Once a requirement in SpecLog has been synchronised with an issue in JIRA, the l
   * Bold
   * Bulleted lists
 
-###JIRA -> SpecLog
+### Synchronising Issues in JIRA with SpecLog
 
 SpecLog expects the `Description` field in JIRA to contain the following sections:
 
