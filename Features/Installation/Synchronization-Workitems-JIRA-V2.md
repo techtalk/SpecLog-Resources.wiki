@@ -1,4 +1,4 @@
-###Synchronization Prerequisites
+###Synchronisation Prerequisites
 
 The following core fields are required in the JIRA template to synchronise SpecLog requirements with JIRA:
 
@@ -59,7 +59,7 @@ To configure synchronisation with JIRA:
 
 1. Copy the service plugin assembly to the server's `/Plugins` folder (note: JIRA plugins are already there after installation).
 2. Select **Manage repositories** from the menu and connect to the server.
-3. Select __Configure plugins__ for the repository you want to synchronize work items with:  
+3. Select __Configure plugins__ for the repository you want to synchronise work items with:  
 [[/ScreenShots/ManageRepositoriesConfigurePlugins.png]]
 4. Select __Configure__ for the plugin you want to configure from the menu on the right:  
 [[/ScreenShots/ManageRepositoriesPluginConfigurationJIRAV2.png]]
@@ -67,10 +67,10 @@ To configure synchronisation with JIRA:
 [[/ScreenShots/JIRAV2SynchronizationConfiguration.png]]
   * **Server URL**: The base URL of the JIRA service
   * **Project code**: The JIRA Key of the project (project page: Summary, Description - Key)
-  * **Issue type**: The type of the issue SpecLog requirements should be synchronized as (e.g. `Story`)
-  * **Update interval**: interval in minutes, which the plugin uses for synchronizing changes back from JIRA into SpecLog. See [[Workitem Synchronization Mechanism|Synchronization-Workitems#wiki-Mechanism]] for further details.
+  * **Issue type**: The type of the issue SpecLog requirements should be synchronised as (e.g. `Story`)
+  * **Update interval**: interval in minutes, which the plugin uses for synchronising changes back from JIRA into SpecLog. See [[Workitem Synchronisation Mechanism|Synchronisation-Workitems#wiki-Mechanism]] for further details.
   * **User name**: The user name and password used by the plugin to connect to JIRA. This user requires `jira-developers` membership for the project.
-  * **Enable back-synchronization from JIRA**: If enabled, the plugin tries to synchronize changes to linked issues back to SpecLog from JIRA.
+  * **Enable back-synchronization from JIRA**: If enabled, the plugin tries to synchronise changes to linked issues back to SpecLog from JIRA.
     * **Create requirements from new JIRA Work Items**: If enabled, the plugin creates new requirements in SpecLog for each issue created in JIRA (using the **Issue type** specified above) 
       * **Card template for created requirements**: The requirement type used by the plugin to create requirements from new issues in JIRA.  
 		The default setting is `UserStory`, meaning that a new user story is created in SpecLog for each issue created in JIRA. Enter the ID of the requirement type (e.g. `UserStory`), which is displayed in the repository's [[card templates|Customize-Card-Templates]]. Note that if you change the template's ID in the repository, you need to update the value here as well.
