@@ -14,7 +14,7 @@ Once a requirement in SpecLog has been synchronised with an issue in JIRA, the l
 ### Synchronising Requirements in SpecLog with JIRA
 * The field selected as the **Header** in the SpecLog requirement is transferred to the `Summary` field in JIRA
 * All fields in the SpecLog requirement are formatted according to the requirement's card template and transferred to the `Description` field in JIRA
-* All the requirement's acceptance criteria are also transferred to the `Description` field after the requirement fields
+* All the requirement's acceptance criteria are also transferred to the `Description` field after the requirement fields. Acceptance criteria are delineated using separators.
 * The following formatting in acceptance criteria is synchronised:
   * Bold
   * Bulleted lists
