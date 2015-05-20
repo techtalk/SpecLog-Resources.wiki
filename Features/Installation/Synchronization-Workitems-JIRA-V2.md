@@ -7,8 +7,9 @@ Synchronisation requires the following core fields in the JIRA template:
 
 For example, a requirement synchronized to an issue looks like this in the JIRA client:
 
-
 [[/ScreenShots/JIRAV2_Synced_WorkItem.png]]
+
+Once a requirement in SpecLog has been synchronised with an issue in JIRA, the link is remembered and stored in the database to ensure that the same issue is not duplicated if it is modified.
 
 ### How the information will be synced:
 
