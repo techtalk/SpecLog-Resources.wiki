@@ -1,6 +1,6 @@
-###Synchronization mechanism
+###Synchronization Prerequisites
 
-Synchronisation requires the following core fields in the JIRA template:
+The following core fields are required in the JIRA template to synchronise SpecLog requirments with JIRA:
 
 * `Summary`: Synchronised with the [[field specified as the header in the card template|Customize-Card-Templates]]
 * `Description`: Synchronised with the [[fields and prefixes specified in the card template to be displayed on the card|Customize-Card-Templates]]
