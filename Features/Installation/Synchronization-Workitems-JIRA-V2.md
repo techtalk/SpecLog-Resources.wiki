@@ -49,7 +49,7 @@ The following separators are permitted:
   * The first line containing data is treated as the header, and transferred to the **Head** field in SpecLog. Empty lines (containing only white space) following a separator are ignored and not transferred to the **Head** field.
   * All subsequent lines (including empty lines) up to the next separator are transferred to the **Body** field.
 
-**Note:** Acceptance criteria transferred from SpecLog to JIRA are formatted appropriately in JIRA>
+**Note:** Acceptance criteria transferred from SpecLog to JIRA are formatted appropriately in JIRA.
 
 The following formatting in acceptance criteria is transferred to SpecLog:
   * Bold
