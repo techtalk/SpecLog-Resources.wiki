@@ -22,21 +22,38 @@ For example, a requirement synchronized to an issue looks like this in the JIRA 
 
 ###JIRA -> SpecLog
 
-* The values transferred to the requirement fields in SpecLog are taken from the `Description` field in JIRA if the description is formatted according to the card template in SpecLog
-* If the data in the `Description` field is not in a recognised format, the `Summary` of the JIRA issue is entered in the field selected as the header in SpecLog
-* Issues in the `Description` field that cannot be mapped to a requirements field are added to SpecLog as a single acceptance criterion
+SpecLog expects the `Description` field in JIRA to contain the following sections:
 
-####Acceptance Criteria
+1. The requirements, which are identified based on the prefix defined in the card template in SpecLog
+1. Acceptance criteria, with each acceptance criteria delineated by a separator (4 or 5 dashes on an otherwise empty line)
 
-**Warning**: In the current release (v1.15) it is not supported to create and delete AC directly in JIRA. Only the modification of the already synced AC is allowed. Creating or deleting AC on the JIRA side could lead to data loss in SpecLog.   
+#### Mapping Requirements in JIRA to SpecLog Fields
+
+Requirements in the `Description` field in JIRA are assigned to SpecLog field based on the prefix defined in the card template in SpecLog as follows. 
+
+1. Starting from the first line in the `Description` field, the plugin compares the beginning of each line to the prefixes defined in SpecLog. If a matching prefix is found, the data after the prefix in the `Summary` field is transferred to the corresponding field in SpecLog. Each requirement needs to be defined on a separate line.
+1. If a line does not contain a prefix, it is treated as the start of the acceptance criteria section.
+1. If no suitable prefix is found, the entry in the `Summary` field in JIRA is entered is entered in the requirements field defined as the header in SpecLog.
+
+#### Transferring Acceptance Criteria from JIRA to SpecLog
+
+**Warning**: The current release (v1.15) does not support acceptance criteria added or deleted in JIRA. Acceptance criteria must be defined in SpecLog, and only previously synchronised acceptance criteria can be edited in JIRA. Adding or deleting acceptance criteria in JIRA may cause data to be lost in SpecLog.
+
+Acceptance criteria in the `Description` field are transferred to SpecLog as follows:
  
-The plugin parses the `Description` field in JIRA to determine the acceptance criteria. The first non-empty line following the requirements fields that is not a separator is treated as the start of the acceptance criteria. Use separators to separate individual acceptance criteria.
+1. The first line following the requirements fields that is neither empty (only white space) nor a separator is treated as the start of the acceptance criteria. Separators must also be used to separate individual acceptance criteria.
 The following separators are permitted:
   * 4 dashes (----)
   * 5 dashes (-----)
+1. Acceptance criteria consist of two sections: the header and the body: 
+  * The first line containing data is treated as the header, and transferred to the **Head** field in SpecLog. Empty lines (containing only white space) following a separator are ignored and not transferred to the **Head** field.
+  * All subsequent lines (including empty lines) up to the next separator are transferred to the **Body** field.
+
+**Note:** Acceptance criteria transferred from SpecLog to JIRA are formatted appropriately in JIRA>
 
 The following formatting in acceptance criteria is transferred to SpecLog:
   * Bold
+
 
 ###Configuring the SpecLog->JIRA synchronization service
 To configure the service:
