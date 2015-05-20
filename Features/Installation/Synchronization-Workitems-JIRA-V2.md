@@ -44,9 +44,9 @@ Acceptance criteria in the `Description` field are transferred to SpecLog as fol
 The following separators are permitted:
   * 4 dashes (----)
   * 5 dashes (-----)
-1. Acceptance criteria consist of two sections: the header and the body: 
-  * The first line containing data is treated as the header, and transferred to the **Head** field in SpecLog. Empty lines (containing only white space) following a separator are ignored and not transferred to the **Head** field.
-  * All subsequent lines (including empty lines) up to the next separator are transferred to the **Body** field.
+1. Acceptance criteria consist of two sections: the title and the body: 
+  * The first line containing data is transferred to the title field in SpecLog. Empty lines (containing only white space) following a separator are ignored and not transferred to the title field.
+  * All subsequent lines (including empty lines) up to the next separator are transferred to the body field.
 
 **Note:** Acceptance criteria transferred from SpecLog to JIRA are formatted appropriately in JIRA.
 
