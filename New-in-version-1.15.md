@@ -10,7 +10,7 @@ New features:
 Bugfixes and small improvements
 
 * Improved stability of the client
-* The connected server's URL is displayed in tooltips and error messages when hovering over the synchronisation control
+* The connected server's URL is displayed in synchronisation tooltips and error messages when hovering over the synchronisation button
 * Improved logging for TFS plugins
 * Fixed exception when trying to save a local repository to a network share with UNC path
 * Improvement: a help icon added in requirements tool widget to link to the query syntax documentation
