@@ -5,7 +5,7 @@ Synchronisation requires the following core fields in the JIRA template:
 * `Summary`: Synchronised with the [[field specified as the header in the card template|Customize-Card-Templates]]
 * `Description`: Synchronised with the [[fields and prefixes specified in the card template to be displayed on the card|Customize-Card-Templates]]
 
-For example, a requirement synchronized to an issue looks like this in the JIRA client:
+For example, a requirement synchronised with an issue looks like this in the JIRA client:
 
 [[/ScreenShots/JIRAV2_Synced_WorkItem.png]]
 
