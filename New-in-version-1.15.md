@@ -1,4 +1,4 @@
-Version 1.15, not yet released, currently in private beta
+Version 1.15.3, released on May 21st 2015
 ***
 
 
