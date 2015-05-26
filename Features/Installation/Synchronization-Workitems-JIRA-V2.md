@@ -4,6 +4,7 @@ The following core fields are required in the JIRA template to synchronise SpecL
 
 * `Summary`: Synchronised with the [[field specified as the header in the card template|Customize-Card-Templates]]
 * `Description`: Synchronised with the [[fields and prefixes specified in the card template to be displayed on the card|Customize-Card-Templates]]
+* The user used by the plugin to perform the synchronisation with JIRA requires `jira-developers` membership for the project.
 
 For example, a requirement synchronised with an issue looks like this in the JIRA client:
 
@@ -74,7 +75,3 @@ To configure synchronisation with JIRA:
     * **Create requirements from new JIRA Work Items**: If enabled, the plugin creates new requirements in SpecLog for each issue created in JIRA (using the **Issue type** specified above) 
       * **Card template for created requirements**: The requirement type used by the plugin to create requirements from new issues in JIRA.  
 		The default setting is `UserStory`, meaning that a new user story is created in SpecLog for each issue created in JIRA. Enter the ID of the requirement type (e.g. `UserStory`), which is displayed in the repository's [[card templates|Customize-Card-Templates]]. Note that if you change the template's ID in the repository, you need to update the value here as well.
-
-
-###Required permissions for synchronising with JIRA
-The user used by the plugin to perform the synchronisation with JIRA should have `jira-developers` membership for the project.
