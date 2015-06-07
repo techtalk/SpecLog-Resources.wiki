@@ -23,7 +23,7 @@ When a requirement is mapped on a [[workspace]], it is displayed with a card:
 
 [[/ScreenShots/RequirementsMappedOnWorkspace.png]]
 
-The requirement card shows the basic properties of the requirement (id, title, actor, goal, value, estimate) and the relation to other requirements (parent, refinement).
+The requirement card shows the basic properties of the requirement (ID, title, actor, goal, value, estimate) and the relation to other requirements (parent, refinement).
 
 ###Removing requirements from a workspaces
 
@@ -48,7 +48,7 @@ You can also export requirements to [[Excel|Excel-ImportExport]] and [[Word|Word
 
 
 <a id="RequirementIdAndType"></a>
-###Further requirement actions: copy, delete, change Id and Type
+###Further requirement actions: copy, delete, change ID and Type
 
 **Deleting requirements** means that they are removed from the repository as well as from all workspaces where they have been mapped to.
 
@@ -57,10 +57,10 @@ You can delete a requirement through the card menu, or through the [[requirement
 [[/ScreenShots/RequirementCardMenu.png]]
 
 
-You can **change the Id of a requirement**. Ids need to be unique within a given requirement type and the Id must start with a numerical character. You can use dots or dashes in the Id to build hierarchical Id schemes.
+You can **change the ID of a requirement**. IDs need to be unique within a given requirement type and the ID must start with a numerical character. You can use dots or dashes in the ID to build hierarchical ID schemes.
 
 You can **change the type of an existing requirement**. When changing the type of a requirement, the field values are are kept. However, depending on the [[card layout defined for the requirement type|Customize Card Templates]],
-some field values might be hidden or become visible again after changing the requirement type. Also the Id of a requirement might be updated when changing the type to avoid duplicate requirement Ids withing a certain type. 
+some field values might be hidden or become visible again after changing the requirement type. Also the ID of a requirement might be updated when changing the type to avoid duplicate requirement IDs withing a certain type. 
 
 **Creating a copy** duplicates the requirement and opens the details of it, but does not create a card of it on the workspace.
 
