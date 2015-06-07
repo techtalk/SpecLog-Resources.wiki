@@ -2,7 +2,7 @@
 
 # SpecLog documentation
 
-[[New in version 1.14]]  
+[[New in version 1.15]]  
 [[Installation and Configuration]]  
 [[Table of contents|Contents]]
 
