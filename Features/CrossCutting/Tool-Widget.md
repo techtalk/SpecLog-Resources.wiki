@@ -7,7 +7,7 @@ There are different tool widgets to work with the [[Repository]]:
 
 Tool widgets hover over the currently opened tab and can be opened and closed individually through the tool widgets tool bar:
 
-[[/Screenshots/ToolWidgetsToolBar.png]]
+[[/ScreenShots/ToolWidgetsToolBar.png]]
 
 <a id="OpenClose">
 ###Opening and closing tool widgets</a>
