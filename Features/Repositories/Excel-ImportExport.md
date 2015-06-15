@@ -1,26 +1,21 @@
-In SpecLog you can import and export requirements from and to Excel.
-*Currently import is only possible for stand-alone repositories. You can publish a stand-alone repository to a shared repository (after import).*
+You can import and export SpecLog requirements to and from Excel.
+**Note:** It is currently only possible to import Excel files as stand-alone repositories. Once you have imported the file, you can then publish the stand-alone repository as a shared repository.
 
 
-###Export to Excel
+###Exporting to Excel
 
-You can start the export from the main menu: "Export to Excel"
+To export a repository to an Excel file:
 
-[[/ScreenShots/MainMenuExcelExport.png]]
-
-In the Excel export dialog you need to define which requirements should be exported and whether you want to have **acceptance criteria** exported with the requirements.
-
-You can also select to export the **coordinates of requirement cards on each workspace**, which is useful when you want to export workspaces for importing them into another repository with all cards mapped. If you just want to work with the list of requirements in Excel, you probably don't want to include coordinates in the export.
-
+1. Select **Export to Excel** from the menu.  
+The **Export to Excel** dialogue is displayed.  
 [[/ScreenShots/ExcelExport.png]]
-
-You can select, which requirements should be exported into the Excel document:
-
-* All requirements: exports all requirements existing in the repository
-* Active workspace: exports all requirements that are mapped on the workspace in the current tab (only available if the currently displayed tab is a [[Workspace]])
-* Active list: exports all requirements of the search list displayed in the current tab (only available if the currently displayed tab is a [[Search List]])
-* Search result: exports all requirements that are currently displayed in the [[Requirements Tool Widget]]
-
+1. Determine which requirements to export:  
+  * **All requirements**: Exports all requirements in the repository
+  * **Active workspace**: Exports all requirements on the currently active workspace (this option is only available if the current tab contains a [[workspace]])
+  * **Active list**: Exports all requirements in the search list displayed in the current tab (this option is only available if the current contains a [[search list]])
+  * **Search result**: Exports all requirements that are currently displayed in the [[Requirements widget|Requirements Tool Widget]]
+1. Enable **Include acceptance criteria** if you also want to export the acceptance criteria defined for the requirements.  
+1. Select **Export workspace coordinates** to include the requirement cards' coordinates in the export; this is useful if you want to import the file into another repository while retaining the position of the cards within the workspaces. If you simply want to work with the list of requirements in Excel, don't need to include the coordinates in the export.
 
 <a id="Import"></a>
 ###Import from Excel
