@@ -18,7 +18,7 @@ The **Export to Excel** dialogue is displayed.
 1. Select **Export workspace coordinates** to include the requirement cards' coordinates in the export; this is useful if you want to import the file into another repository while retaining the position of the cards within the workspaces. If you simply want to work with the list of requirements in Excel, don't need to include the coordinates in the export.
 
 <a id="Import"></a>
-###Import from Excel
+###Importing from Excel
 
 Requirements from Excel can be imported into an existing (empty) repository.
 Note that if you use [[customized card templates|Customize-Card-Templates]], the repository you import requirements into needs to provide the same requirement types as those that were exported (otherwise they will become of type default requirement).
