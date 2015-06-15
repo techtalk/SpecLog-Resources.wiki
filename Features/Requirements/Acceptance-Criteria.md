@@ -33,7 +33,8 @@ You can filter the acceptance criteria by entering a term in the search field in
 
 ### <a id="HyperlinkingToOtherRequirements"></a>Hyperlinking to other requirements
 
-You can link from the acceptance criteria body to any other requirement repository using the requirement Id (e.g. US1, CCC1,...). Requirement Ids are automatically recognized while typing.
-You can also explicitly set link target and label clicking [[/ScreenShots/AcceptanceCriteriaEditHyperlinkButton.png]] or pressing __Ctrl-K__.
+You can add links to other requirements in the acceptance criterion's body by entering the target requirement's ID e.g. "US1" or "CCC1". Requirement IDs are case-sensitive and recognised automatically when entered.
+You can also add links using [[/ScreenShots/AcceptanceCriteriaEditHyperlinkButton.png]] or with __Ctrl-K__, in which case you can enter a label for the link as well as the target. The target can be either a requirement ID or URL.
 
+Hover over a hyperlink to view its details:
 [[/ScreenShots/AcceptanceCriteriaHyperlinkToRequirements.png|alt=Hovering on the hyperlink shows linked requirement details]]
