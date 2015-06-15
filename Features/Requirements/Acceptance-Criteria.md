@@ -26,7 +26,7 @@ You can expand acceptance criteria to full screen using the left arrow: [[/Scree
 
 ### <a id="FilterAcceptanceCriteria"></a>Filtering acceptance criteria
 
-Acceptance criteria can be filtered. Non matching acceptance criteria are hidden, details get expanded when they contain a matching string. You can press Ctrl-F to filter acceptance criteria.
+You can filter the acceptance criteria by entering a term in the search field in the toolbar (shortcut: Ctrl+F). Non-matching acceptance criteria are hidden, while the body is expanded if it contains a matching string.
 
 [[/ScreenShots/AcceptanceCriteriaFiltered.png|alt=Acceptance criteria with filter applied]]
 
