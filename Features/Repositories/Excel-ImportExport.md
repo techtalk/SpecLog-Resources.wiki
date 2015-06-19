@@ -1,4 +1,4 @@
-You can import and export SpecLog requirements to and from Excel.
+You can import and export SpecLog requirements to and from Excel.  
 **Note:** It is currently only possible to import Excel files as stand-alone repositories. Once you have imported the file, you can then publish the stand-alone repository as a shared repository.
 
 
