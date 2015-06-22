@@ -110,7 +110,7 @@ If you are experiencing problems relating to permissions, we recommend first ver
 <a id="Impersonation"></a>
 ###Impersonation for TFS Users
 
-If the **Enable Impersonation** option is enabled in the plugin settings, the plugin attempts to map the SpecLog user who modified a requirement to a matching TFS user. If a matching user is found, the change is synchronised with TFS using that user. The Email address [[of the user account|Server-Access-Management]] on the SpecLog server (e.g. `MyName@MyCompany.com`) is taken as a basis. Based on this email address, SpecLog searches for a matching TFS user in the following order:
+If the **Enable Impersonation** option is enabled in the plugin settings, the plugin attempts to map the SpecLog user who modified a requirement to a matching TFS user. If a matching user is found, the change is synchronised with TFS using that user. The email address [[of the user account|Server-Access-Management]] on the SpecLog server (e.g. `MyName@MyCompany.com`) is taken as a basis. Based on this email address, SpecLog searches for a matching TFS user in the following order:
 
 1. A TFS user with a matching __Active Directory Domain User Email Address__ (note that the __Preferred Email Adress__ entered for the user in TFS is currently ignored)
 1. A TFS user with an __Active Directory Domain User Name__ that matches the name in the email address (e.g. `MyName@MyCompany.com` corresponds to the domain user `MyName`)
