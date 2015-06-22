@@ -123,9 +123,8 @@ If no matching TFS user can be found the plugin synchronises the updates without
 <a id="SyncSchedule"></a>
 ###Configure synchronization schedule
 
-Since SpecLog continuously saves user input as update commands (implicit save), and TFS requires to explicitly save changes to a work item, 
-the synchronization plugin needs to follow a specific schedule, after which implicitly saved SpecLog updates are written to TFS.
+Since SpecLog continuously saves user input as update commands (implicit save), and TFS requires changes to a work item to be saved explicitly, the synchronisation plugin synchronises batches of changes in SpecLog with TFS at regular intervals.
 
-Modifying this schedule affects how quickly changes are synchronized from SpecLog to TFS, and also how big the update history of the work items in TFS grow (shorter update intervals yield a longer history).
+Changing this interval affects how quickly changes in SpecLog are synchronised with TFS, as well as the size of the work items' update history (shorter update intervals mean a longer history).
 
-The synchronization schedule can be configured with the [[PluginSynchronizationSettings|Server-Plugins-SyncSchedule]] located in `SpecLog.server.exe.config`.
+You can configure the synchronisation schedule in the [[PluginSynchronizationSettings|Server-Plugins-SyncSchedule]] section of `SpecLog.server.exe.config`.
