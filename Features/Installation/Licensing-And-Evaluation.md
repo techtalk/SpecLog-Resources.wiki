@@ -43,4 +43,4 @@ Once the license key has been registered on the server, the server can generate 
 
 ####Installing Server-generated Tokens on the Client
 
-Tokens [[generated on the server|User-Token-File#generating-user-token-files]] need to be installed on the client to allow the client to access the server. If SpecLog is installed, simply click on the .sltoken file to register it on the client. For more details, see [[User Token File]].
+Tokens [[generated on the server|User-Token-File#generating-user-token-files]] need to be installed on the client to allow the client to access the server. If SpecLog is installed, simply double-click on the .sltoken file to register it on the client. For more details, see [[User Token File]].
