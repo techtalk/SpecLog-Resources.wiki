@@ -1,6 +1,6 @@
 **Note:** The GIT plugin currently only supports authentication with username/password over HTTP and HTTPS. SSH authentication is not currently supported.
 
-The GIT plugin clones and regularly fetches the configured git repository to a folder in the SpecLog Server. The linked Gherkin files are synchronised to the shared SpecLog repository from this folder based on the Gherkin file paths (relative to the git repository root) specified when linking a Gherkin file.
+The GIT plugin is a [[server plugin|server-plugins]] that clones and regularly fetches the configured git repository to a folder in the SpecLog Server. The linked Gherkin files are synchronised to the shared SpecLog repository from this folder based on the Gherkin file paths (relative to the git repository root) specified when linking a Gherkin file.
 
 If you have configured SpecLog to synchronize the requirements with TFS work items, and the TFS project uses git source control, you have to configure this plugin as well in order to synchronize the Gherkin files. When linking the file, you have to chose `Git repository` as link type.
 
