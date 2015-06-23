@@ -1,4 +1,4 @@
-**Note:** The GIT plugin currently only supports authentication with username/password over http and https. SSH authentication is not currently supported.
+**Note:** The GIT plugin currently only supports authentication with username/password over HTTP and HTTPS. SSH authentication is not currently supported.
 
 The GIT plugin clones and regularly fetches the configured git repository to a folder in the SpecLog Server. The linked Gherkin files are synchronised to the shared SpecLog repository from this folder based on the Gherkin file paths (relative to the git repository root) specified when linking a Gherkin file.
 
