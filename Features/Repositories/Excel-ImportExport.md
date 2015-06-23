@@ -23,7 +23,7 @@ The Excel sheet contains the requirements' ID and type, the values in the 4 card
 ###Importing from Excel
 
 Requirements exported to an Excel file can be imported into an existing repository.
-Note that if you have [[customized the card templates|Customize-Card-Templates]], the repository you import the requirements into needs to use the same requirement types as those in the Excel file (otherwise they will be imported as the default requirement type).
+Note that if you have [[customized the card templates|Customize-Card-Templates]], the repository you import the requirements into needs to use the same requirement types as those in the Excel file (otherwise they will be imported as the default requirement type, i.e, the first card type defined in the card templates).
 
 If the source file contains coordinates in the **Workspaces** column, requirements are placed in the corresponding position on the workspace after importing.
 
