@@ -3,7 +3,7 @@ and configuring individual per-repository services.
 
 The following plugins are currently available:
 
-* Git Gherkin Synchronization (SpecLog.GitPlugin)  
+* [[Git Gherkin Synchronization|Synchronization Gherkin Git]] (SpecLog.GitPlugin)  
 * [[Html Export|Html-Export]] (SpecLog.HtmlExport)  
 * [[JIRA Workitem Synchronization|Synchronization-Workitems-JIRA]] (SpecLog.JiraPlugin)  
 * Filesystem Gherkin Synchronization (TechTalk.FileSystem)  
