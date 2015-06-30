@@ -54,7 +54,7 @@ To do so:
   * A multi-line body.
 1. Click in the first field and enter a title for the acceptance criteria, e.g. “Display 5 cheapest books on the home page”.
 1. Click in the second field and enter a description of the acceptance criteria, e.g. “Sort books by price (cheapest first)”.
-1. Repeat the process to add additional acceptance criteria, such as “Include hyperlinks to book page”, “Display relevant information on books” and “Display placeholder if no thumbnail is available”:
+1. Repeat the process to add additional acceptance criteria, such as “Include hyperlinks to book page”, “Display relevant information on books” and “Display placeholder if no thumbnail is available”:  
   [[/ScreenShots/GettingStartedAcceptanceCriteria.png]]   
 **Note:** You can also add files to acceptance criteria as [[attachments|File Attachments For Acceptance Criteria]] and link [[acceptance criteria to Gherkin files|Gherkin Attachments For Acceptance Criteria]].
 
