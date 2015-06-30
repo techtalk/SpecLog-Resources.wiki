@@ -21,3 +21,5 @@ To do so:
 1. Hold down Ctrl and drag a selection box around the cards in the workspace to select them.
 1. Click on one of the selected cards and hold down the mouse button. Drag the selected cards to the new workspace’s tab at the top of the screen. Before releasing the mouse button to drop the cards on the new workspace, hold down the Ctrl key. This copies the cards to the workspace while retaining the cards on the current workspace. The cards on both workspaces are the same element; editing a card on one workspace will affect all instances of the card on all workspaces.  
   **Note:** If you do not hold down Ctrl when dropping the cards on the new workspace, the cards are instead moved to the new workspace and removed from the current workspace. 
+
+[[Previous|Getting Started - Adding Requirements]] | [[Next|Getting Started - Further Reading]]
