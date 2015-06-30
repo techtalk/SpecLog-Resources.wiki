@@ -16,4 +16,4 @@ To create a new stand-alone repository:
 1. Click on **Create**.
   The repository is created and opened in SpecLog. The new repository consists of a single empty [[workspace]] (“Workspace 1”) without any requirements. 
 
-[[Next|Getting Started - Adding Requirements]]
+[[Previous|Getting Started]] | [[Next|Getting Started - Adding Requirements]]
