@@ -37,7 +37,7 @@ To add a user story as a refinement linked to a parent card:
   The estimates of the total effort required for all requirements is displayed at the top of the workspace:  
   [[/ScreenShots/GettingStartedTotalEstimate.png]]
  
-Repeat this process to add additional user stories to your user activities. Continuing the previous example, you might want to add the following user activities:
+Repeat this process to add additional user stories to your user activities. Continuing the previous example, you might want to add the following user activities:  
 [[/ScreenShots/GettingStartedFullBoard.png]]
  
 In this example, requirements are ranked by priority from top to bottom. You can of course structure your project according to your own method and requirements.
