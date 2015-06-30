@@ -13,5 +13,7 @@ To create a new stand-alone repository:
   Click in the **Repository file name** field or on the folder icon, and navigate to the folder you want to store the repository in. Enter a name for the repository (e.g. “Bookstore”).
 1. Select the **Repository language**, e.g. “English (United States)”. The repository language determines the default [[Gherkin parsing language]] and the behaviour of the [[search|Query-Expressions]].
 1. ***Do not*** enable **Create as shared repository**, as this requires you to set up a SpecLog server to host the repository.
-1. Click on **Create**.  
+1. Click on **Create**.
   The repository is created and opened in SpecLog. The new repository consists of a single empty [[workspace]] (“Workspace 1”) without any requirements. 
+
+[[Next|Getting Started - Adding Requirements]]
