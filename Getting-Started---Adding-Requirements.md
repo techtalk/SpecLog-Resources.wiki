@@ -70,6 +70,6 @@ To make it easier to find related requirements at a later time, you can assign t
   [[/ScreenShots/GettingStartedRequirementSearch.png]]  
   Note that the total effort for the requirements returned by the search is also displayed in the widget.
 1. Enter “Discuss” in the search box. Only the first requirement is listed.  
-  **Note:** The search returns all requirements where the search term is entered in one of its fields, acceptance criteria or as a tag. If you search for “customer” all requirements are returned, as they all include “customer” in one of the fields. You can restrict the search to specific elements using [[query expressions]].
+  **Note:** The search returns all requirements where the search term is entered in one of its fields, acceptance criteria or as a tag. If you search for “customer”, all requirements are returned, as they all include “customer” in one of the fields. You can restrict the search to specific elements using [[query expressions]].
 
 [[Previous|Getting Started - Creating a Stand-alone Repository]] | [[Next|Getting Started - Managing Workspaces]]
