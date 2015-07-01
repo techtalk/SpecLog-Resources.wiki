@@ -18,7 +18,7 @@ Workspaces are listed in the [[Workspaces Tool Widget]], where you can also crea
 
 ### Viewing multiple workspaces
 
-A workspace can be opened in a [[Tab]]. You can open multiple workspaces  in multiple tabs. Opening or closing workspaces does not affect their state. Changes to workspaces are saved instantly without an explicit save operation.
+A workspace can be opened in a [[Tab]]. You can open multiple workspaces in multiple tabs. Opening or closing workspaces does not affect their state. Changes to workspaces are saved instantly without an explicit save operation.
 
 Requirements are displayed on a workspace with cards. To arrange cards on a workspace, you can either drag existing requirements from the [[Requirements Tool Widget]] or create new requirements with the [[New Requirement Tool Widget]].
 
@@ -46,3 +46,13 @@ You can directly navigate to the refinement map from this list of workspaces.
 _FeatureMap.Synchronization_ showing the details of synchronization from the feature tree:
 
 [[/ScreenShots/FeatureTreeSubMapOnWorkspace.png]]
+
+###Moving and Copying Requirements Between Workspaces
+You can move and copy requirements from one workspace to another. To do so:
+
+1. Open both the source and target workspaces so that they are displayed as a tab at the top of the screen.
+1. Select the requirement(s) you want to move or copy on the source workspace. Hold down Ctrl and drag the selection rectangle to select multiple requirements.
+1. Drag the requirement(s) to the target workspace's tab at the top of the screen.  
+  * Simply release the mouse button when over the target tab to *move* the requirement(s) to the target workspace. The requirements are removed from the source workspace and added to the new workspace.
+  * Hold down Ctrl while releasing the mouse button to *copy* the requirement(s) to the target workspace. The requirements are not removed from the source workspace and are added to the new workspace.
+    **Note:** When copying requirement, the same requirement is shared between the workspaces; editing the requirement on one workspace means your changes are applied to all instances of the requirement on all workspaces.
