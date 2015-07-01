@@ -33,6 +33,8 @@ You can remove a requirement from a workspace through the menu on the card, or y
 ###Selecting requirements on a workspace
 You can select multiple requirements on a workspace through individually clicking them while holding _Shift_ or _Ctrl_. You can also drag a rectangle while holding _Shift_ or _Control_ with the mouse to select multiple requirements at once on the workspace.
 
+When selecting elements, the total effort associated with all selected elements is displayed at the top of the workspace.
+
 ###<a id="CopyPaste"></a>Moving requirements between different workspaces (move, cut/copy/paste)
 You can copy the selected group of requirements to the clipboard using *Ctrl-C* and paste them on the same or another workspace using *Ctrl-V*.  
 You can cut the selected group of requirements to the clipboard using *Ctrl-X*.  
