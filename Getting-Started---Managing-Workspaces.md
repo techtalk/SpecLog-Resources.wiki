@@ -7,7 +7,7 @@ The default name of the initial workspace is “Workspace1”. You should rename
 1. In the **Workspaces** widget, click on the menu icon ([[/ScreenShots/GettingStarted/MenuArrow.png]]) next to “Workspace1” and select **Rename** from the menu.  
   [[/ScreenShots/GettingStarted/GettingStartedWorkspacesWidget.png]]  
   You can also select the workspace from the list and click on its name to rename it (don't double-click, as this opens the workspace).
-1. Enter a descriptive name for the workspace, e.g. “Bookshop”.
+1. Enter a descriptive name for the workspace, e.g. “Bookstore”.
 
 ##Adding a New Workspace
 You can add a new workspace to the project to organise the cards, e.g. use a workspace to depict all requirements relating to a single sprint. 
