@@ -1,6 +1,5 @@
 You can import and export SpecLog requirements to and from Excel.  
-**Note:** It is currently only possible to import Excel files into stand-alone repositories. Once you have imported the file, you can then publish the stand-alone repository as a shared repository.
-
+**Note:** It is currently only possible to import Excel files into stand-alone repositories. Once you have imported the file, you can then publish the stand-alone repository as a shared repository. Attachments and in acceptance criteria and linked Gherkin files cannot be exported.
 
 ###Exporting to Excel
 
