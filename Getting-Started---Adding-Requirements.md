@@ -25,7 +25,7 @@ In the next step, we break down (refine) our user activities into user stories. 
 
 To add a user story as a refinement linked to a parent card:
 
-1. Drag the **User Story** element from the **New Requirement** widget to the “Visit the home page” user activity card you added in the previous step. Once the user story is over the card, “Drop card here to link as refinement” is displayed. Drag the user story to this box until it changes colour and release the mouse button to add the user story as a refinement (child).  
+1. Drag the **User Story** element from the **New Requirement** widget to the “Visit the home page” user activity card you added in the previous step. Once the user story is over the card, “Drop card here to link as refinement” is displayed. Drag the user story to this box until it changes to green and release the mouse button to add the user story as a refinement (child).  
   Alternatively, you can select the user activity card and use Ctrl+N to add a user story that is linked to the selected user activity.  
 1. Drag the new user story to a suitable location on the workspace. You should see an arrow linking the user story to the parent user activity card:  
   [[/ScreenShots/GettingStarted/GettingStartedUAUS.png]] 
