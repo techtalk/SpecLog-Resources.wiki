@@ -14,7 +14,7 @@ To add a new user activity:
 1. Enter the user activity in the second field (you can navigate between fields using the Tab key), e.g. “Visit the home page”.  
   [[/ScreenShots/GettingStarted/GettingStartedUA1.png]] 
 1. Add additional user activities in the same manner to represent other activities that can be performed by the users (some activities are only available to VIP customers), e.g.:  
-  [[/ScreenShots/GettingStartedUserActivities.png]]  
+  [[/ScreenShots/GettingStarted/GettingStartedUserActivities.png]]  
   In this case, the flow from left to right represents the general order in which users will perform specific tasks. You can of course structure your workspace according to your own needs.  
   **Note:** To navigate in the workspace, click on the workspace and drag the mouse to scroll, and use the mouse wheel to zoom in and out. Click and drag an element to reposition it. You can also navigate using the [[navigator|Navigator Tool Widget]].
 
@@ -27,18 +27,18 @@ To add a user story as a refinement linked to a parent card:
 1. Drag the **User Story** element from the **New Requirement** widget to the “Visit the home page” user activity card you added in the previous step. Once the user story is over the card, “Drop card here to link as refinement” is displayed. Drag the user story to this box until it changes colour and release the mouse button to add the user story as a refinement (child).  
   Alternatively, you can select the user activity card and use Ctrl+N to add a user story that is linked to the selected user activity.  
 1. Drag the new user story to a suitable location on the workspace. You should see an arrow linking the user story to the parent user activity card:  
-  [[GettingStartedUAUS.png]] 
+  [[/ScreenShots/GettingStarted/GettingStartedUAUS.png]] 
 1. Enter the following details in the user story:  
   * As a **Customer, VIP Customer**
   * I want to **see the cheapest books**
   * So that **I can get a good bargain**
 1. Click on the **Estimate** field in the bottom right corner of the card, and enter an estimate for the user story, e.g. “2”:  
-  [[/ScreenShots/GettingStartedUS7Estimate.png]]  
+  [[/ScreenShots/GettingStarted/GettingStartedUS7Estimate.png]]  
   The estimates of the total effort required for all requirements is displayed at the top of the workspace:  
-  [[/ScreenShots/GettingStartedTotalEstimate.png]]
+  [[/ScreenShots/GettingStarted/GettingStartedTotalEstimate.png]]
  
 Repeat this process to add additional user stories to your user activities. Continuing the previous example, you might want to add the following user activities:  
-[[/ScreenShots/GettingStartedFullBoard.png]]
+[[/ScreenShots/GettingStarted/GettingStartedFullBoard.png]]
  
 In this example, requirements are ranked by priority from top to bottom. You can of course structure your project according to your own method and requirements.
 
@@ -55,7 +55,7 @@ To do so:
 1. Click in the first field and enter a title for the acceptance criteria, e.g. “Display 5 cheapest books on the home page”.
 1. Click in the second field and enter a description of the acceptance criteria, e.g. “Sort books by price (cheapest first)”.
 1. Repeat the process to add additional acceptance criteria, such as “Include hyperlinks to book page”, “Display relevant information on books” and “Display placeholder if no thumbnail is available”:  
-  [[/ScreenShots/GettingStartedAcceptanceCriteria.png]]   
+  [[/ScreenShots/GettingStarted/GettingStartedAcceptanceCriteria.png]]   
 **Note:** You can also add files to acceptance criteria as [[attachments|File Attachments For Acceptance Criteria]] and link [[acceptance criteria to Gherkin files|Gherkin Attachments For Acceptance Criteria]].
 
 ##Requirement Tags
@@ -63,11 +63,11 @@ To make it easier to find related requirements at a later time, you can assign t
 
 1. Open the requirement details view for the “see the cheapest book” requirement (the view should be open already unless you switched views in the meantime).
 1. Enter “Discuss with client”  in the requirement’s **TAGS** field to indicate that this business goal still requires discussion:  
-  [[/ScreenShots/GettingStartedTags.png]]
+  [[/ScreenShots/GettingStarted/GettingStartedTags.png]]
 1. Open another requirement card, either by clicking on an entry under **Other Similar Requirements** in the requirement details, or by double-clicking on the card on the workspace. Enter the tag “Approved by client”.
 1. Click on **Requirements** in the toolbar at the bottom of the screen to open the **Requirements** widget.
 1. Enter “client” in the search box. Both requirements are listed, as both of them have a tag containing the term “client”.  
-  [[/ScreenShots/GettingStartedRequirementSearch.png]]  
+  [[/ScreenShots/GettingStarted/GettingStartedRequirementSearch.png]]  
   Note that the total effort for the requirements returned by the search is also displayed in the widget.
 1. Enter “Discuss” in the search box. Only the first requirement is listed.  
   **Note:** The search returns all requirements where the search term is entered in one of its fields, acceptance criteria or as a tag. If you search for “customer”, all requirements are returned, as they all include “customer” in one of the fields. You can restrict the search to specific elements using [[query expressions]].
