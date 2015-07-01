@@ -29,7 +29,7 @@ If the source file contains coordinates in the **Workspaces** column, requiremen
 To import an Excel file:
 
 1. Add a new stand-alone repository or open the stand-alone repository you want to import the Excel file into.  
-**Note:** Excel files can currently on be imported into stand-alone repositories.
+**Note:** Excel files can currently only be imported into stand-alone repositories.
 1. Select **Import from Excel into repository** from the menu.
 1. Click on the browse button and select the Excel file to import.
 1. Click on **Import**. The Excel file is imported.
