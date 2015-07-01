@@ -16,7 +16,7 @@ To add a new user activity:
 1. Add additional user activities in the same manner to represent other activities that can be performed by the users (some activities are only available to VIP customers), e.g.:  
   [[/ScreenShots/GettingStarted/GettingStartedUserActivities.png]]  
   In this case, the flow from left to right represents the general order in which users will perform specific tasks. You can of course structure your workspace according to your own needs.  
-  **Note:** To navigate in the workspace, click on the workspace and drag the mouse to scroll, and use the mouse wheel to zoom in and out. Click and drag an element to reposition it. You can also navigate using the [[navigator|Navigator Tool Widget]].
+  **Note:** To navigate in the workspace, click on the workspace and drag the mouse to scroll, and use the mouse wheel to zoom in and out. Click and drag an element to reposition it. You can also navigate using the **[[Navigator|Navigator Tool Widget]]** widget.
 
 ##Adding a User Story
 
