@@ -1,5 +1,5 @@
 #Adding Requirements
-The next step is to start defining requirements. We will start by defining a user activity; in this case the user activity is visiting the online store’s home page.
+The next step is to start defining requirements for the online bookstore. We will start by defining a user activity; in this case the user activity is visiting the online store’s home page.
 
 **Note:** Depending on your preferred methodology, you may want to define additional requirements, such as business goals, actors, impacts and deliverables. For the purpose of this tutorial, we will limit our project to user activities and user stories. However all requirements are added and managed in the same way, so these steps apply equally to all types of requirements. For more information on agile development methods, we recommend reading [[Impact Mapping|http://www.impactmapping.org/book.php]] and [[Specification by Example|http://specificationbyexample.com/]] by Gojko Adzic.
 
