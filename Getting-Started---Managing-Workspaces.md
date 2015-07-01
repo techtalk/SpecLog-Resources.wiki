@@ -1,10 +1,10 @@
 You can have multiple [[workspaces|workspace]] in a single SpecLog project and copy cards between workspaces. You can use different workspaces to represent different logical units, for example to group all cards that belong to a single sprint, or to break down a high level function on one workspace into its constituent parts.  
-Workspaces are managed from the Workspaces widget. If the Workspaces widget is not displayed, click on Workspaces at the bottom of the screen to display the widget
+Workspaces are managed from the **Workspaces** widget. If the **Workspaces** widget is not displayed, click on **Workspaces** at the bottom of the screen to display the widget
 
 ##Renaming Workspace1
 The default name of the initial workspace is “Workspace1”. You should rename this workspace to something more descriptive:
 
-1. In the Workspaces widget, click on the menu icon ([[/ScreenShots/MenuArrow.png]]) next to “Workspace1” and select **Rename** from the menu.  
+1. In the **Workspaces** widget, click on the menu icon ([[/ScreenShots/MenuArrow.png]]) next to “Workspace1” and select **Rename** from the menu.  
   [[/ScreenShots/GettingStartedWorkspacesWidget.png]]  
   You can also select the workspace from the list and click on its name to rename it (don't double-click, as this opens the workspace).
 1. Enter a descriptive name for the workspace, e.g. “Bookshop”.
