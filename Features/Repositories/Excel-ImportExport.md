@@ -14,7 +14,7 @@ The **Export to Excel** dialogue is displayed.
   * **Active list**: Exports all requirements in the search list displayed in the current tab (this option is only available if the current tab contains a [[search list]])
   * **Search result**: Exports all requirements that are currently displayed in the [[Requirements widget|Requirements Tool Widget]]
 1. Enable **Include acceptance criteria** if you also want to export the acceptance criteria defined for the requirements.  
-1. Select **Export workspace coordinates** to include the requirement cards' coordinates in the export; this is useful if you want to import the file into another repository while retaining the position of the cards within the workspaces. If you simply want to work with the list of requirements in Excel, don't need to include the coordinates in the export.
+1. Select **Export workspace coordinates** to include the requirement cards' coordinates in the export; this is useful if you want to import the file into another repository while retaining the position of the cards within the workspaces. If you simply want to work with the list of requirements in Excel, you don't need to include the coordinates in the export.
 1. Click on **Export** to export the Excel file.  
 The Excel sheet contains the requirements' ID and type, the values in the 4 card fields (**Title, Actor, Goal, Value**), estimates, tags, information on where the card is located (workspace and coordinates if you chose to export the coordinates), acceptance criteria (AC) and a reference to parent requirements.
 
