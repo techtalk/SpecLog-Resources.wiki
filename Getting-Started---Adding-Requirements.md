@@ -15,6 +15,7 @@ To add a new user activity:
   [[/ScreenShots/GettingStarted/GettingStartedUA1.png]] 
 1. Add additional user activities in the same manner to represent other activities that can be performed by the users (some activities are only available to VIP customers), e.g.:  
   [[/ScreenShots/GettingStarted/GettingStartedUserActivities.png]]  
+  *(click [[here|https://raw.githubusercontent.com/wiki/techtalk/SpecLog-Resources/ScreenShots/GettingStarted/GettingStartedUserActivities.png]] to view the full size image)*  
   In this case, the flow from left to right represents the general order in which users will perform specific tasks. You can of course structure your workspace according to your own needs.  
   **Note:** To navigate in the workspace, click on the workspace and drag the mouse to scroll, and use the mouse wheel to zoom in and out. Click and drag an element to reposition it. You can also navigate using the **[[Navigator|Navigator Tool Widget]]** widget.
 
@@ -39,6 +40,7 @@ To add a user story as a refinement linked to a parent card:
  
 Repeat this process to add additional user stories to your user activities. Continuing the previous example, you might want to add the following user activities:  
 [[/ScreenShots/GettingStarted/GettingStartedFullBoard.png]]
+*(click [[here|https://raw.githubusercontent.com/wiki/techtalk/SpecLog-Resources/ScreenShots/GettingStarted/GettingStartedFullBoard.png]] to view the full size image)*
  
 In this example, requirements are ranked by priority from top to bottom. You can of course structure your project according to your own method and requirements.
 
