@@ -1,4 +1,4 @@
-The following section guides you through the process of creating your first SpecLog project using the example of an online book store. For simplicity's sake, this project will not be shared and published on a server, but created as a stand-alone repository on your local machine. Note that you can publish the stand-alone repository to your SpecLog server once you have set up your server environment.
+The following section guides you through the process of creating your first SpecLog project using the example of an online book store. For simplicity's sake, this project will not be shared and published on a server, but created as a stand-alone repository on your local machine. Note that you can publish the stand-alone repository to your SpecLog server once you have [[set up your server environment|Server-Setup]].
 
 This tutorial consists of the following sections:  
   * [[Creating a Stand-alone Repository|Getting Started - Creating a Stand-alone Repository]]  
