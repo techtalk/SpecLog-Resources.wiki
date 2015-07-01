@@ -18,8 +18,23 @@ To do so:
 1. Enter a name for the new workspace, e.g. “Sprint 1”.
 1. Double-click on the name of the new workspace to open it. A new tab is displayed at the top of the screen with the name of the workspace. The workspace is currently empty.
 1. Return to the initial workspace (“Bookstore”) by clicking on its tab.
+
+##Moving and Copying Requirements between Workspaces
+
+You can copy and move requirements from one workspace to another. 
+
+Copying cards to a workspace creates copies on the target workspace workspace while retaining the cards on the source workspace. The cards on both workspaces are the same element; editing a card on one workspace will affect all instances of the card on all workspaces.   
+
+When moving cards from one workspace to another, the cards are removed from the source workspace and added to the target workspace. 
+
+To move requirements from one workspace to another:
+
 1. Hold down Ctrl and drag a selection box around the cards in the workspace to select them.
-1. Click on one of the selected cards and hold down the mouse button. Drag the selected cards to the new workspace’s tab at the top of the screen. Before releasing the mouse button to drop the cards on the new workspace, hold down the Ctrl key. This copies the cards to the workspace while retaining the cards on the current workspace. The cards on both workspaces are the same element; editing a card on one workspace will affect all instances of the card on all workspaces.  
-  **Note:** If you do not hold down Ctrl when dropping the cards on the new workspace, the cards are instead moved to the new workspace and removed from the current workspace. 
+1. Click on one of the selected cards and drag it to the target workspace’s tab at the top of the screen and release the mouse button. 
+
+To copy requirements from one workspace to another:
+
+1. Hold down Ctrl and drag a selection box around the cards in the workspace to select them.
+1. Click on one of the selected cards and drag it to the target workspace’s tab at the top of the screen. Before releasing the mouse button to drop the cards on the new workspace, hold down the Ctrl key, and then release the mouse button. 
 
 [[Previous|Getting Started - Adding Requirements]] | [[Next|Getting Started - Further Reading]]
