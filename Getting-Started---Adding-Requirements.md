@@ -66,7 +66,8 @@ To make it easier to find related requirements at a later time, you can assign t
 
 1. Open the requirement details view for the “see the cheapest book” requirement (the view should be open already unless you switched views in the meantime).
 1. Enter “Discuss with client”  in the requirement’s **TAGS** field to indicate that this business goal still requires discussion:  
-  [[/ScreenShots/GettingStarted/GettingStartedTags.png]]
+  [[/ScreenShots/GettingStarted/GettingStartedTags.png]]  
+  You can enter multiple tags separated by a comma.
 1. Open another requirement card, either by clicking on an entry under **Other Similar Requirements** in the requirement details, or by double-clicking on the card on the workspace. Enter the tag “Approved by client”.
 1. Click on **Requirements** in the toolbar at the bottom of the screen to open the **Requirements** widget.
 1. Enter “client” in the search box. Both requirements are listed, as both of them have a tag containing the term “client”.  
