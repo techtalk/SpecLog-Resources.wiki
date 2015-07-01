@@ -37,7 +37,10 @@ After successfully registering the license key, the client generates an `.sltoke
 The server license needs to be registered on the server and allows a certain number of users to access repositories on the server without requiring a separate client license. The server license is delivered as a license key issued to a specific licensee.
 
 To install a server license key on the server, use the [[SpecLog ServerManager]] command line tool:  
-`>SpecLog.ServerManager.exe help license`
+`>SpecLog.ServerManager.exe license <licenseKey> <issuedTo>`  
+Replace `<licenseKey>` and `<issuedTo>` with the values supplied to you with your license.  
+
+Use `>SpecLog.ServerManager.exe license help` to display help information.
 
 Once the license key has been registered on the server, the server can generate [[user token files|user token file]] to [[license and authenticate clients|Server-Access-Management]]. These user token files need to be copied to the client and installed there.
 
