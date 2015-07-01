@@ -1,6 +1,6 @@
 #Creating a Stand-alone Repository
 
-In order to create a project in SpecLog, you need to add a new repository. For the purpose of this example, we will create a stand-alone repository.
+In order to create a project in SpecLog, you need to add a new repository. We will create a stand-alone repository to store the requirements for the online bookstore used in our example.
 
 To create a new stand-alone repository:
 
