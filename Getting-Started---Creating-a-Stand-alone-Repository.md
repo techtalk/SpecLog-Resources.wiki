@@ -5,7 +5,7 @@ In order to create a project in SpecLog, you need to add a new repository. For t
 To create a new stand-alone repository:
 
 1. Start `SpecLog.exe`.
-1. If you have not yet registered SpecLog, you will be asked to enter your license key. Enter your license key if you have one (see [[Licensing-And-Evaluation]]), or click on **Continue** to evaluate SpecLog.
+1. If you have not yet registered SpecLog, you will be asked to enter your license key. Enter your license key if you have one (see [[Licensing and Evaluation]]), or click on **Continue** to evaluate SpecLog.
 1. Information on your SpecLog version is displayed. 
 1. Click on [[/ScreenShots/MenuIcon.png]] at the bottom left of the screen to open SpecLog's menu and select **Create repository**.
 1. The following dialogue is displayed:  
