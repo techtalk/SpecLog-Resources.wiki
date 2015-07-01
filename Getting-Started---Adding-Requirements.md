@@ -50,7 +50,7 @@ Now that you have added your user stories, you can define acceptance criteria fo
 
 To do so:
 
-1. Double-click on the user story (“see the cheapest books”) to open the requirement details.
+1. Double-click on the title of the user story (“see the cheapest books”) to open the requirement details.
 1. Click on **ADD CRITERION** in the header on the right of the screen.  
   A new criterion is added to the user story. Acceptance criteria consist of two fields:  
   * A single-line title.
