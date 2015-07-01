@@ -29,9 +29,9 @@ To add a user story as a refinement linked to a parent card:
 1. Drag the new user story to a suitable location on the workspace. You should see an arrow linking the user story to the parent user activity card:  
   [[GettingStartedUAUS.png]] 
 1. Enter the following details in the user story:  
-  1. As a **Customer, VIP Customer**
-  1. I want to **see the cheapest books**
-  1. So that **I can get a good bargain**
+  * As a **Customer, VIP Customer**
+  * I want to **see the cheapest books**
+  * So that **I can get a good bargain**
 1. Click on the **Estimate** field in the bottom right corner of the card, and enter an estimate for the user story, e.g. “2”:  
   [[/ScreenShots/GettingStartedUS7Estimate.png]]  
   The estimates of the total effort required for all requirements is displayed at the top of the workspace:  
