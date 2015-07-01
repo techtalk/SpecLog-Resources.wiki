@@ -36,7 +36,8 @@ To add a user story as a refinement linked to a parent card:
 1. Click on the **Estimate** field in the bottom right corner of the card, and enter an estimate for the user story, e.g. “2”:  
   [[/ScreenShots/GettingStarted/GettingStartedUS7Estimate.png]]  
   The estimates of the total effort required for all requirements is displayed at the top of the workspace:  
-  [[/ScreenShots/GettingStarted/GettingStartedTotalEstimate.png]]
+  [[/ScreenShots/GettingStarted/GettingStartedTotalEstimate.png]]  
+  **Note:** How you define estimates is up to you, as they are not defined using a particular unit. You can choose to use whatever unit suits your project (e.g. person days), or simply enter a value that indicates the relative complexity of a particular requirement.
  
 Repeat this process to add additional user stories to your user activities. Continuing the previous example, you might want to add the following user activities:  
 [[/ScreenShots/GettingStarted/GettingStartedFullBoard.png]]
