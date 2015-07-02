@@ -23,7 +23,7 @@ To do so:
 
 You can copy and move requirements from one workspace to another. 
 
-Copying cards to a workspace creates copies on the target workspace workspace while retaining the cards on the source workspace. The cards on both workspaces are the same element; editing a card on one workspace will affect all instances of the card on all workspaces.   
+Copying cards to a workspace creates copies on the target workspace while retaining the cards on the source workspace. The cards on both workspaces are the same element; editing a card on one workspace will affect all instances of the card on all workspaces.   
 
 When moving cards from one workspace to another, the cards are removed from the source workspace and added to the target workspace. 
 
