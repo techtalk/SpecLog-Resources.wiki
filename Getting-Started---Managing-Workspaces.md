@@ -27,12 +27,12 @@ Copying cards to a workspace creates copies on the target workspace while retain
 
 When moving cards from one workspace to another, the cards are removed from the source workspace and added to the target workspace. 
 
-To move requirements from one workspace to another:
+To *move* requirements from one workspace to another:
 
 1. Hold down Ctrl and drag a selection box around the cards in the workspace to select them.
 1. Click on one of the selected cards and drag it to the target workspace’s tab at the top of the screen and release the mouse button. 
 
-To copy requirements from one workspace to another:
+To *copy* requirements from one workspace to another:
 
 1. Hold down Ctrl and drag a selection box around the cards in the workspace to select them.
 1. Click on one of the selected cards and drag it to the target workspace’s tab at the top of the screen. Before releasing the mouse button to drop the cards on the new workspace, hold down the Ctrl key, and then release the mouse button. 
