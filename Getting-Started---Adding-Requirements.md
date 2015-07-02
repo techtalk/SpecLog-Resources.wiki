@@ -62,7 +62,7 @@ To do so:
 **Note:** You can also add files to acceptance criteria as [[attachments|File Attachments For Acceptance Criteria]] and link [[acceptance criteria to Gherkin files|Gherkin Attachments For Acceptance Criteria]].
 
 ##Requirement Tags
-To make it easier to find related requirements at a later time, you can assign tags to requirements. When searching for requirements in the **Requirements** widget, any requirements containing matching tags are returned by the search. 
+To make it easier to find related requirements at a later time, you can assign tags to requirements. When searching for requirements in the **[[Requirements|Requirements Tool Widget]]** widget, any requirements containing matching tags are returned by the search. 
 
 1. Open the requirement details view for the “see the cheapest book” requirement (the view should be open already unless you switched views in the meantime).
 1. Enter “Discuss with client”  in the requirement’s **TAGS** field to indicate that this business goal still requires discussion:  
