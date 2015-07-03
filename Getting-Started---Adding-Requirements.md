@@ -8,7 +8,7 @@ A user activity represents an activity that can be performed by a user of the sy
 
 To add a new user activity:
 
-1. Double-click on **User Activity** in the **[[New Requirement|New Requirement Tool Widget]] widget, or drag the **User Activity** entry in the widget to the desired location on the workspace.  
+1. Double-click on **User Activity** in the **[[New Requirement|New Requirement Tool Widget]]** widget, or drag the **User Activity** entry in the widget to the desired location on the workspace.  
   **Note:** If you can't see the widget, click on **New Requirement** at the bottom of the screen next to the menu icon to display the widget.
 1. Click on the new requirement and enter the actors in the **Actor** field. Accessing the home page can be performed by both customers and VIP customers, so enter “Customer, VIP Customer” here.  
   **Note:** To navigate in the workspace, click on the workspace and drag the mouse to scroll, and use the mouse wheel to zoom in and out. Click and drag an element to reposition it. You can also navigate using the **[[Navigator|Navigator Tool Widget]]** widget.
