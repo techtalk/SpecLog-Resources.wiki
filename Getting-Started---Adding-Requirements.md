@@ -55,7 +55,7 @@ To do so:
   A new criterion is added to the user story. Acceptance criteria consist of two fields:  
   * A single-line title.
   * A multi-line body.
-1. Click in the first field and enter a title for the acceptance criteria, e.g. “Display 5 cheapest books on the home page”.
+1. Click in the first field and enter a title for the acceptance criteria, e.g. “Display 5 cheapest books”.
 1. Click in the second field and enter a description of the acceptance criteria, e.g. “Sort books by price (cheapest first)”.
 1. Repeat the process to add additional acceptance criteria, such as “Include hyperlinks to book page”, “Display relevant information on books” and “Display placeholder if no thumbnail is available”:  
   [[/ScreenShots/GettingStarted/GettingStartedAcceptanceCriteria.png]]   
