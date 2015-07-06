@@ -1,16 +1,6 @@
-Together with the SpecLog server two command line tools are installed to test connection issues with the TFS and JIRA integration.
+When installing the SpecLog server, two command line tools are installed that you can use to troubleshoot connection issues with TFS and JIRA. These tools are located in the *\Server\Plugins* directory of your SpecLog installation (by default, *c:\Program Files (x86)\TechTalk\SpecLog\Server\Plugins*):
+* **SpecLog.TfsPlugin.TestClient.exe:** Tests your TFS connection
+* **SpecLog.JiraPluginV2.TestClient.exe:** Test your JIRA connection
 
-These tools can be found in the *SpecLogInstallDirectory\Server\Plugins* (normally this points to the folder *c:\Program Files (x86)\TechTalk\SpecLog\Server\Plugins\\* )
-
-The tool to test the TFS connection is called: **SpecLog.TfsPlugin.TestClient.exe**
-
-To display the help for tool issue the following command in a command line window: 
-
+To display help on the command line tool, run the corresponding tool from the command line using the `help` option, e.g. (for the TFS tool):  
 `>SpecLog.TfsPlugin.TestClient.exe help`
-
-
-The tool to test the JIRA connection is called: **SpecLog.JiraPluginV2.TestClient.exe**
-
-To display the help for tool issue the following command in a command line window: 
-
-`>SpecLog.JiraPluginV2.TestClient.exe help`
