@@ -2,7 +2,7 @@ To set up a SpecLog server, you need to initialize the server database and confi
 
 ###Prerequisites
 
-- .NET 4.0 runtime installed on the server machine
+- .NET 4.5.2 runtime installed on the server machine
 - Microsoft SQL Server 2008 (or later, any edition) accessible from the server machine for hosting repositories
 
 ###Installing the SpecLog package
