@@ -10,7 +10,7 @@ New features:
 * Synchronize attachments between SpecLog and JIRA (only from SpecLog to Jira)
 * New [[tools for troubleshooting connection issues|Connection-Test-Tools]] with JIRA and TFS  
 
-Bugfixes and small improvements
+Bugfixes and small improvements:
 
 * Improved general stability of the client
 * Improved stability of the Gherkin statistics plugin
