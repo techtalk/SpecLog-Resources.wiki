@@ -14,8 +14,8 @@ Bugfixes and small improvements:
 
 * Improved general stability of the client
 * Improved stability of the Gherkin statistics plugin
-* Fixed: "Save as Gherkin" file dialog does not offer file name for the second time
-* Fixed: Wheel of death (busy mouse pointer) displayed after creating a new repository in evaluation mode
+* Fixed: "Save as Gherkin" file dialog only suggests a file name based on the requirement's header for the first Gherkin file generated, but not for subsequent Gherkin files
+* Fixed: Wheel of death (busy mouse pointer) is displayed after creating a new repository in evaluation mode
 
 **Upgrading the server and client**
 
