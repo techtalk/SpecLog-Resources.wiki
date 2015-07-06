@@ -5,7 +5,7 @@
   * [[Server Installation|Server Installation Overview]]
   * [[Server Access Management]]
   * [[User Token File]]  
-* User Interface
+* [[User Interface]]
   * [[Workspaces|Workspace]]
   * [[Requirements Tool Widget]]
   * [[Navigator|Navigator Tool Widget]]
