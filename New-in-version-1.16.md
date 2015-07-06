@@ -3,7 +3,7 @@
 
 New features:
 
-* SpecLog (both the server and the client) is running on .NET 4.5.2
+* SpecLog (both the server and the client) is running on .NET 4.5
 * support for SpecLog server database schema changes without upgrading the SpecLog clients
 * synchronize tags between SpecLog and JIRA (bidirectional)
 * synchronize tags between SpecLog and TFS (bidirectional)
@@ -19,7 +19,7 @@ Bugfixes and small improvements
 
 **Upgrading the server and client**
 
-SpecLog now requires **.NET 4.5.2**
+SpecLog now requires **.NET 4.5**
 
 
 This release requires the server database schema to be upgraded. Please refer to the [[section on upgrading the server|Upgrade-Installation]] for further details.  
