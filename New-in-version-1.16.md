@@ -8,7 +8,7 @@ New features:
 * synchronize tags between SpecLog and JIRA (bidirectional)
 * synchronize tags between SpecLog and TFS (bidirectional)
 * synchronize attachments between SpecLog and JIRA (only from SpecLog to Jira)
-* new tools to check connection issues with JIRA and TFS  
+* new [[tools to check connection issues|Connection-Test-Tools]] with JIRA and TFS  
 
 Bugfixes and small improvements
 
