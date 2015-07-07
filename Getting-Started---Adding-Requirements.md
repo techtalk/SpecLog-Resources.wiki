@@ -42,6 +42,8 @@ To add a user story as a refinement linked to a parent card:
 Repeat this process to add additional user stories to your user activities. Continuing the previous example, you might want to add the following user activities:  
 [[/ScreenShots/GettingStarted/GettingStartedFullBoard.png]]
 *(click [[here|https://raw.githubusercontent.com/wiki/techtalk/SpecLog-Resources/ScreenShots/GettingStarted/GettingStartedFullBoard.png]] to view the full size image)*
+
+**Note:** You can download the final project [[here|SampleProjects/Bookstore.speclog]].
  
 In this example, requirements are ranked by priority from top to bottom. You can of course structure your project according to your own method and requirements.
 
