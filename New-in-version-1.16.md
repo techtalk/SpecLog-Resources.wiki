@@ -16,10 +16,10 @@ Bugfixes and small improvements:
 * Improved stability of the Gherkin statistics plugin
 * Fixed: "Save as Gherkin" file dialog only suggests a file name based on the requirement's header for the first Gherkin file generated, but not for subsequent Gherkin files
 * Fixed: Wheel of death (busy mouse pointer) is displayed after creating a new repository in evaluation mode
-* Fixed: Remove formatting doesn't remove bulleted list from the AC bodies
+* Fixed: Remove formatting doesn't remove bulleted lists from AC body fields
 * Fixed: Remove formatting for AC body sets another font than when filling in a blank AC body
-* Fixed: Fixed the broken "Learn more" link of the SpecLog.ServerGherkinStats plugin
-* Improvement: the click area of the estimate field on the card increased
+* Fixed: Fixed the broken "Learn more" link for the SpecLog.ServerGherkinStats plugin
+* Improvement: Increased the clickable area of the **Estimate** field on requirement cards
 
 **Upgrading the server and client**
 
