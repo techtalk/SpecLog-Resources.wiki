@@ -17,7 +17,7 @@ Bugfixes and small improvements:
 * Fixed: "Save as Gherkin" file dialog only suggests a file name based on the requirement's header for the first Gherkin file generated, but not for subsequent Gherkin files
 * Fixed: Wheel of death (busy mouse pointer) is displayed after creating a new repository in evaluation mode
 * Fixed: Remove formatting doesn't remove bulleted lists from AC body fields
-* Fixed: Remove formatting for AC body sets another font than when filling in a blank AC body
+* Fixed: Remove formatting for AC body does not set the font to the correct default font
 * Fixed: Fixed the broken "Learn more" link for the SpecLog.ServerGherkinStats plugin
 * Improvement: Increased the clickable area of the **Estimate** field on requirement cards
 
