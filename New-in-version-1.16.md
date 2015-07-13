@@ -1,4 +1,4 @@
- Version 1.16.#TODO, released on #TODO
+ Version 1.16.6, released on 13th of July 2015
 ***
 
 New features:
