@@ -23,7 +23,7 @@ Gherkin files attached to requirements are included in the HTML export.
 
 <a id="ScenarioOutlinePreview"></a>
 ####Scenario Outlines Preview
-You can preview Gherkin scenario outlines using the values defined in the example rows. To do so, check *Preview* in the desired cell:
+You can preview Gherkin scenario outlines using the values defined in the example rows. To do so, check **Preview** in the desired cell:
 
 [[/ScreenShots/GherkinScenarioOutlinePreviewHtml.png]]
 
