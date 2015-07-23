@@ -2,22 +2,21 @@ You can export your requirements in SpecLog to a single HTML file containing all
 
 [[/ScreenShots/HTMLExportResult.png]]
 
-###Browsing requirements
+###Browsing Requirements
 
 The requirement list on the left hand-side has the same structure as the [[hierarchical view in the requirements tool widget|Requirements-Tool-Widget#wiki-HierarchicalDisplay]].
 If you uncheck **Show relations** at the top of the list, requirements are no longer structure hierarchically but displayed as a flat list.
 
 Click on the arrows at the top of the page above the requirement's details to expand or contract the requirements list. 
 
-###Searching requirements
+###Searching for Requirements
 
-Search is currently performed in requirement fields and acceptance criteria head and body. Future releases will also search in attached Gherkin.
+Enter a search term in the search field above the list of requirements to search for a matching requirement. The search returns those requirements where your search term is entered in the requirement fields or acceptance criteria. The search does not currently return hits for the search term in Gherkin files.
 
 <a id="DirectLinking"></a>
-###Linking requirements from other documentation
+###Linking to Requirements from Elsewhere
 
-Each requirement in the Html export can be directly addressed through the URL, using `#{RequirementId}`.
-E.g. you can directly link _US3_ with the following URL: `http://myserver/Bookshop.html#US3`
+You can access the requirements in your HTML export using their URLs; the final part of the URL corresponds to the requirement's ID (`#{RequirementId}`). For example, the following link references User Story 3 (*US3*): `http://myserver/Bookshop.html#US3`
 
 
 ###Gherkin export
