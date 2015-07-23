@@ -30,7 +30,7 @@ You can preview Gherkin scenario outlines using the values defined in the exampl
 ###Exporting Requirements Manually
 To export your repository to HTML:
 
-1. Select *Export to HTML* from the main menu to export your repository to HTML. The **Export to HTML** dialog is displayed:  
+1. Select **Export to HTML** from the main menu to export your repository to HTML. The **Export to HTML** dialog is displayed:  
 [[/ScreenShots/HTMLExportDialog.png]]
 1. Determine which requirements to export:  
   * **All requirements:** Exports all requirements in the repository
