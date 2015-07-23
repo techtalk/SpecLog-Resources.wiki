@@ -1,13 +1,13 @@
-In SpecLog you can export requirements into a single HTML file, that contains all data serialized as JSON. The generated HTML allows to display and navigate the exported requirements.
+You can export your requirements in SpecLog to a single HTML file containing all data as JSON. You can view and navigate between requirements in the HTML output. The HTML output is similar to the following:
 
 [[/ScreenShots/HTMLExportResult.png]]
 
 ###Browsing requirements
 
 The requirement list on the left hand-side has the same structure as the [[hierarchical view in the requirements tool widget|Requirements-Tool-Widget#wiki-HierarchicalDisplay]].
-If you un-check "Show relations", the requirements of each type will be displayed in a flat list.
+If you uncheck **Show relations** at the top of the list, requirements are no longer structure hierarchically but displayed as a flat list.
 
-The requirement list can be fully/partly hidden using the arrows in the upper left corner of the requirement detail. 
+Click on the arrows at the top of the page above the requirement's details to expand or contract the requirements list. 
 
 ###Searching requirements
 
