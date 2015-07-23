@@ -18,35 +18,29 @@ Enter a search term in the search field above the list of requirements to search
 
 You can access the requirements in your HTML export using their URLs; the final part of the URL corresponds to the requirement's ID (`#{RequirementId}`). For example, the following link references User Story 3 (*US3*): `http://myserver/Bookshop.html#US3`
 
-
-###Gherkin export
+###Gherkin Export
 Gherkin files attached to requirements are included in the HTML export.
 
 <a id="ScenarioOutlinePreview"></a>
-####Preview of scenario outlines
-Gherkin Scenario outlines can be previewed with filled in example rows. Just select the "Preview" cell for one of the example rows to see the scenario filled in with the values:
+####Scenario Outlines Preview
+You can preview Gherkin scenario outlines using the values defined in the example rows. To do so, check *Preview* in the desired cell:
 
 [[/ScreenShots/GherkinScenarioOutlinePreviewHtml.png]]
 
-###Manual requirement export
+###Exporting Requirements Manually
+To export your repository to HTML:
 
-You can trigger the export from the main menu: "Export to HTML"
-
-[[/ScreenShots/MainMenuHTMLExport.png]]
-
-In the HTML export dialog you need to configure which requirements should be exported and whether to include detailsf.
-
+1. Select *Export to HTML* from the main menu to export your repository to HTML. The **Export to HTML** dialog is displayed:  
 [[/ScreenShots/HTMLExportDialog.png]]
-
-You can select, which requirements should be exported into the Word document:
-
-* All requirements: exports all requirements existing in the repository
-* Active workspace: exports all requirements that are mapped on the workspace in the current tab (only available if the currently displayed tab is a [[Workspace]])
-* Active list: exports all requirements of the search list displayed in the current tab (only available if the currently displayed tab is a [[Search List]])
-* Search result: exports all requirements that are currently displayed in the [[Requirements Tool Widget]]
-
-If you select "Include Acceptance Criteria", requirements details such as acceptance criteria and images will exported as well.
-(Note: linked Gherkin will be exported in an upcoming release)
+1. Determine which requirements to export:  
+  * **All requirements:** Exports all requirements in the repository
+  * **Active workspace:** Exports all requirements on the current workspace (this option is only available if the current tab contains a [[workspace]])
+  * **Active list:** Exports all requirements in the current search list (this option is only available if the current tab contains a [[search list]])
+  * **Search result:** Exports all requirements currently displayed in the [[Requirements Tool Widget]]
+1. Enable the **Include Acceptance Criteria** option to export acceptance criteria and images.
+1. Enable the **Include Gherkin Files** option to export Gherkin files.
+1. Enter a file name for the HTML file.
+1. Click on **Export**. Your repository is exported to the selected file and opened in your default browser.
 
 <a id="PeriodicExport"></a>
 ###Periodic requirement export from the server
