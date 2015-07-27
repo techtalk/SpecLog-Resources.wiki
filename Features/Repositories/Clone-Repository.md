@@ -21,5 +21,5 @@ new work items will be created for each requirement in the repository.
 
 * ___Check "Keep identifiers"___, when you want to publish the cloned repository again, __replacing the original repository on the same server__.
 Keeping the Ids will retain existing links of the requirements to external work item tracking systems.
-You can only publish the cloned repository again on the same server after deletig the original one.
+You can only publish the cloned repository again on the same server after deleting the original one.
 Clients will also need to download a fresh copy of the server repository again, after re-publishing the cloned repository.
