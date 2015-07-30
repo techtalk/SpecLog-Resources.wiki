@@ -23,30 +23,30 @@ All workspaces are listed in the [[Workspaces Tool Widget]]. You can add, open, 
 
 Workspaces are opened in [[tabs|tab]]. You can open multiple workspaces in multiple tabs. Opening or closing a workspace's tab does not affect the workspace and any changes to workspaces are immediately saved automatically.
 
-Requirements are displayed as cards on a workspace. To add cards to a workspace, either drag an existing requirement from the [[Requirements Tool Widget]] or add a new requirement using the **[[New Requirement|New Requirement Tool Widget]]** widget.
+Requirements are displayed as cards on a workspace. To add cards to a workspace, either drag an existing requirement from the **[[Requirements|Requirements Tool Widget]]** wisget, or add a new requirement using the **[[New Requirement|New Requirement Tool Widget]]** widget.
 
 <a id="Mapping"></a>
 ### Mapping requirements on a workspace (story maps, impact maps)
 
-To create a [[story-map]] or impact map, you have to create a workspace and [[map requirements on the workspace|Requirement#wiki-MappingOnWorkspaces]].
+To create a [[story map]] or impact map, you need to add a workspace and [[map your requirements onto the workspace|Requirement#wiki-MappingOnWorkspaces]].
 
-The number of requirements mapped on a workspace and their estimate sum is displayed at the top of the workspace.
-The workspace also indicates, how many requirements are selected on the workspace.
-You can select requirements by Ctrl-clicking them, or dragging a rectangle on the workspace while holding the Ctrl key.
+The number of requirements on a workspace and the sum total of their estimates is displayed at the top of the workspace. If you select requirements, the summary at the top also indicates how many requirements have been selected and what the total effort entered for those requirements is.  
+
+Select requirements by Ctrl-clicking them, or drag a selection box around the desired requirements while holding the Ctrl key.
 
 [[/ScreenShots/StoryMapOnWorkspaceWithSelection.png]]
 
 ### Managing large maps
 
-If a map gets too large, and [[semantic zoom|semantic-zoom-for-workspaces]] does not provide the necessary overview anymore, you can split it up into multiple maps, having a global higher level map and multiple maps for the details.
+If your map becomes too large and you can no longer view the necessary details at a [[comfortable zoom level|semantic-zoom-for-workspaces]], you can split it into multiple maps, with a higher level global map and multiple maps going into more detail.
 
-To link the higher level map with the detail maps, you can map requirements on the higher level map as well on the detail. In the detail of these requirements you can see then, that there is also another map showing details of this requirement:
+The same requirement can be present on multiple workspaces, e.g. on your high level global map and on a more detailed workspace. The workspaces that a requirement is present on is displayed in the [[requirement details|Requirement#requirement-details]]:
 
 [[/ScreenShots/RequirementDetailsShowingMappedWorkspaces.png]]
 
-You can directly navigate to the refinement map from this list of workspaces.
+Click on a workspace's name here to switch directly to that workspace.
 
-_FeatureMap.Synchronization_ showing the details of synchronization from the feature tree:
+The following feature map contains the entries in the feature tree relating to synchronisation:
 
 [[/ScreenShots/FeatureTreeSubMapOnWorkspace.png]]
 
