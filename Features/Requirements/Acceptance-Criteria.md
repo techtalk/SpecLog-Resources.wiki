@@ -28,13 +28,13 @@ Click on the small triangle to the right of a criterion and select **Attach file
 
 Select **EXPAND ALL** or **COLLAPSE ALL** to view or hide the body of all acceptance criteria. You can also expand acceptance criteria individually using the "+" and "-" icon next to the title.
 
-You can change the display size for acceptance criteria using the resize icon: [[/ScreenShots/AcceptanceCriteriaResizeIcon.png|alt=Acceptance criteria resize icon]]
+To change the size of the font used by acceptance criteria, click on the corresponding icon in the header: [[/ScreenShots/AcceptanceCriteriaResizeIcon.png|alt=Acceptance criteria resize icon]]
 
-You can expand acceptance criteria to full screen using the left arrow: [[/ScreenShots/AcceptanceCriteriaFullscreenIcon.png|alt=Acceptance criteria resize icon]]
+Click on [[/ScreenShots/AcceptanceCriteriaFullscreenIcon.png|alt=Acceptance criteria resize icon]] above the requirement card to hide the left side of the screen and display the acceptance criteria in full screen mode.
 
 ### <a id="FilterAcceptanceCriteria"></a>Filtering acceptance criteria
 
-You can filter the acceptance criteria by entering a term in the search field in the toolbar (shortcut: Ctrl+F). Non-matching acceptance criteria are hidden, while the body is expanded if it contains a matching string.
+Enter a search term in the search field (shortcut: Ctrl+F) in the header to filter acceptance criteria. Any acceptance criteria not meeting your search term are hidden. Acceptance criteria where the body text contains the search term are expanded.
 
 [[/ScreenShots/AcceptanceCriteriaFiltered.png|alt=Acceptance criteria with filter applied]]
 
