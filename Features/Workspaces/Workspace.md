@@ -17,7 +17,7 @@ Workspaces are of infinite size. To navigate within a workspace:
 
 ### Managing workspaces
 
-All workspaces are listed in the [[Workspaces Tool Widget]]. You can add, open, rename and delete workspaces here.
+All workspaces are listed in the **[[Workspaces|Workspaces Tool Widget]]** widget. You can add, open, rename and delete workspaces here.
 
 ### Viewing multiple workspaces
 
