@@ -15,15 +15,15 @@ Workspaces are of infinite size. To navigate within a workspace:
 * Use your mouse wheel to zoom the view. Depending on your [[zoom level|Semantic-zoom-for-workspaces]] different content is displayed in the requirement cards.
 * Use the [[Navigator Tool Widget]] to navigate and zoom.
 
-### Managing workspaces (create, open, copy, rename, delete)
+### Managing workspaces
 
-Workspaces are listed in the [[Workspaces Tool Widget]], where you can also create, open, copy, rename and delete workspaces.
+All workspaces are listed in the [[Workspaces Tool Widget]]. You can add, open, rename and delete workspaces here.
 
 ### Viewing multiple workspaces
 
-A workspace can be opened in a [[Tab]]. You can open multiple workspaces in multiple tabs. Opening or closing workspaces does not affect their state. Changes to workspaces are saved instantly without an explicit save operation.
+Workspaces are opened in [[tabs|tab]]. You can open multiple workspaces in multiple tabs. Opening or closing a workspace's tab does not affect the workspace and any changes to workspaces are immediately saved automatically.
 
-Requirements are displayed on a workspace with cards. To arrange cards on a workspace, you can either drag existing requirements from the [[Requirements Tool Widget]] or create new requirements with the [[New Requirement Tool Widget]].
+Requirements are displayed as cards on a workspace. To add cards to a workspace, either drag an existing requirement from the [[Requirements Tool Widget]] or add a new requirement using the **[[New Requirement|New Requirement Tool Widget]]** widget.
 
 <a id="Mapping"></a>
 ### Mapping requirements on a workspace (story maps, impact maps)
