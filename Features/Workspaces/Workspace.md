@@ -1,16 +1,19 @@
-A workspace is used for mapping [[requirements|Requirement]] of the [[Repository]], e.g. for creating a story map, an impact (effect) map or a feature tree.
+Workspaces are used to map [[requirements|Requirement]] in a SpecLog [[Repository]] visually, e.g. to create a story map, impact map or feature tree.
 
-Zoomed out workspace displaying feature tree:
-
-[[/ScreenShots/FeatureTreeOnWorkspace.png]]
-
-
-Storymap on a workspace:
+Story map on a workspace:
 
 [[/ScreenShots/StoryMapOnWorkspace.png]]
 
+Zoomed out workspace displaying a feature tree:
+
+[[/ScreenShots/FeatureTreeOnWorkspace.png]]
+
 ### Navigating on workspaces
-Workspaces are of infinite size. You can navigate on a workspace by dragging it, or you can use the [[Navigator Tool Widget]] to navigate and zoom a workspace. Workspaces support [[semantic zoom|semantic-zoom-for-workspaces]].
+
+Workspaces are of infinite size. To navigate within a workspace:
+* Click on a free part of the workspace and drag your mouse while holding down the mouse button.
+* Use your mouse wheel to zoom the view. Depending on your [[zoom level|Semantic-zoom-for-workspaces]] different content is displayed in the requirement cards.
+* Use the [[Navigator Tool Widget]] to navigate and zoom.
 
 ### Managing workspaces (create, open, copy, rename, delete)
 
