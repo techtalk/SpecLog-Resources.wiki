@@ -1,4 +1,4 @@
-Workspaces are used to map [[requirements|Requirement]] in a SpecLog [[Repository]] visually, e.g. to create a story map, impact map or feature tree.
+Workspaces are used to map [[requirements|Requirement]] in a SpecLog [[repository]] visually, e.g. to create a story map, impact map or feature tree.
 
 Story map on a workspace:
 
