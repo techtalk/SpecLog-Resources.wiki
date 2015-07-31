@@ -1,7 +1,7 @@
 ##Exporting Repositories
 
 You can export SpecLog repositories to the following file formats:
-* [[Excel|ImportExport#exporting-to-excel]]: Exports all requirements and acceptance criteria as an Excel file. Attachments (e.g. images, Gherkin files) are not included in the export. Excel files can be imported into SpecLog.
+* [[Excel|Excel-ImportExport#exporting-to-excel]]: Exports all requirements and acceptance criteria as an Excel file. Attachments (e.g. images, Gherkin files) are not included in the export. Excel files can be imported into SpecLog.
 * [[HTML|Html Export]]: Exports all requirements and acceptance criteria to HTML. Attachments (images, Gherkin files) are included in the export.
 * [[Word|Word Export]]: Exports all requirements and acceptance criteria to Word. Attachments (images, Gherkin files) are included in the export.
 
