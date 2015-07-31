@@ -1,8 +1,15 @@
 Shared [[repositories|Repository]] are stored on a [[SpecLog server|Server-Installation-Overview]] and can be accessed and modified by multiple clients at once.
 
+###Managing permissions for shared repositories
+
+In order to work with shared repositories, the client needs to:
+
+* be a [[registered user on the server|Server-Access-Management]]
+* have [[access to the repository|Repository-Access-Management]]
+
 ###Creating shared repositories
 The following options are available to create a shared repository:
-* Select **[[Create repository]]** from the main menu and create a new shared repository
+* Select **[[Create repository]]** from the main menu and choose to create a new shared repository (**Create as shared repository** option)
 * Select **[[Publish repository]]** from the main menu to publish a [[stand-alone repository]] as a shared repository
 
 ###Connecting to shared repositories
@@ -32,25 +39,14 @@ Whenever you re-open a shared repository, SpecLog attempts to reconnect to the s
 <a id="SynchronizationPerformance"></a>
 ###Tuning client synchronization performance
 
-When reopening a previously saved repository file, the client will just need to download commands since the last session with the server. In contrast, [[connecting to the shared repository|Connect to shared Repository]] will always download from scratch the whole repository data again from the server.
+When reopening a shared repository file, the client only downloads the changes made since the last synchronisation. When [[connecting to a shared repository|Connect to shared Repository]], the client downloads the entire repository from the server. You should therefore open the local repository file when working with shared repositories instead of connecting to the server each time.
 
-Therefore, to continue work on a shared repository, the locally saved repository file should be opened on the client, instead of re-connecting to the server again from scratch.
+The following optimisations are in place to speed up the synchronisation process:
 
-Since [[Version 1.7|New in version 1.7]] SpecLog provides additional optimizations for improving synchronization performance between client and server:
-
-1. The server regularly generates a snapshot of the repository that is used for initializing clients from scratch.
-2. The client can request batches of commands to be downloaded from the server. The default batch size is 100, and can be overridden in the `SpecLog.exe.config` file of the client,
-using the `CommandBatchSize` setting:
+1. The server regularly generates a snapshot of the repository that is used to initialise clients downloading the full repository.
+2. The client can request changes from the server in batches. The default batch size is 100, but can be overridden in the `SpecLog.exe.config` file on the client using the `CommandBatchSize` setting:
 
 
            <appSettings>
                       <add key="CommandBatchSize" value="100"/>              <!-- optional; integer, default: 100   -->
            </appSettings>
-
-
-###Managing permissions to shared repositories
-
-In order to work with shared repositories, the client needs to
-
-* be a [[registered user on the server|Server-Access-Management]]
-* have [[access to the repository|Repository-Access-Management]]
