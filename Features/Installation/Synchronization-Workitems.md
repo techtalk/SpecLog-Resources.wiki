@@ -38,27 +38,27 @@ This can be useful if:
 <a id="Mechanism"></a>
 ###Work item synchronisation mechanisms
 
-The plugin behaves like another SpecLog client that connects to the shared repository. Updates received from the server are forwarded to the configured work item tracking system as updates.
-The plugin may combine individual updates before forwarding them to work item tracking systems, in order to shorten the change history (this depends on the individual plugin implementation).
-Changes to work items supported by the backward synchronization mechanism are forwarded as updates to the SpecLog server. Forward and backward synchronization are performed in a configured interval.  
+The plugin acts as a SpecLog client that connects to the shared repository. Updates received from the server are forwarded to the configured work item tracking system as updates.
+The plugin may combine individual updates before forwarding them to work item tracking systems, in order to shorten the change history (this depends on the plugin).
+Changes to work items supported by the backward synchronization mechanism are forwarded as updates to the SpecLog server. You can configure the forward and backward synchronisation intervals.  
 
-Each configured plugin instance (a seperate plugin instance for each repository that has synchronization enabled) hosts its own repository file, like any other SpecLog client.
+Each configured plugin instance (a separate plugin instance for each repository that has synchronization enabled) hosts its own repository file, like any other SpecLog client.
 By default, the repository file is stored in `%ProgramData%\TechTalk\SpecLog\Plugins` (you can change the location in `SpecLog.Server.exe.config`).
 
-Work items linked to SpecLog requirements are tracked with a special speclog:// identifier of the requirement.  
+Work items linked to SpecLog requirements are tracked with a special speclog:// identifier in the requirement.  
 
-The following work item synchronization meachanisms are available:
+The following work item synchronization mechanisms are available:
 
 * Forward synchronization from SpecLog to the work item tracking system. The following requirements elements are synchronised: 
-	* title, 
-	* actor, goal, value, 
-	* tags, 
-	* acceptance criteria with attachments, 
-	* estimates, 
-	* parent/refinements and relations
+  * title, 
+  * actor, goal, value, 
+  * tags, 
+  * acceptance criteria with attachments, 
+  * estimates, 
+  * parent/refinements and relations
 * Backward synchronization from the work item tracking system to SpecLog: 
-	* estimates and tags (JIRA)
-	* requirement estimates only (TFS V1)  
-	* updates to requirements created initially in SpecLog (TFS V2)
-	* automatically create requirements from new TFS work items (TFS V2 with `Create requirements from new TFS Work Items` enabled) 
+  * estimates and tags (JIRA)
+  * requirement estimates only (TFS V1)  
+  * updates to requirements created initially in SpecLog (TFS V2)
+  * automatically create requirements from new TFS work items (TFS V2 with `Create requirements from new TFS Work Items` enabled) 
 
