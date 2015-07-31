@@ -7,8 +7,9 @@ The following options are available to create a shared repository:
 
 ###Connecting to shared repositories
 To set up the connection to a shared repository:
-1. Register the necessary [[user token files]].
-1. Select **[[Connect to shared repository]] from the main menu.
+
+1. Register the necessary [[user token files|user token file]].
+1. Select **[[Connect to shared repository]]** from the main menu.
 1. Enter the **Server URL**.
 1. Click on **List repositories** to list the repositories on the server.
 1. Select the desired repository from the list. A **Repository file name** is suggested automatically. This is the file used to store the local cache of the repository.
