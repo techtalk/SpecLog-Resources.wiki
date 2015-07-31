@@ -28,11 +28,11 @@ Once you have connect to the shared repository, you can connect to the shared re
 
 When working with a shared repository, a local copy of the repository is stored in the `.speclog` file entered as the **Repository file name** when connecting to the repository. This local copy is continuously synchronised with the server while a connection is available. You can continue working on your client even without a connection to the server, in which case any changes you make will be synchronised with the server once the connection is re-established.
 
-In addition to storing the local state of the repository, the repository file also stores user-specific settings such as currently opened workspaces and the position and state of the widgets.
-
 The synchronisation status is indicated in the lower right corner of the client: [[/ScreenShots/SynchronizationStatus.png|alt=Synchronization status]]
 
 Click on the synchronisation indicator to toggle automatic synchronisation on/off: [[/ScreenShots/SynchronizationStatusNotConnected.png|alt=Synchronization status]]
+
+In addition to storing the local state of the repository, the local repository file also stores user-specific settings such as currently opened workspaces and the position and state of the widgets.
 
 Whenever you re-open a shared repository, SpecLog attempts to reconnect to the server again, even if synchronisation was previously turned off.
 
