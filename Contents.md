@@ -21,6 +21,7 @@
   * [[Shared Repositories|Shared repository]]  
   * [[Repository Access Management]]  
   * [[Repository Settings]]  
+  * [[Importing and Exporting Repositories]]
 * Synchronisation
   * [[Synchronising Repositories|Synchronization Gherkin Git]]
   * [[Synchronising Work Items|Synchronization workitems]]  
