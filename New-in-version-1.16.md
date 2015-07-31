@@ -1,7 +1,7 @@
  Version 1.16.6, released on 13th of July 2015
 ***
 
-New features:
+##New features
 
 * SpecLog (both server and client) now run on .NET 4.5 (.NET 4.5 is required)
 * Support for changes to the SpecLog server database schema without upgrading the SpecLog clients
@@ -10,7 +10,7 @@ New features:
 * Synchronize attachments between SpecLog and JIRA (only from SpecLog to Jira)
 * New [[tools for testing your connection|Connection-Test-Tools]] with JIRA and TFS  
 
-Bugfixes and small improvements:
+##Bugfixes and small improvements
 
 * Improved general stability of the client
 * Improved stability of the Gherkin statistics plugin
@@ -21,11 +21,11 @@ Bugfixes and small improvements:
 * Fixed: Fixed the broken "Learn more" link for the SpecLog.ServerGherkinStats plugin
 * Improvement: Increased the clickable area of the **Estimate** field on requirement cards
 
-**Upgrading the server and client**
+##Upgrading the server and client
 
 SpecLog now **requires .NET 4.5**
 
 This release requires the server database schema to be upgraded. Please refer to the [[section on upgrading the server|Upgrade-Installation]] for further details. However there is no need to upgrade the clients, as only the server's database schema has been changed.
 
-**Upgrading from older releases than v1.15**:  
+##Upgrading from older releases than v1.15 
 Please review all release notes from [[previous releases|Previous-Versions]]!
