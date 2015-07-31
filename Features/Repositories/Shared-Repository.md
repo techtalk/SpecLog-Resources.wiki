@@ -19,15 +19,15 @@ Once you have connect to the shared repository, you can connect to the shared re
 
 ###Synchronization and offline work
 
-When working with a shared repository, the client always keeps a local cached copy of the repository in a repository file (.speclog), that is continuously synchronized with the server. This way the client can also work offline with a shared repository and synchronize the changes later back to the server.
+When working with a shared repository, a local copy of the repository is stored in the `.speclog` file entered as the **Repository file name** when connecting to the repository. This local copy is continuously synchronised with the server while a connection is available. You can continue working on your client even without a connection to the server, in which case any changes you make will be synchronised with the server once the connection is re-established.
 
-The local repository file contains any unsynchronized updates for the shared repository as well as user defined settings such as the list of opened workspaces or the current position and state of tool widget.
+In addition to storing the local state of the repository, the repository file also stores user-specific settings such as currently opened workspaces and the position and state of the widgets.
 
-The status of the synchronization is indicated in the lower right corner of the client: [[/ScreenShots/SynchronizationStatus.png|alt=Synchronization status]]
+The synchronisation status is indicated in the lower right corner of the client: [[/ScreenShots/SynchronizationStatus.png|alt=Synchronization status]]
 
-You can explicitly disable and re-enable synchronization by clicking on the synchronization indicator: [[/ScreenShots/SynchronizationStatusNotConnected.png|alt=Synchronization status]]
+Click on the synchronisation indicator to toggle automatic synchronisation on/off: [[/ScreenShots/SynchronizationStatusNotConnected.png|alt=Synchronization status]]
 
-When the client re-opens a repository file connecting to a shared repository, it will always attempt to reconnect to the server again, regardless of whether the synchronization had been disabled before, or not.
+Whenever you re-open a shared repository, SpecLog attempts to reconnect to the server again, even if synchronisation was previously turned off.
 
 <a id="SynchronizationPerformance"></a>
 ###Tuning client synchronization performance
