@@ -1,28 +1,21 @@
-In SpecLog you can export requirements into Word documents.
-
-You can select whether the  export should include requirement details, such as:
+You can export a SpecLog repository to a Word document. The export is based on a Word template document that you can [[customise|Customizing Word Export]]. You can choose what requirement details to include in the export:
 
 * Acceptance criteria
 * Attached images
 * Attached Gherkin files
 
-The export is based on a Word template document, that you can customize: [[Customizing Word Export]]
+To export a repository to a Word document:  
 
-You can trigger the export from the main menu: "Export to Word"
-
-[[/ScreenShots/MainMenuWordExport.png]]
-
-In the Word export dialog you need to configure which requirements should be exported, whether to include details and what Word template to use.
-
-[[/ScreenShots/WordExport.png]]
-
-You can select, which requirements should be exported into the Word document:
-
-* All requirements: exports all requirements existing in the repository
-* Active workspace: exports all requirements that are mapped on the workspace in the current tab (only available if the currently displayed tab is a [[Workspace]])
-* Active list: exports all requirements of the search list displayed in the current tab (only available if the currently displayed tab is a [[Search List]])
-* Search result: exports all requirements that are currently displayed in the [[Requirements Tool Widget]]
-
-If you select "Include Acceptance Criteria", requirements details such as acceptance criteria, images and linked Gherkin will exported as well.
-
-"Template file" selects which Word template document should be used to generate the export (see [[Customizing Word Export]]).
+1. Select **Export to Word** from the menu.
+  The **Export to Word** dialogue is displayed:  
+  [[/ScreenShots/WordExport.png]]
+1. Determine which requirements to export:  
+  * **All requirements**: Exports all requirements in the repository
+  * **Active workspace**: Exports all requirements on the currently active workspace (this option is only available if the current tab contains a [[workspace]])
+  * **Active list**: Exports all requirements in the search list displayed in the current tab (this option is only available if the current tab contains a [[search list]])
+  * **Search result**: Exports all requirements that are currently displayed in the [[Requirements widget|Requirements Tool Widget]]
+1. Enable **Include Gherkin files** to include linked Gherkin files in the export.
+1. Enable **Include acceptance criteria** if you also want to export the acceptance criteria defined for the requirements.  
+1. Select the Word template to use in tn the **Template file** field.
+1. Enter the target file in the **Save file to** field.
+1. Click on **Export** to export the Word file.  
