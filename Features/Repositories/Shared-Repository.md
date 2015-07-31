@@ -1,14 +1,20 @@
-Shared [[repositories|Repository]] are stored on a [[SpecLog server|Server-Installation-Overview]] and can be modified by multiple clients in parallel.
+Shared [[repositories|Repository]] are stored on a [[SpecLog server|Server-Installation-Overview]] and can be accessed and modified by multiple clients at once.
 
 ###Creating shared repositories
-
-A shared repository can be created on the server using the [[Create Repository]] command or by [[publishing|Publish Repository]] a [[stand-alone repository]].
+The following options are available to create a shared repository:
+* Select **[[Create repository]]** from the main menu and create a new shared repository
+* Select **[[Publish repository]]** from the main menu to publish a [[stand-alone repository]] as a shared repository
 
 ###Connecting to shared repositories
+To set up the connection to a shared repository:
+1. Register the necessary [[user token files]].
+1. Select **[[Connect to shared repository]] from the main menu.
+1. Enter the **Server URL**.
+1. Click on **List repositories** to list the repositories on the server.
+1. Select the desired repository from the list. A **Repository file name** is suggested automatically. This is the file used to store the local cache of the repository.
+1. Click on **Connect**.
 
-A client can initially connect to a shared repository using the [[Connect to shared Repository]] command. After connecting to the server, the client downloads a local copy of the shared repository.
-
-To reconnect to the shared repository, the client just needs to reopen again the local repository file that was downloaded from the server.
+Once you have connect to the shared repository, you can connect to the shared repository again by opening the local repository file.
 
 ###Synchronization and offline work
 
