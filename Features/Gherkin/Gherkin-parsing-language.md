@@ -1,10 +1,8 @@
-SpecLog determines the default parsing language for linked Gherkin files from the configured [[repository language|Repository-Settings]]. You should set the repository language to the default language fitting for your Gherkin files.
+The [[language|Repository-Settings]] configured for the repository determines the language used to parse Gherkin files. The repository language also determines the language used when [[exporting requirements to Gherkin|Exporting requirements to Gherkin]]. You should therefore ensure that your repository language matches the language used by your Gherkin files.
 
-The configured locale of the repository will be also used to determine the Gherkin variant used when [exporting requirements to Gherkin](Exporting requirements to Gherkin).
+Note that there are Gherking language version for regional variations (e.g. "English (Australia)") that are rarely used. Choosing the regional variation as your repository language means that the variation is also used by SpecLog to parse and generate Gherkin files, instead of the more common standard English version of Gherkin.
 
-Note that for some locales there are Gherkin translations defined which are rarely used. E.g. "English (Australia)" will map to an Australian variant of Gherkin, and not to the more commonly used standard English version of Gherkin.
-
-SpecLog parses the Gherkin file in a different language, if it contains a direct language directive, e.g.:  
+If you want to include Gherkin files in a different language from the repository language, use a language directive to indicate the language of the Gherking file, e.g. (for German):  
 	#language: de  
 	Funktionalität: Deutsches Gherkin File  
 	Szenario: Erstes Szenario  
