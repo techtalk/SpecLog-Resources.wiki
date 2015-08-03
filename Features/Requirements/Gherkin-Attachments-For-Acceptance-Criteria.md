@@ -1,5 +1,4 @@
-To build a living documentation system, you can link Gherkin feature files to [[requirements|Requirement]].
-
+You can link Gherkin files to [[requirements|requirement]] to build a living documentation system.
 
 ###Saving acceptance criteria as Gherkin file
 
@@ -11,6 +10,7 @@ To build a living documentation system, you can link Gherkin feature files to [[
 
 ###<a id="FilterGherkinfiles"></a>Filtering Gherkin files
 
-You can quickly filter attached Gherkin files for specific terms (Ctrl-F). Gherkin keywords are ignored, when filtering. Only Gherkin scenarios containing the search pattern are displayed (and expanded as needed).
+When viewing a requirement's [[details|Requirement#requirement-details]], you can also use the search function (Ctrl+F or using the search box in the header) to filter Gherkin files that match your search term.  Only Gherkin scenarios containing the search pattern are displayed (and expanded as needed).  
+**Note:** Gherkin keywords (e.g. "given") are ignored, when filtering.
 
 [[/ScreenShots/GherkinFiltered.png|alt=Gherkin with filter applied]]
