@@ -8,7 +8,7 @@ You can customize card templates in order to change the appearance of requiremen
     * **Obsolete:** This option allows you to remove a requirement type from the **[[New Requirement|New requirement tool widget]]** widget while retaining all existing requirements of that type.
     * **Description:** Description of the requirement.
     * **Color Scheme:** Select the card's colour scheme from the drop-down list.
-    * **ID Prefix:** The ID prefix displayed in cards. This ID must be unique, i.e. two card types cannot have the same ID prefix.
+    * **ID Prefix:** The ID prefix displayed in cards. This ID must be unique, i.e. two card types cannot have the same ID prefix, and can only contain letters.
     * **Header:** Determines which field's contents is displayed in the card's header. For example, if you select "Goal", the contents of the goal field are displayed in the card's header after the card's ID.
     * **Fields:** This section determines which fields are available in the card and the field prefixes (can be blank).
       * **Goal/Title/Actor/Value:** Enable the check box next to a field to include the field in the requirement card. Click on the grey bar to the left of the field and drag it to the desired position to change the order in which fields are displayed on the card.
@@ -53,13 +53,13 @@ Requirement types are defined within the `<CardTemplate/>` element. This element
 
 * `ID`: Unique card ID
 * `Name`: Unique name of the requirement type
-* `DisplayIdPrefix`: must be unique and must consist of letters, used for prefixing requirement Ids e.g. "US" for US1, US2, ...
-* `Obsolete`: mark a type as obsolote, when you want to stop adding requirements of this type to the repository, but you don't want to delete/reset existing requirements of this type
-* `HeaderField`: requirement field that should be displayed in the card header
-* `ColorScheme`: color of the card (Aqua (cyan), Azure (blue), Lavender (light violet), Coral (light red), Gold (bright gold), Sunshine (bright yellow), Spring (green))
-* `RefinementType`: when creating a refinement for requirements of this type, the specified type of requirement specified as `RefinementType` will be created. This can be the same type or another type of requirement.
+* `DisplayIdPrefix`: The card's ID prefix
+* `Obsolete`: Set to 'true' to mark the requirement type as obsolete
+* `HeaderField`: The field displayed in the card's header
+* `ColorScheme`: The card's colour scheme. Possible options: Aqua (cyan), Azure (blue), Lavender (light violet), Coral (light red), Gold (bright gold), Sunshine (bright yellow), Spring (green)
+* `RefinementType`: The child refinement type for this requirement type.
 
-Example:
+**Example:**
 
     <Templates>
         <CardTemplate ID="UserStory" Obsolete="false" Name="User Story" DisplayIdPrefix="US" HeaderField="Goal" ColorScheme="Azure" RefinementType="UserStory">
@@ -69,18 +69,12 @@ Example:
     
     
 ### Fields
+The `<Fields/>` element specifies which fields are displayed on the card. The following attributes are available:
 
-There is a fixed set of fields that can be used for requirements:
-* Title
-* Actor
-* Goal
-* Value
+* **Name**: The field name (Title, Actor, Goal or Value)
+* **Prefix**: The prefix displayed on the card before the field (can be empty)
 
-The `<Fields/>` element specifies, which of these fields should be displayed on the card of a given requirement type. Fields are added using the `<Field/>` element:
-* **Name**: the field name (Title, Actor, Goal or Value)
-* **Prefix**: the prefix that is displayed on the card, before the field value (can be empty)
-
-Example:
+**Example:**
 
     <CardTemplate ...>
         <Fields>
@@ -93,11 +87,11 @@ Example:
     
 ### <a id="Synchronization"></a>Synchronization
 
-Cards that should be synchronized to a work item tracking system need to have a `<SynchronisedTo/>` element. You can [[setup different workitem synchronization providers for a shared repository|Synchronization-Workitems]], which are referred to by the `<SynchTarget/>` element. Currently the following synchronization targets are supported out of the box:
+Cards that require synchronisation with your work item tracking system require the `<SynchronisedTo/>` element. Use the `<SynchTarget/>` element to determine which [[work item synchronization provider|Synchronization-Workitems]] should be used to synchronise requirements of this type. The following synchronization targets are supported by default:
 * TechTalk.TFSSync
 * SpecLog.JiraPlugin
 
-Example:
+**Example:**
 
     <CardTemplate ...>
       ...
@@ -106,4 +100,4 @@ Example:
         </SynchronisedTo>
     </CardTemplate>
     
-Please review how to [[setup different workitem synchronization providers for a shared repository|Synchronization-Workitems]] for a complete and up-to-date list of synchronization providers.
+More information on synchronisation providers and their configuration can be found [[here|Synchronization-Workitems]].
