@@ -21,6 +21,7 @@ You can customize card templates in order to change the appearance of requiremen
 
 ## Deleting Card Templates in the Visual Editor
 To delete a card template:
+
 1. Switch to the **Visual editor** tab.
 1. Click on the red X above the requirement card preview.  
   The requirement type is deleted.
@@ -28,6 +29,7 @@ To delete a card template:
 
 ## Adding Card Templates in the Visual Editor
 To add a card template:
+
 1. Switch to the **Visual editor** tab.
 1. Scroll to the bottom of the list of card types.
 1. Click on **+ ADD CARD TEMPLATE**.
@@ -37,6 +39,7 @@ To add a card template:
 The order in which requirements are defined determines the order they are displayed in the **New requirements** widget. The first requirement type is treated as the default requirement; the default requirement type is automatically assigned to requirements where the type is otherwise unclear (e.g. when deleting a requirement type, all existing requirements of the type are set to the default requirement type).
 
 To change the order of the requirements:
+
 1. Switch to the **Visual editor** tab.
 1. Click on the grey bar to the left of the requirement type you want to move and keep the mouse button pressed.
 1. Drag the card up or down to change the card's position in the list and release the mouse button.
