@@ -1,25 +1,17 @@
-Cloning a [[shared-repository]] means disconnecting it from the server and transforming it back into a [[stand-alone repository]]
+You can clone a [[shared-repository]] as a [[stand-alone repository]]. To do so:
 
-1. Select the [[/ScreenShots/MainMenuRepositorySettings.png]] command on the client:
+1. Select **Repository settings** from the menu. **[[Repository settings]]** dialogue is displayed.
+1. Click on the **Save As...** button next to *Clone as standalone*.  
+  The **Save as standalone repository** dialogue is displayed.  
+  [[/ScreenShots/SaveAsStandaloneRepositoryDialog.png]] 
+1. Enable the **Keep identifiers** option to retain the IDs of all requirements in the repository. Otherwise new IDs are generated when cloning the repository. For more details, see below.
+1. Click in the **Repository file name** field and enter a file name for the new stand-alone repository.
+1. Click on **Save**. The repository is saved to the selected file as a stand-alone repository and the **Repository settings** dialogue is displayed again.
 
-[[/ScreenShots/RepositorySettingsDialog.png]] 
+###Handling IDs in Cloned Repositories
 
-2. Select "Clone as standalone: Save As ..." from the dialog:
+The **Keep identifiers** option in the **Save as standalone repository** dialogue determines whether the IDs in the source repository are retained in the new stand-alone repository or if new IDs are assigned. The requirement IDs are used to synchronise the repository with external work item tracking systems (e.g. TFS and JIRA). 
 
-[[/ScreenShots/SaveAsStandaloneRepositoryDialog.png]] 
+* Check **Keep identifiers** to retain the IDs and thus the links to items in external work tracking systems. This allows you to publish the cloned repository to the same server and replace the existing repository while retaining all external links. Note that you can only publish the cloned repository to the same server after deleting the original one from the server. Clients need to download a new copy of the repository from the server after re-publishing it.
 
-### Preserving or changing the Ids of a repository (Option: Keep identifiers)
-
-Every repository has a unique Id. If you select the option "Keep identifiers", then the Ids of all requirements in the repository are kept when cloning.
-Otherwise new Ids are generated in the cloned repository.
-
-The Ids of the requirements are used for synchronizing with external work item tracking systems (e.g. TFS work items).
-
-* Default: Leave ___"Keep identifiers" unchecked___, when you want to publish the cloned repository again, __keeping the original repository in parallel on the same server__.
-Existing links to an external work item tracking system will be lost in the cloned repository. When you resynchronize the repository to an external work item tracking system, 
-new work items will be created for each requirement in the repository.
-
-* ___Check "Keep identifiers"___, when you want to publish the cloned repository again, __replacing the original repository on the same server__.
-Keeping the Ids will retain existing links of the requirements to external work item tracking systems.
-You can only publish the cloned repository again on the same server after deleting the original one.
-Clients will also need to download a fresh copy of the server repository again, after re-publishing the cloned repository.
+* Leave **Keep identifiers** unchecked if you want to retain the existing repository in parallel on the same server. Existing links to external work item tracking systems are lost in the cloned repository. If you resynchronize the repository with your work item tracking system, new work items are created for all requirements in the repository.
