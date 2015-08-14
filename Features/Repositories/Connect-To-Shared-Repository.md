@@ -1,4 +1,4 @@
-SpecLog repositories can be hosted on a SpecLog server. You can access the repositories on a server provided you have the necessary access rights for both the server and the repository. Refer to [[Server-Access-Management]] for more details on controlling access to the server, and [[Repository-Access-Management]] for more information on controlling access to shared repositories.
+SpecLog repositories can be hosted on a SpecLog server. You can access the repositories on a server provided you have the necessary access rights for both the server and the repository. Refer to [[Server Access Management]] for more details on controlling access to the server, and [[Repository Access Management]] for more information on controlling access to shared repositories.
 
 ## Connecting to a Shared Repository for the First Time
 When connecting to a [[shared repository]] on a server for the first time:
