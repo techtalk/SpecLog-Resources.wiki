@@ -17,7 +17,7 @@ You can customize card templates in order to change the appearance of requiremen
     * **Sync Agents:** Determines which plugins are used to synchronise the requirement with your work item tracking system.
 1. Click on **Save** to save your changes.
 
-**Note:** The XML elements used by the XML editor are listed [[below|#XML-Elements]]. Changes made on one tab are automatically updated on the other tab.
+**Note:** The XML elements used by the XML editor are listed [[below|Customize-Card-Templates#XML-Elements]]. Changes made on one tab are automatically updated on the other tab.
 
 ## Deleting Card Templates in the Visual Editor
 To delete a card template:
