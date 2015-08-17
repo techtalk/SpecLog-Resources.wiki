@@ -1,10 +1,19 @@
-Spell checking can be enabled for requirements and acceptance criteria.
+Spell checking can be enabled for requirements and acceptance criteria. Note that only a limited number of dictionaries are supported; you can find a list of the supported languages below. 
 
-To configure spell checking, open the [[repository settings|Repository-Settings]] and select "Edit Repository language".
+### Selecting the Spell Checker's Language
+To choose the language used by the spell checker:
 
-[[/ScreenShots/RepositoryLanguageDialog.png]]
+1. Select **[[Repository settings|Repository-Settings]]** from the menu and click on the **Edit** button next to **Repository language**. The Repository language dialogue is displayed.  
+  [[/ScreenShots/RepositoryLanguageDialog.png]]
+1. Select the desired language from the **Repository language** drop-down list. 
+1. Ensure that **Spell checking** is enabled.
+1. Click on **Save**. Misspelled words (i.e. words not in the selected language's dictionary) are highlighted in SpecLog with a wavy red line beneath the word.
 
-Select the desired language and enable "Spell checking" through the checkbox.
+### Disabling the Spell Checker
+To disable the spell checker:
+1. Select **[[Repository settings|Repository-Settings]]** from the menu and click on the **Edit** button next to **Repository language**.
+1. Disable the **Spell checking** option.
+1. Click on **Save**. Misspelled words are no longer highlighted in SpecLog.
 
 ###Supported languages
 
@@ -15,8 +24,8 @@ Spell checking only supports the following languages:
 * Spanish
 * French
 
-###Installation requirements to support spell-checking
+###Spell Checker Requirements
 
-Spell checking requires certain versions of the .NET framework installed on the client:
+Spell checking requires an appropriate version of the .NET framework to be installed on the client:
 
 [[/ScreenShots/SpellCheckingSupportedLanguages.png]]
