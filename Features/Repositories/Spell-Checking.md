@@ -11,6 +11,7 @@ To choose the language used by the spell checker:
 
 ### Disabling the Spell Checker
 To disable the spell checker:
+
 1. Select **[[Repository settings|Repository-Settings]]** from the menu and click on the **Edit** button next to **Repository language**.
 1. Disable the **Spell checking** option.
 1. Click on **Save**. Misspelled words are no longer highlighted in SpecLog.
