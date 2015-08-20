@@ -22,3 +22,5 @@ To configure plugins:
 
 * Select **Configure** for the plugin you want to configure:  
 [[/ScreenShots/ManageRepositoriesPluginConfigurationHtml.png]]  
+
+**Note:** If the status of a plugin is displayed as "Suspended", it indicates that the plugin is starting up.
