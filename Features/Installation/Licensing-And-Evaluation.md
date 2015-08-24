@@ -38,7 +38,7 @@ The server license needs to be registered on the server and allows a certain num
 
 To install a server license key on the server, use the [[SpecLog ServerManager]] command line tool:  
 `>SpecLog.ServerManager.exe license <licenseKey> <issuedTo>`  
-Replace `<licenseKey>` and `<issuedTo>` with the values supplied to you with your license.  
+Replace `<licenseKey>` and `<issuedTo>` with the values supplied to you with your license. If you purchased via SWREG, the `<issuedTo>` value is the email address you supplied SWREG with when ordering.
 
 Use `>SpecLog.ServerManager.exe license help` to display help information.
 
