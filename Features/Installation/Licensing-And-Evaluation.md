@@ -37,7 +37,7 @@ After successfully registering the license key, the client generates an `.sltoke
 
 The server license needs to be registered on the server and allows a certain number of users to access repositories on the server without requiring a separate client license. The server license is delivered as a license key issued to a specific licensee.
 
-To install a server license key on the server, use the [[SpecLog ServerManager]] command line tool:  
+To install a server license key on the server, use the [[SpecLog ServerManager]] command line tool (located in the `\Server` directory:  
 `>SpecLog.ServerManager.exe license <licenseKey> <issuedTo>`  
 Replace `<licenseKey>` and `<issuedTo>` with the values supplied to you with your license.  
 **Note:** If **you purchased SpecLog via SWREG**, the `<issuedTo>` value is the email address you supplied SWREG with when ordering and the license key is the "**Keycode**" in the confirmation email you received from SWREG.
