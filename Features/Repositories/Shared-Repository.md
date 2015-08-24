@@ -24,9 +24,11 @@ To set up the connection to a shared repository:
 
 Once you have connect to the shared repository, you can connect to the shared repository again by opening the local repository file.
 
-###Synchronization and offline work
+###Synchronization and Working Offline
 
 When working with a shared repository, a local copy of the repository is stored in the `.speclog` file entered as the **Repository file name** when connecting to the repository. This local copy is continuously synchronised with the server while a connection is available. You can continue working on your client even without a connection to the server, in which case any changes you make will be synchronised with the server once the connection is re-established.
+
+Conflicts can arise when synchronising repositories if an element has been edited since your last synchronisation. For example, if you are offline and edit a user story while another user edits the same user story and synchronises their changes, your changes cannot be synchronised automatically; doing so would overwrite the changes made by the other user in the meantime. In the case of such conflicts, SpecLog notifies you of the conflicts but does not update the element. You can then review the updated element (including the changes made by other users in the meantime) and edit the element to add your own changes if necessary.
 
 The synchronisation status is indicated in the lower right corner of the client: [[/ScreenShots/SynchronizationStatus.png|alt=Synchronization status]]
 
