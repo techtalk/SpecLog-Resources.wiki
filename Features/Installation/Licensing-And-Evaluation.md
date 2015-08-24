@@ -27,7 +27,8 @@ To register a client license:
 1. Ensure that no [[user token files|user token file]] (`.sltoken` extension) are located in the client's `%AppData%\SpecLog\Tokens` directory. If files are present, move them to another directory.
 1. Start the SpecLog client. The license key registration dialog is displayed:
 [[/ScreenShots/ClientLicenseKeyEntryDialog.png|alt=Client license key entry dialog]]
-1. Enter the name of the licensee in the *Issued to* field and the license key in the *License key* field.
+1. Enter the name of the licensee in the *Issued to* field and the license key in the *License key* field.  
+  **Note:** If **you purchased SpecLog via SWREG**, the `<issuedTo>` value is the email address you supplied SWREG with when ordering and the license key is the "**Keycode**" in the confirmation email you received from SWREG.
 1. Click on *Register*.
 
 After successfully registering the license key, the client generates an `.sltoken` file in the `%AppData%\SpecLog\Tokens` directory, which can be used to [[authenticate the client with a SpecLog server|Server-Access-Management]].
@@ -39,7 +40,7 @@ The server license needs to be registered on the server and allows a certain num
 To install a server license key on the server, use the [[SpecLog ServerManager]] command line tool:  
 `>SpecLog.ServerManager.exe license <licenseKey> <issuedTo>`  
 Replace `<licenseKey>` and `<issuedTo>` with the values supplied to you with your license.  
-**Note:** If **you purchased SpecLog via SWREG**, the `<issuedTo>` value is the email address you supplied SWREG with when ordering.
+**Note:** If **you purchased SpecLog via SWREG**, the `<issuedTo>` value is the email address you supplied SWREG with when ordering and the license key is the "**Keycode**" in the confirmation email you received from SWREG.
 
 Use `>SpecLog.ServerManager.exe license help` to display help information.
 
