@@ -10,8 +10,7 @@ The **Export to Excel** dialogue is displayed.
 [[/ScreenShots/ExcelExport.png]]
 1. Determine which requirements to export:  
   * **All requirements**: Exports all requirements in the repository
-  * **Active workspace**: Exports all requirements on the currently active workspace (this option is only available if the current tab contains a [[workspace]])
-  * **Active list**: Exports all requirements in the search list displayed in the current tab (this option is only available if the current tab contains a [[search list]])
+  * **Active view**: Exports all requirements on the currently active workspace or search list
   * **Search result**: Exports all requirements that are currently displayed in the [[Requirements widget|Requirements Tool Widget]]
 1. Enable **Include acceptance criteria** if you also want to export the acceptance criteria defined for the requirements.  
 1. Select **Export workspace coordinates** to include the requirement cards' coordinates in the export; this is useful if you want to import the file into another repository while retaining the position of the cards within the workspaces. If you simply want to work with the list of requirements in Excel, you don't need to include the coordinates in the export.
