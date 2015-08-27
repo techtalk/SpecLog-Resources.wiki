@@ -16,20 +16,14 @@ The simple search contains a single search field. You can search for requirement
 
 Click on the **ADVANCED SEARCH** button to switch to the advanced search. A list of fields is displayed, and you can enter search terms in each of the fields to restrict the search results. The corresponding search [[query expression|query expressions]] is displayed in the search field.
 
-###Exporting search list results to Excel
+### Search Results
+The results of your search are returned at the bottom of the screen as a list. 
 
-You can export the current search list results to [[Excel|Excel-ImportExport]]. To do so:
+You can:
+* Click on a column header to sort the results according to the value in that column. Click again to toggle between ascending and descending sort order.
+* Click on a requirement ID in the list (in the **ID**, **PARENTS** and **REFINEDMENTS** column to open the corresponding requirement's detailed view. 
 
-1. Select **Export to Excel** from the menu.  
- The **Export to Excel** dialogue is displayed.  
-  [[/ScreenShots/ExcelExportActiveList.png]]
-1. Select **Search result** under **Select data for export**.  
-  **Note:** The **Include Acceptance Criteria** and **Export workspace coordinates** options are ignored when exporting search results.
-1. Click in the **Save file to** field or on the **Browse** icon next to the field and select the target file.
-1. Click on **Export.**  
-  The search list is exported to an Excel file and the file is then opened.
-
-### Customising the Fields in the List
+#### Customising the Fields in the List
 You can change the order of the columns in the result list, as well as determine which columns to display in the list.
 
 To change the column order:
@@ -45,4 +39,16 @@ To determine which fields are displayed in the list as columns:
 1. Use the check boxes next to the available columns to determine whether the column is displayed or not. Alternatively, click on **SET DEFAULTS** to return to the default settings.
 1. Click outside the column list or click on the X to close the list.
 
-**Note:** Clicking on a requirement's ID in the **ID** column opens the requirement's detailed view.
+
+###Exporting Search Results to Excel
+
+You can export the current search list results to [[Excel|Excel-ImportExport]]. To do so:
+
+1. Select **Export to Excel** from the menu.  
+ The **Export to Excel** dialogue is displayed.  
+  [[/ScreenShots/ExcelExportActiveList.png]]
+1. Select **Search result** under **Select data for export**.  
+  **Note:** The **Include Acceptance Criteria** and **Export workspace coordinates** options are ignored when exporting search results.
+1. Click in the **Save file to** field or on the **Browse** icon next to the field and select the target file.
+1. Click on **Export.**  
+  The search list is exported to an Excel file and the file is then opened.
