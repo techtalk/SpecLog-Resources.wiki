@@ -1,28 +1,48 @@
-The search list can be opened from the [[requirements-tool-widget]] menu:
+Search lists allow you to search for requirements and display detailed information on those requirements that meet your search criteria in a list. The search list includes both a simple search and an advanced search. The simple search behaves the same way as the search in the **[[Requirements|requirements-tool-widget]]** widget. The advanced search displays a list of fields that you can search in, allowing you to easily enter search criteria for each field.
 
+### Opening a Search List
+To open a new search list, select **New List** from the **Requirements** widget's menu:  
 [[/ScreenShots/RequirementsToolWidgetSearchList.png]]
 
-This will open a new tab where you can search for requirements using the same [[query expressions]] as in the [[requirements-tool-widget]].
-
+A new tab is opened.  
 [[/ScreenShots/SearchListSimpleSearch.png]]
 
-You can open multiple search lists as individual tabs on the client. The client stores the individual search lists in the local repository file, until the tab is closed again on the client.
+You can open multiple search lists in separate tabs. These search lists are stored in your local repository file and are present when reopening the repository.
 
-The columns in the result list can be re-ordered using drag-and-drop, and you can also choose which columns should be displayed in the list:
+### Simple Search
+The simple search contains a single search field. You can search for requirements using the same [[query expressions]] as in the **[[Requirements|requirements-tool-widget]]** widget's search.
 
-[[/ScreenShots/SearchListColumnChooser.png]]
+###Advanced Search
 
-Details to listed requirements, parents and refinements can be opened by clicking on the requirement Id value.
-
-###Advanced search
-
-When selecting "Advanced Search", you can fill in individual search query parameters and the according [[query expressions]] are filled into the search box automatically.
+Click on the **ADVANCED SEARCH** button to switch to the advanced search. A list of fields is displayed, and you can enter search terms in each of the fields to restrict the search results. The corresponding search [[query expression|query expressions]] is displayed in the search field.
 
 ###Exporting search list results to Excel
 
-You can [[export the current search list result to Excel|Excel-ImportExport]] using the "Active list" option in the export dialog.
+You can export the current search list results to [[Excel|Excel-ImportExport]]. To do so:
 
-[[/ScreenShots/ExcelExportActiveList.png]]
+1. Select **Export to Excel** from the menu.  
+ The **Export to Excel** dialogue is displayed.  
+  [[/ScreenShots/ExcelExportActiveList.png]]
+1. Select **Search result** under **Select data for export**.  
+  **Note:** The **Include Acceptance Criteria** and **Export workspace coordinates** options are ignored when exporting search results.
+1. Click in the **Save file to** field or on the **Browse** icon next to the field and select the target file.
+1. Click on **Export.**  
+  The search list is exported to an Excel file and the file is then opened.
 
+### Customising the Fields in the List
+You can change the order of the columns in the result list, as well as determine which columns to display in the list.
 
+To change the column order:
 
+1. Click on the column header of the column whose position you wish to change and keep pressing the mouse button.
+1. Drag the column to the desired position at the top of the list. A black bar indicates the position the column will move to.
+1. Release the mouse button over the desired position.
+
+To determine which fields are displayed in the list as columns:
+
+1. Click on the small icon on the far right of the list header. A list of available fields is displayed:  
+  [[/ScreenShots/SearchListColumnChooser.png]]
+1. Use the check boxes next to the available columns to determine whether the column is displayed or not. Alternatively, click on **SET DEFAULTS** to return to the default settings.
+1. Click outside the column list or click on the X to close the list.
+
+**Note:** Clicking on a requirement's ID in the **ID** column opens the requirement's detailed view.
