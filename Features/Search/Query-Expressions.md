@@ -1,76 +1,70 @@
-Specific search keywords can be used for searching on particular properties of requirements.
+You can use specific search tags to search for a search term in particular areas of a requirement.
 
-These keywords can be used in the [[Requirements-Tool-Widget]] as well as in the [[Search-List]].
+These tags can be used in both the **[[Requirements|Requirements-Tool-Widget]]** widget and in [[search lists|Search-List]].
 
-> **!! note that all search keywords are case-sensitive !!**
+> **Note: All search tags are case-sensitive !!**
 
-###Requirement types or numbers
-`displayId:` searches on the requirement id.
+## Search Tags
 
+|Tag          |Returns   |
+|-------------|----------|
+|`actor`      |Requirements with a matching entry in the **Actor** field |
+|`crit`       |Requirements with acceptance criteria (including Gherkin files) containing the search term |
+|`displayId`  |Requirements with a matching ID   |
+|`estimate`   |Requirements with a specific estimate. Use `estimate[X TO Y]` to return requirements with estimates between two values |
+|`goal`       |Requirements with a matching entry in the **Goal** field |
+|`tags`       |Requirements with a matching tag |
+|`test`       |Requirements with linked Gherkin scenarios with the specified test result. See below for a list of possible result values |
+|`title`      |Requirements with a matching entry in the **Title** field |
+|`value`      |Requirements with a matching entry in the **Value** field |
+|`workspaces` |Requirements on a matching workspace |
 
-#####Examples
+**Test Execution Result Values**
 <table>
-<tr><td><code>displayId:US*</code></td><td>searches for all user stories (requirements pre-fixed with <em>US</em>)</td></tr>
-<tr><td><code>displayId:US5</code></td><td>searches for user story <em>US5</em></td></tr>
+<tr><td><code>test:AllPassing</code></td><td>Requirements where all automated Gherkin scenarios are passing</td></tr>
+<tr><td><code>test:FewFailing</code></td><td>Requirements where a few automated Gherkin scenarios are failing</td></tr>
+<tr><td><code>test:ManyFailing</code></td><td>Requirements where many automated Gherkin scenarios are failing</td></tr>
+<tr><td><code>test:AllFailing</code></td><td>Requirements where all automated Gherkin scenarios are failing</td></tr>
+<tr><td><code>test:NoInformation</code></td><td>Requirements containing Gherkin scenarios with no test execution results</td></tr>
 </table>
 
+###Wildcards
+You can use the following wildcards in your searches:
 
-###Tags and workspaces
-`workspaces:` searches for requirements that are mapped on a specific workspace.  
-`tags:` searches for requirements that have a specific tag.
+|Wildcard | Behaviour|
+|---------|----------|
+|*        |Matches any number of characters|
+|?        |Matches a single character|
 
-#####Examples
-<table>
-<tr><td><code>workspaces:Sprint1</code></td><td>searches for all requirements that are mapped on the workspace <em>Sprint1</em></td></tr>
-<tr><td><code>tags:Ready</code></td><td>searches for all requirements with the tag <em>Ready</em></td></tr>
-</table>
+###Search Operators
 
-<a id="Estimates"></a>
-###Estimates
-`estimate:` searches for requirements with a specific estimate, or estimate range.
+The following Boolean operators are available to combine search criteria:
 
+|Operator|Shorthand     |
+|--------|--------------|
+|AND     |+|
+|NOT     |-|
+|OR      |&#124;|
 
-#####Examples
-<table>
-<tr><td><code>estimate:3</code></td><td>searches for all requirements with estimate <em>3</em></td></tr>
-<tr><td><code>estimate:-</code></td><td>searches for all requirements with <em>no estimate</em></td></tr>
-<tr><td><code>estimate:[* TO 3]</code></td><td>searches for all requirements with an estimate <em>up to 3</em></td></tr>
-<tr><td><code>estimate:[3 TO 5]</code></td><td>searches for all requirements with an estimate <em>from 3 to 5</em></td></tr>
-<tr><td><code>estimate:[5 TO *]</code></td><td>searches for all requirements with an estimate <em>with at least 5</em></td></tr>
-</table>
+**Note:** Multiple search terms **must** be linked with a Boolean operator.
 
+###Searching for Phrases
+To search for a particular phrase containing spaces, include the phrase in quotation marks, e.g. `goal:"Increase sales".
 
-###Actor, Goal, Value, Title, Acceptance Criteria
-`actor:` searches for requirements assigned to a specific actor.  
-`goal:` searches for requirements containing a specific goal.  
-`value:` searches for requirements containing a specific value.  
-`title:` searches for requirements containing a specific title.
-`crit:` searches for requirements containing specific acceptance criteria text (including Gherkin).
-
-
-###SpecRun execution results
-`test:` searches for requirements with attached Gherkin scenarios, that have a specific test run execution result.
-
-Learn [[more about linking Gherkin execution statistics to the SpecLog repository|Gherkin-stats-plugin]].
-
-#####Examples
-<table>
-<tr><td><code>test:AllPassing</code></td><td>searches requirements where all automated Gherkin scenarios are passing</td></tr>
-<tr><td><code>test:FewFailing</code></td><td>searches requirements where a few automated Gherkin scenarios are failing</td></tr>
-<tr><td><code>test:ManyFailing</code></td><td>searches requirements where many automated Gherkin scenarios are failing</td></tr>
-<tr><td><code>test:AllFailing</code></td><td>searches requirements where all automated Gherkin scenarios are failing</td></tr>
-<tr><td><code>test:NoInformation</code></td><td>searches requirements with Gherkin scenarios that have no execution results</td></tr>
-</table>
+#####Search Examples
+|Search Query|Search Result|
+|------------|-------------|
+|`displayId:US*`|All user stories (requirements pre-fixed with *US*)|
+|`displayId:US5`|User story *US5*|
+|`workspaces:Sprint1`|All requirements on the *Sprint1* workspace|
+|`tags:Ready`|All requirements with the tag *Ready*|
+|`estimate:3`|All requirements with an estimate of *3*|
+|`estimate:-`|All requirements *without* an estimate|
+|`estimate:[* TO 3]`|All requirements with an estimate of *3 or less*|
+|`estimate:[3 TO 5]`|All requirements with an estimate between *3 and 5*|
+|`estimate:[5 TO *]`|All requirements with an estimate of *5 or more*|
+|`+estimate:[1 TO 3] +tags:Milestone1 -tags:Done -workspaces:Sprint10`|All requirements with an estimate between *1 and 3*, tagged with *Milestone1*, but not tagged as *Done*, and not on workspace *Sprint10*|
 
 
-###Combining search criteria and advanced search expressions
 
-Multiple search criteria can be comined using `+` or `-` as well as the boolean expressions `AND`, `OR`, `NOT`.
-
-#####Examples
-<table>
-<tr><td><code>+estimate:[1 TO 3] +tags:Milestone1 -tags:Done -workspaces:Sprint10</code></td><td>searches for all requirements with estimate <em>1 to 3</em>, that are tagged with <em>Milestone1</em>, but not tagged <em>Done</em>, and not mapped yet on workspace <em>Sprint10</em></td></tr>
-</table>
-
-
-SpecLog searches are based on the [Lucene Search Engine](http://lucene.apache.org/), that supports complex search expressions. Learn [more about the query parser syntax on the Lucene website](http://lucene.apache.org/core/old_versioned_docs/versions/3_0_3/queryparsersyntax.html).
+**Note:** The search in SpecLog is based on the [Lucene Search Engine](http://lucene.apache.org/), which supports complex search expressions. Learn more about the query syntax on the [Lucene website](http://lucene.apache.org/core/old_versioned_docs/versions/3_0_3/queryparsersyntax.html).
