@@ -1,8 +1,6 @@
-You can use specific search tags to search for a search term in particular areas of a requirement.
+You can use specific search tags to search for a search term in particular areas of a requirement. These tags can be used in both the **[[Requirements|Requirements-Tool-Widget]]** widget and in [[search lists|Search-List]].
 
-These tags can be used in both the **[[Requirements|Requirements-Tool-Widget]]** widget and in [[search lists|Search-List]].
-
-> **Note: All search tags are case-sensitive !!**
+> **Note: All search tags are case-sensitive!**
 
 ## Search Tags
 
