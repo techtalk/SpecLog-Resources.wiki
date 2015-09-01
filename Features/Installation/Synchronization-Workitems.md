@@ -62,3 +62,5 @@ The following work item synchronization mechanisms are available:
   * updates to requirements created initially in SpecLog (TFS V2)
   * automatically create requirements from new TFS work items (TFS V2 with `Create requirements from new TFS Work Items` enabled) 
 
+### Troubleshooting
+SpecLog includes command line tools that you can use to test your connection to TFS and JIRA. More details are available [[here|Connection-Test-Tools]].
