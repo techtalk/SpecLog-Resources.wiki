@@ -6,16 +6,16 @@ You can use specific search tags to search for a search term in particular areas
 
 |Tag          |Returns   |
 |-------------|----------|
-|`actor`      |Requirements with a matching entry in the **Actor** field |
-|`crit`       |Requirements with acceptance criteria (including Gherkin files) containing the search term |
-|`displayId`  |Requirements with a matching ID   |
-|`estimate`   |Requirements with a specific estimate. Use `estimate[X TO Y]` to return requirements with estimates between two values |
-|`goal`       |Requirements with a matching entry in the **Goal** field |
-|`tags`       |Requirements with a matching tag |
-|`test`       |Requirements with linked Gherkin scenarios with the specified test result. See below for a list of possible result values |
-|`title`      |Requirements with a matching entry in the **Title** field |
-|`value`      |Requirements with a matching entry in the **Value** field |
-|`workspaces` |Requirements on a matching workspace |
+|`actor:`      |Requirements with a matching entry in the **Actor** field |
+|`crit:`       |Requirements with acceptance criteria (including Gherkin files) containing the search term |
+|`displayId:`  |Requirements with a matching ID   |
+|`estimate:`   |Requirements with a specific estimate. Use `estimate[X TO Y]` to return requirements with estimates between two values |
+|`goal:`       |Requirements with a matching entry in the **Goal** field |
+|`tags:`       |Requirements with a matching tag |
+|`test:`       |Requirements with linked Gherkin scenarios with the specified test result. See below for a list of possible result values |
+|`title:`      |Requirements with a matching entry in the **Title** field |
+|`value:`      |Requirements with a matching entry in the **Value** field |
+|`workspaces:` |Requirements on a matching workspace |
 
 **Test Execution Result Values**
 <table>
