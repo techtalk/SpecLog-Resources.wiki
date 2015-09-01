@@ -1,22 +1,22 @@
-The navigator is a [[Tool Widget]] to overview, zoom and navigate a workspace. It shows the part of the workspace currently used by card and what part of the current workspace is currently displayed on the tab. The navigator tool widget can be resized freely, to provide a better overview of the currently used workspace.
+The **Navigator** [[widget|Tool Widget]] provides an overview of the current workspace, and allows you to zoom and navigate within the workspace. The area of the workspace currently displayed in the workspace [[tab]] is indicated with a rectangle. 
 
 [[/ScreenShots/NavigatorToolWidget.png]]
 
-### Zooming the workspace to the used workspace area and to full scale (100%)
+Resize the navigator by dragging the bottom corners of the widget.
 
-To quickly zoom to the used workspace area, use the icon in the lower left corner of the navigator: [[/ScreenShots/NavigatorZoomToUsedWorkspaceIcon.png]]  
-You can also use the "Home" button to zoom to the used workspace area.
+### Zooming
 
-To zoom to full scale (100%), use the icon in the lower right corner of the navigator: [[/ScreenShots/NavigatorZoomToFullScaleIcon.png]]  
-When pressing "End" and the workspace is selected/focused, the workspace will zoom to full scale/100% at the current mouse cursor position.
+Use the slider below the overview to zoom in or out of the workspace in the current tab.
 
-### Displaying relations between requirements
+Click on [[/ScreenShots/NavigatorZoomToUsedWorkspaceIcon.png]] or press the Home key to set the zoom level so that all cards in the workspace are displayed.
 
-You can turn on and off the display of relations through the navigator tool widget menu "Hide relations/Show relations".
+Click on [[/ScreenShots/NavigatorZoomToFullScaleIcon.png]] to set the zoom level to maximum, zooming in to the centre of the current view. Press the End key to zoom in to the current mouse position in the current workspace view (not in the navigator).
+
+### Displaying Relationships between Requirements
+
+Select **Hide/Show relations** from the navigator's menu to toggle whether connectors between related requirements are displayed in the workspace view.
 
 <a id="HighContrast"></a>
-### Enabling high contrast mode
+### High Contrast Mode
 
-For better readability of text when displaying on a video beamer, a high-contrast mode can be enabled through the navigator tool widget menu "Turn on High Contrast Mode/Turn off High Contrast Mode".
-
-The high-contrast mode stays only active for the current session.
+Select **Turn on/Turn off High Contrast Mode** from the navigator's menu to toggle high contrast mode. Enable high contrast mode for better readability when displaying workspaces using a video projector. High contrast mode only remains active for the current session.
