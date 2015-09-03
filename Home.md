@@ -4,7 +4,7 @@
 
 [[New in version 1.16]]  
 [[Installation and Configuration]]  
-[[Table of contents|Contents]]  
+[[Table of Contents|Contents]]  
 [[Getting Started]]
 
 To download the latest SpecLog release, visit [[http://www.speclog.net/download]]
