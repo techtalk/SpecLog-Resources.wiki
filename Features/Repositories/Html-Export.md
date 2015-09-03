@@ -45,26 +45,19 @@ To export your repository to HTML:
 <a id="PeriodicExport"></a>
 ###Periodic requirement export from the server
 
-The SpecLog server can periodically export the current version of the repository as Html.
-This allows to offer a read-only version of the repository to users not using the SpecLog client (e.g. through a web server).
-The export is performed through a plugin, that runs on the SpecLog server.
+The SpecLog server can periodically export the current version of the repository as HTML. Users without access to SpecLog can then access a read-only version, e.g. on a web server. 
 
-To configure and enable the plugin:
+The HTML export is performed by a plugin on the SpecLog server. To configure and enable the plugin:
 
-1. Open [[/ScreenShots/ManageRepositoriesCommand.png]] from the main menu and connect to the server hosting the repository that you want to publish
-2. Select "Configure plugins" for the desired repository
-
+1. Select **Manage repositories** from the main menu and connect to the server hosting the repository that you want to publish.
+2. Select **Configure plugins** for the desired repository:  
 [[/ScreenShots/ManageRepositoriesConfigurePlugins.png]]
-
-3. Select "Configure" for the `SpecLog.HtmlExportPlugin`
-
+3. Locate the `SpecLog.HtmlExportPlugin` plugin and select **Configure** from its menu:  
 [[/ScreenShots/ManageRepositoriesPluginConfigurationHtml.png]]
-
-4. Configure the output folder for the export and the interval (in minutes), and enable the plugin.
-
+4. Check the **Enable plugin** check box, select the **Output Folder** and enter the **Generation Interval** (in minutes) to determine the frequency of the export.  
 [[/ScreenShots/HtmlExportPluginConfiguration.png]]
 
-Note that the SpecLog service user account requires access permissions (NTFS, file sharing) to be able to write to the specified output folder.
+**Note:** The SpecLog service user's account requires access permissions (NTFS, file sharing) to be able to write to the output folder.
 
 ###Searching in exported requirements
 
