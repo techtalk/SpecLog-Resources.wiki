@@ -43,7 +43,7 @@ To export your repository to HTML:
 1. Click on **Export**. Your repository is exported to the selected file and opened in your default browser.
 
 <a id="PeriodicExport"></a>
-###Periodic requirement export from the server
+###Exporting HTML at Regular Intervals
 
 The SpecLog server can periodically export the current version of the repository as HTML. Users without access to SpecLog can then access a read-only version, e.g. on a web server. 
 
@@ -59,16 +59,13 @@ The HTML export is performed by a plugin on the SpecLog server. To configure and
 
 **Note:** The SpecLog service user's account requires access permissions (NTFS, file sharing) to be able to write to the output folder.
 
-###Searching in exported requirements
+###Searching in Exported Requirements
 
-You can full text search in the requirement titles and other fields (Actor, Goal, Value, Title, Acceptance Criteria).
-Requirements that match in the title are displayed first in the result list, with the matching part highlighted. Other matching requirements are listed below.
+A full text search is available to search for entries in requirement fields (Actor, Goal, Value, Title) and acceptance criteria. Hits containing the search term in the field defined as the header in the [[card templates|Customize-Card-Templates]] are listed first and the search term is highlighted.
 
-###Customizing Html export
+###Customising the HTML Export
 
-Currently there is no possibility for customizing the Html export. However, we've published the source code of the Html export plugin in a tutorial for developing custom SpecLog plugins:
-The [tutorial is published on GitHub](https://github.com/techtalk/SpecLog-Resources-PluginSample), consisting of a step-by-step description as well as git repository, that contains individual commits for each step.
-
+Customising the HTML export is not currently possible in SpecLog, but you can create your own HTML export plugin to customise the output. The source code for the default HTML export plugin and a tutorial covering the development of custom SpecLog plugins is available on [GitHub](https://github.com/techtalk/SpecLog-Resources-PluginSample). This includes a step-by-step description and a git repository containing the individual commits for each step in the process.
 
 ###Further evolution of this feature
 
