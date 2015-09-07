@@ -11,7 +11,7 @@ Use the widgets toolbar to hide/show individual widgets:
 
 [[/ScreenShots/ToolWidgetsToolBar.png]]
 
-Click on an widget's name to toggle whether it is displayed or not.
+Click on a widget's name to toggle whether it is displayed or not.
 
 The sate of each widget is stored for each type of tab ([[workspace]], [[search list]], [[requirement details|Acceptance-Criteria]]) in the local repository file and restored when reopening the repository. Note that the **[[Navigator|navigator-tool-widget]]** and **[[New Requirement|new-requirement-tool-widget]]** widgets are only available for workspaces, and unavailable widgets are automatically disabled.
 
