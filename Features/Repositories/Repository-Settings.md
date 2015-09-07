@@ -1,9 +1,8 @@
-The repository settings dialog is opend from the main menu using the [[/ScreenShots/MainMenuRepositorySettings.png]] command:
-
+To view and change the repository settings, select **Repository settings** from the main menu. The **Repository settings** dialogue is displayed:  
 [[/ScreenShots/RepositorySettingsDialog.png]]
 
-* __Card templates__ opens the [[card template editor|Customize-Card-Templates]].
-* __Repository language__ influences the default language of [[Gherkin files|Gherkin-parsing-language]], [[searching for requirements|Requirements-Tool-Widget]] and [[spell checking|Spell-Checking]].
-* __[[Clone as stand-alone|clone-repository]]__ creates a copy of the repository.
-* __[[Gherkin stats plugins|Gherkin-stats-plugin]]__ allows configuring test excetion feedback for the repository.
-* __Allow anonymous reporting__ enables sending anonymous usage and error information to TechTalk, which can help to improve SpecLog.
+* **Card templates:** Click on **Edit** to opens the [[card template editor|Customize-Card-Templates]] where you can customise the card templates in your repository.
+* **Repository language:** Click on **Edit** to change the default language used by [[Gherkin files|Gherkin-parsing-language]], [[the requirements search|Requirements-Tool-Widget]] and the [[spellchecker|Spell-Checking]].
+* **[[Clone as stand-alone|clone-repository]]:** Click on **Save as** to create a copy of the current repository.
+* **[[Gherkin stats plugins|Gherkin-stats-plugin]]:** Click on **Configure** to configure test excecution feedback for the repository.
+* **Allow anonymous reporting:** Check this option to send anonymous usage and error information to TechTalk, to help us improve SpecLog.
