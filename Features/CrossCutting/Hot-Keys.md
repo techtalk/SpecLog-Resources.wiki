@@ -19,32 +19,33 @@ The following hotkeys are available when viewing a [[workspace]].
 
 ###Requirement Details
 
-The following hot-keys are recognized, when the current tab is a [[requirement]] detail.
+The following hotkeys are available when viewing a [[requirement's|requirement]] details.
 
 <table>
-<tr><th>Hot-Key</th><th>Action</th></tr>
-<tr><td>Ctrl-F4</td><td>Close current requirement detail</td></tr>
-<tr><td>Ctrl-Tab</td><td>Cycle to next tab</td></tr>
-<tr><td>Shift-Ctrl-Tab</td><td>Cycle to previous tab</td></tr>
-<tr><td>Ctrl-F</td><td>Filter acceptance criteria and Gherkin</td></tr>
-<tr><td>Ctrl-N</td><td>Add new acceptance criterion</td></tr>
+<tr><th>Hotkey</th><th>Action</th></tr>
+<tr><td>Ctrl+F4</td><td>Close current tab</td></tr>
+<tr><td>Ctrl+Tab</td><td>Switch to next tab</td></tr>
+<tr><td>Shift+Ctrl+Tab</td><td>Switch to previous tab</td></tr>
+<tr><td>Ctrl+F</td><td>Search in and filter acceptance criteria and Gherkin files</td></tr>
+<tr><td>Ctrl+N</td><td>Add new acceptance criterion</td></tr>
 </table>
 
 ###Requirements Tool Widget
 
-The following hot-keys are recognized, when the [[requirements tool widget]] is focused.
+The following hotkeys are available when the **[[Requirements|requirements tool widget]]** widget has focus.
 
 <table>
-<tr><th>Hot-Key</th><th>Action</th></tr>
-<tr><td>Ctrl-F</td><td>Filter list of requirements</td></tr>
-<tr><td>Del</td><td>Delete selected requirements from repository</td></tr>
+<tr><th>Hotkey</th><th>Action</th></tr>
+<tr><td>Ctrl+F</td><td>Activate the search field to search for and filter requirements</td></tr>
+<tr><td>Del</td><td>Delete selected requirements from the repository (use Ctrl and Shift to select multiple requirements in the list)</td></tr>
 </table>
 
 ###Workspace Tool Widget
 
-The following hot-keys are recognized, when the [[workspaces tool widget]] is focused.
+The following hotkeys are available when the **[[Workspaces|workspaces tool widget]]** widget has focus.
 
 <table>
-<tr><th>Hot-Key</th><th>Action</th></tr>
-<tr><td>Ctrl-F</td><td>Filter list of workspaces</td></tr>
+<tr><th>Hotkey</th><th>Action</th></tr>
+<tr><td>Ctrl+F</td><td>Activate the search field to search for and filter workspaces</td></tr>
+<tr><td>Del</td><td>Delete selected workspaces from the repository (use Ctrl and Shift to select multiple requirements in the list)</td></tr
 </table>
