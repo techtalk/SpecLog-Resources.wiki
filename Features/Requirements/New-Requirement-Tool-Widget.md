@@ -1,14 +1,11 @@
-You can use the new requirement [[Tool Widget]] to create new requirements and configure the structure of requirements:
+Use the **New Requirement** [[widget|Tool Widget]] to add new requirements to your workspaces and to configure the card templates used by requirements.
 
 [[/ScreenShots/NewRequirementToolWidget.png]]
 
-To create new requirements, drag a card on a workspace or double-click on a card to place a new requirement on the workspace.
+To add new requirements, drag a requirement type in the widget to a workspace or double-click on a requirement type.
 
-Use [[Customize Card Templates]] to change requirement types you want to use in the repository.
+Select **[[Edit card templates|Customize Card Templates]] from the widget's menu to customise the requirement types you used by your repository.
 
-### Automatically arranging new requirements
+### Automatically Adding Refinements
 
-When editing a requirement on a workspace, and pressing __Ctrl-N__, SpecLog will create a new requirement card aligned under the requirement card currently edited.
-The type of the newly created requirement card is the specified refinement type of the currently edited requirement.
-
-This is useful when documenting [[story maps|story-map]] in SpecLog.
+If a requirement on the workspace is selected, press Ctrl+N to add a new refinement below the selected card. The new requirement is of the type defined as the selected requirement type's refinement in the card template. If no requirement is selected, Ctrl+N adds a new top-level requirement instead (i.e. the top-most requirement in the list).
