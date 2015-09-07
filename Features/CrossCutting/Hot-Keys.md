@@ -6,7 +6,7 @@ SpecLog includes a number of keyboard shortcuts, many of which are context-speci
 <tr><td>Ctrl+F4</td><td>Close current tab</td></tr>
 <tr><td>Ctrl+Tab</td><td>Switch to next tab</td></tr>
 <tr><td>Shift+Ctrl+Tab</td><td>Switch to previous tab</td></tr>
-
+</table>
 
 ###Workspace
 The following hotkeys are available when viewing a [[workspace]].
