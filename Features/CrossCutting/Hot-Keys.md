@@ -1,13 +1,18 @@
-SpecLog includes a number of context-specific keyboard shortcuts.
+SpecLog includes a number of keyboard shortcuts, many of which are context-specific.
+
+### General Shortcuts
+<table>
+<tr><th>Hotkey</th><th>Action</th></tr>
+<tr><td>Ctrl+F4</td><td>Close current tab</td></tr>
+<tr><td>Ctrl+Tab</td><td>Switch to next tab</td></tr>
+<tr><td>Shift+Ctrl+Tab</td><td>Switch to previous tab</td></tr>
+
 
 ###Workspace
 The following hotkeys are available when viewing a [[workspace]].
 
 <table>
 <tr><th>Hotkey</th><th>Action</th></tr>
-<tr><td>Ctrl+F4</td><td>Close current workspace</td></tr>
-<tr><td>Ctrl+Tab</td><td>Switch to next tab</td></tr>
-<tr><td>Shift+Ctrl+Tab</td><td>Switch to previous tab</td></tr>
 <tr><td>Home</td><td>Zoom out and display all cards on the workspace</td></tr>
 <tr><td>End</td><td>Zoom in to 100% at current mouse position</td></tr>
 <tr><td>Ctrl+N</td><td>Add a new requirement to the workspace. If a card is selected, a refinement is added for the card, otherwise the default (top-most) requirement type is added.</td></tr>
@@ -23,10 +28,7 @@ The following hotkeys are available when viewing a [[requirement's|requirement]]
 
 <table>
 <tr><th>Hotkey</th><th>Action</th></tr>
-<tr><td>Ctrl+F4</td><td>Close current tab</td></tr>
-<tr><td>Ctrl+Tab</td><td>Switch to next tab</td></tr>
-<tr><td>Shift+Ctrl+Tab</td><td>Switch to previous tab</td></tr>
-<tr><td>Ctrl+F</td><td>Search in and filter acceptance criteria and Gherkin files</td></tr>
+<tr><td>Ctrl+F</td><td>Activate the search field to search for and filter acceptance criteria and Gherkin files</td></tr>
 <tr><td>Ctrl+N</td><td>Add new acceptance criterion</td></tr>
 </table>
 
