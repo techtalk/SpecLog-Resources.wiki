@@ -1,51 +1,52 @@
-You can use the requirements [[Tool Widget]] to work with [[requirements|Requirement]] in SpecLog:
+The **Requirements** [[widget|Tool Widget]] provides access to the following functions for to work with [[requirements|Requirement]] in SpecLog:
 
-* list and [[filter|Query-Expressions]] existing requirements
-* open existing requirements (through the menu or through double-click)
-* delete (multiple) existing requirements
-* drag (multiple) requirements to the workspace (drag from tool widget on workspace surface if currently opened tab is a workspace)
-* drag requirements as parent or child of another requirement (drag from tool widget to parent or child area of a requirement, if currently opened tab is displaying the details of that requirement)
+* Open existing requirements, either by double-clicking or from the requirement's menu
+* List and [[filter|Query-Expressions]] existing requirements
+* Delete (multiple) existing requirements (use Ctrl and Shift to select multiple requirements)
+* Drag (multiple) requirements to a workspace to add them to the workspace
+* Drag requirements to the **+NEW REFINEMENT** or **+NEW REQUIREMENT** buttons in the requirement details to define a parent or child relationship with the currently displayed requirement
 
 [[/ScreenShots/RequirementsToolWidgetItemMenu.png]]
 
-You can also select multiple requirements in requirements tool widget (holding shift to select a range or ctrl to select individual requirements):
+### Selecting Multiple Entries
+You can also select multiple requirements in **Requirements** widget. Ctrl+Click to select individual requirements. Click on a requirement and then Shift+Click on another requirement to select all requirements between the two:
 
 [[/ScreenShots/RequirementsToolWidgetItemMenuMultipleSelected.png]]
 
 <a id="Filtering"></a>
-###Filtering requirements
+###Filtering Requirements
 
-The requirements tool widget displays all requirements of the repository by default. You can filter the list of displayed requirements by entering a search phrase, that conforms to the [[Lucene query syntax for requirements|Query-Expressions]] (Ctrl-F).
+The **Requirements** widget displays all requirements in your repository by default. Use the search field  (Ctrl+F) at the top of the widget to filter the list to only include those requirements that match your search term. You can define complex queries using the SpecLog's [[query syntax|Query-Expressions]].
 
-Requirements not matching the search criteria are faded on the [[Workspace]] and in the [[Navigator Tool Widget]]:
+Requirements on the current [[workspace]] and in the **[[Navigator|navigator-tool-widget]]** that match your search search criteria highlighted, whereas those that do not meet your criteria are faded out:
 
 [[/ScreenShots/RequirementsToolWidgetSearch.png]]
 
-The requirements tool widget shows the total number of requirements as well as the number of requirements currently listed through the filter expression, together with the estimate sum in the footer:
+The **Requirements** widget displays the total number of requirements and the number of requirements that match your search term as well as the estimates in the footer:
 
 [[/ScreenShots/RequirementsToolWidgetFooter.png]]
 
-###Search lists
+###Search Lists
 
-You can also open a dedicated [[Search list]] for requirements through the requirements tool widget with "New List":
+You can also open a dedicated [[Search list]] to search for requirements. A search list displays more detailed information on the requirements that match your search criteria.
+To open a search list, select **New List** from the **Requirement** widget's menu:
 
 [[/ScreenShots/RequirementsToolWidgetSearchList.png]]
 
 
 <a id="HierarchicalDisplay"></a>
-###Hierarchical display
+###Displaying the Requirement Hierarchy
 
-Requirements can be also displayed hierarchically through selecting "Show refinement tree":
+Select **Show refinement tree** from the **Requirement** widget's menu to display requirements in the **Requirement** widget hierarchically:
 
 [[/ScreenShots/RequirementsToolWidgetHierarchy.png]]
 
-A root node is displayed for [[each requirement type configured for the repository|Customize-Card-Templates]]. The top level of each root node lists all requirements that do not 
-have a parent of the same type assigned.
+A root node is displayed for various requirement types. The root nodes list all requirements that do not have a parent of the same type. The **All requirement roots** node lists all requirements that do not have a parent.
 
-An additional root node _All requirements_ is always displayed. The top level of this root node lists all requirements that do not have parent of any type assigned.
+Click on the small arrows to expand the tree view and drill down the hierarchy.
 
-###Editing requirement tags
+###Viewing and Editing Requirement Tags
 
-You can display and edit tags attached to requirements through the requirements tool widget:
+Click on the tag icon ([[/ScreenShots/TagIcon.png]]) to display and edit a requirement's tags:
 
 [[/ScreenShots/RequirementsToolWidgetTags.png]]
