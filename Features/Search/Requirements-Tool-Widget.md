@@ -1,4 +1,4 @@
-The **Requirements** [[widget|Tool Widget]] provides access to the following functions for to work with [[requirements|Requirement]] in SpecLog:
+The **Requirements** [[widget|Tool Widget]] provides access to the following functions for [[requirements|Requirement]] in SpecLog:
 
 * Open existing requirements, either by double-clicking or from the requirement's menu
 * List and [[filter|Query-Expressions]] existing requirements
