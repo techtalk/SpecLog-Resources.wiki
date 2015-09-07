@@ -1,5 +1,5 @@
-Stand-alone [[repositories|Repository]] are stored in a single local file. Only one client at a time can open and modify a stand-alone repository.  
+Stand-alone [[repositories|Repository]] are stored in a single local file. A stand-alone repository can only be opened by a single client at once.  
 
-To create a new repository use the [[Create Repository]] command from the main menu.
+Select **[[Create Repository]]** from the main menu to create a new repository. Leave the *Create as shared repository** option unchecked to create a stand-alone repository. 
 
-A stand-alone repository can be published any time as a [[Shared Repository]] to a SpecLog server using the [[Publish Repository]] command from the main menu.
+You can publish a stand-alone repository to a SpecLog server as a [[shared repository]]. To do so, select **Publish repository** from the main menu. More information on publishing a stand-alone repository can be found [[here|Publish repository]].
