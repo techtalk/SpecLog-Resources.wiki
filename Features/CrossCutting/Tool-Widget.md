@@ -4,12 +4,14 @@ SpecLog includes four widgets that can be opened and closed from the widgets too
 * [[Workspaces|Workspaces Tool Widget]]: Use this widget to list, search for, open, rename, delete and add new workspaces
 * [[Requirements|Requirements Tool Widget]]: Use this widget to list, search for, open and tag requirements, as well as to drag requirements to a workspace open a new [[Search List]]
 
+<a id="OpenClose">
+###Opening and Closing Widgets</a>
+
 Use the widgets toolbar to hide/show individual widgets:
 
 [[/ScreenShots/ToolWidgetsToolBar.png]]
 
-<a id="OpenClose">
-###Opening and Closing Widgets</a>
+Click on an widget's name to toggle whether it is displayed or not.
 
 The sate of each widget is stored for each type of tab ([[workspace]], [[search list]], [[requirement details|Acceptance-Criteria]]) in the local repository file and restored when reopening the repository. Note that the **[[Navigator|navigator-tool-widget]]** and **[[New Requirement|new-requirement-tool-widget]]** widgets are only available for workspaces, and unavailable widgets are automatically disabled.
 
