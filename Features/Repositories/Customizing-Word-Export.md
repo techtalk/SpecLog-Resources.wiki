@@ -1,10 +1,9 @@
-You can customize the [[Word Export]] through a template Word document.
+You can customize the output when exporting a repository to [[Word|Word Export]] by creating your own Word document to serve as a template.
 
-SpecLog comes with two example templates, that are located in _SpecLog Program Directory_\Client\Word:
+The easiest way to build your own template is to customise one of the standard templates. SpecLog includes two templates located in the \Client\Word\ directory of your SpecLog installation:
+* DefaultWordTemplate.docx: Exports requirements using heading styles
+* DoubleRowTableTemplate.docx: Exports requirements using tables
 
-* DefaultWordTemplate.docx exports requirements using heading styles
-* DoubleRowTableTemplate.docx exports requirements using tables
+The content placeholders used by the documents are Word merge fields.
 
-Content place holders are Word merge fields. The easiest way to build your own template is to customize one of the standard templates.
-
-The Word export currently does not support to take a requirement hierarchy into consideration for formatting.
+**Note:** The Word export is not able to take the requirement hierarchy into consideration for formatting purposes.
