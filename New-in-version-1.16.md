@@ -1,4 +1,5 @@
- Version 1.16.6, released on 13th of July 2015
+Version 1.16.6, released on 13th of July 2015
+Version 1.16.8, released on 8th of September 2015
 ***
 
 ##New features
@@ -19,6 +20,7 @@
 * Fixed: Remove formatting doesn't remove bulleted lists from AC body fields
 * Fixed: Remove formatting for AC body does not set the font to the correct default font
 * Fixed: Fixed the broken "Learn more" link for the SpecLog.ServerGherkinStats plugin
+* Fixed: Exception when opening a repository with an opened, nameless workspace
 * Improvement: Increased the clickable area of the **Estimate** field on requirement cards
 
 ##Upgrading the server and client
