@@ -47,7 +47,7 @@ The following Boolean operators are available to combine search criteria:
 **Note:** Multiple search terms **must** be linked with a Boolean operator.
 
 ###Searching for Phrases
-To search for a particular phrase containing spaces, include the phrase in quotation marks, e.g. `goal:"Increase sales".
+To search for a particular phrase containing spaces, include the phrase in quotation marks, e.g. `goal:"Increase sales"`.
 
 #####Search Examples
 |Search Query|Search Result|
