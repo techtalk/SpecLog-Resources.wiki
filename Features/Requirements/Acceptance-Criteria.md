@@ -16,14 +16,6 @@ Press Ctrl+N or click on **ADD CRITERION** to add a new acceptance criterion:
 
 [[/ScreenShots/AcceptanceCriteria.png|alt=Acceptance criteria displayed in requirement details]]
 
-#### Changing the order of acceptance criteria
-
-To rearrange the order of acceptance criteria, drag-and-drop them with the mouse using the gray border on the left side of each acceptance criterion.
-
-#### Adding attachments
-
-Click on the small triangle to the right of a criterion and select **Attach file** to add [[attachments to acceptance criteria|File Attachments For Acceptance Criteria]]. You can also paste the contents of your clipboard (Ctrl+V) to the body text.
-
 ### Viewing acceptance criteria
 
 Select **EXPAND ALL** or **COLLAPSE ALL** to view or hide the body of all acceptance criteria. You can also expand acceptance criteria individually using the "+" and "-" icon next to the title.
@@ -31,6 +23,14 @@ Select **EXPAND ALL** or **COLLAPSE ALL** to view or hide the body of all accept
 To change the size of the font used by acceptance criteria, click on the corresponding icon in the header: [[/ScreenShots/AcceptanceCriteriaResizeIcon.png|alt=Acceptance criteria resize icon]]
 
 Click on [[/ScreenShots/AcceptanceCriteriaFullscreenIcon.png|alt=Acceptance criteria resize icon]] above the requirement card to hide the left side of the screen and display the acceptance criteria in full screen mode.
+
+#### Changing the order of acceptance criteria
+
+To rearrange the order of acceptance criteria, drag-and-drop them with the mouse using the gray border on the left side of each acceptance criterion.
+
+#### Adding attachments
+
+Click on the small triangle to the right of a criterion and select **Attach file** to add [[attachments to acceptance criteria|File Attachments For Acceptance Criteria]]. You can also paste the contents of your clipboard (Ctrl+V) to the body text.
 
 ### <a id="FilterAcceptanceCriteria"></a>Filtering acceptance criteria
 
