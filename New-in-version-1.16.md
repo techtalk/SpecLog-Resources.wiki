@@ -1,5 +1,5 @@
 Version 1.16.6, released on 13th of July 2015  
-Version 1.16.8, released on 8th of September 2015
+Version 1.16.8, released on 8th of September 2015  
 Version 1.16.21, released on 29th of September 2015
 ***
 
