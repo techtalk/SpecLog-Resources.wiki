@@ -37,7 +37,8 @@ Requirements in the `Description` field in JIRA are assigned to SpecLog fields b
 
 #### Transferring Acceptance Criteria from JIRA to SpecLog
 
-**Warning**: The current release (v1.15) does not support acceptance criteria added or deleted in JIRA. Acceptance criteria must be defined in SpecLog, and only previously synchronised acceptance criteria can be edited in JIRA. Adding or deleting acceptance criteria in JIRA may cause data to be lost in SpecLog.
+**Warning**: You cannot add or remove acceptance criteria in JIRA due to how they are formatted in JIRA as plain text. Doing so can cause issues with the allocation of attachments to acceptance criteria in SpecLog.
+Acceptance criteria must be added or removed in SpecLog. You can however edit the contents of previously synchronised acceptance criteria in JIRA.
 
 Acceptance criteria in the `Description` field are transferred to SpecLog as follows:
  
