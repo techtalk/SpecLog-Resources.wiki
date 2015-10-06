@@ -1,4 +1,4 @@
-When installing SpecLog, you will be asked whether you want to submit anonymous usage statistics to help imporve SpecLog.
+When installing SpecLog, you will be asked whether you want to submit anonymous usage statistics to help improve SpecLog.
 
 To review and change this setting after installation, select **Repository settings** from the main menu. The option is called **Allow (anonymous) usage reporting**.
 
