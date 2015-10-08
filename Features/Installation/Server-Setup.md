@@ -25,7 +25,7 @@ You can install SpecLog using the installer wizard or by copying the files from 
 ````>SpecLog.ServerManager.exe initialize http://myserver:4242 /connection:"Data Source=MyServer;Database=SpecLog;Trusted_Connection=True"````
 
   - The first parameter is the URL of the SpecLog server service (e.g http://mySpecLogServerUrl:4242) that is written to the `admin.sltoken` file that is generated when initializing the server database.
-  The SpecLog server service URL is configured in step 4. 
+  The SpecLog server service URL is configured in step 5. 
   If you change the server URL later, you can update the generated `admin.sltoken` file manually.
   - The second parameter (`/connection:`) specifies a [a standard ASP.NET connection string for SQL Server](http://www.connectionstrings.com/sql-server/). The SQL server needs to be installed already and running.
   The user specified in the connection string needs to have admin permissions on the SQL server.
