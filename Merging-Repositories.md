@@ -7,7 +7,7 @@ You can also export a subset of requirements to a new repository, which you can 
 The following restrictions apply:
 
 * You cannot import a repository into itself
-* You cannot re-import a repository to update the requirements previously imported from that repository. New workspaces and requirements are added each time a repository is imported.
+* You cannot re-import a repository to update the requirements previously imported from that repository. The requirements in the source repository are always added as new requirements on new workspaces each time a repository is imported.
 * The card templates used by the two repositories must be identical. If you are using [[customised card templates|customize card templates]], you can duplicate the template between repositories as follows:
   1. Open the repository containing the customised card template.
   1. Select **Edit card templates** from the **New Requirement** widget's menu.
