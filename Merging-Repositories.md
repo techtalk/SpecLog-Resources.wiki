@@ -48,4 +48,4 @@ To do so:
 1. Click on **Export**.
 1. The selected requirements are exported to the target file. If you have filtered requirements using search criteria in either the **Requirements** widget or a search list, matching requirements are exported on each workspace they are assigned to.
 
-You can then import this repository into your target repository.
+You can then import this repository into your target repository as described above.
