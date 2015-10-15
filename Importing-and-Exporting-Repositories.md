@@ -1,6 +1,6 @@
 ##Exporting Repositories
 
-You can export a repository or a subset of its requirements to a [[standalone repository|stand-alone-repository]]. You can export a repository for archiving purposes or in order to export the resulting repository into another repository. For more information on exporting repositories and merging repositories, see [[Merging Repositories]].
+You can export a repository or a subset of its requirements to a [[standalone repository|stand-alone-repository]]. You can export a repository for archiving purposes or in order to import the resulting repository into another repository. For more information on exporting repositories and merging repositories, see [[Merging Repositories]].
 
 You can also export SpecLog repositories to the following file formats:
 * [[Excel|Excel-ImportExport#exporting-to-excel]]: Exports all requirements and acceptance criteria as an Excel file. Attachments (e.g. images, Gherkin files) are not included in the export. Excel files can be imported into SpecLog.
