@@ -33,7 +33,7 @@ To import a repository:
 1. The name of imported workspaces is preceded by the “Imported: “ suffix. Rename your imported workspaces as desired.
 
 ##Merging a Subset of Requirements
-You can export a subset of requirements to a new repository, allowing you to import only those requirements and workspaces you require.
+You can export a subset of requirements to a new repository, either for archiving purposes or so you can import only those requirements and workspaces you require into another repository.
 
 To do so:
 
