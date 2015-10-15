@@ -24,7 +24,8 @@ The client license is delivered as a license key, and is valid for a single pers
 ####Registering a Client License
 To register a client license:
 
-1. Ensure that no [[user token files|user token file]] (`.sltoken` extension) are located in the client's `%AppData%\SpecLog\Tokens` directory. If files are present, move them to another directory.
+1. Ensure that no [[user token files|user token file]] (`.sltoken` extension) are located in the client's `%AppData%\SpecLog\Tokens` directory. If files are present, move them to another directory.  
+  **Note:** Token files are not removed when uninstalling SpecLog.
 1. Start the SpecLog client. The license key registration dialog is displayed:
 [[/ScreenShots/ClientLicenseKeyEntryDialog.png|alt=Client license key entry dialog]]
 1. Enter the name of the licensee in the *Issued to* field and the license key in the *License key* field.  
