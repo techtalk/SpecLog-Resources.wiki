@@ -36,6 +36,6 @@ To import an Excel file:
 The following rules are applied when importing an Excel file:
 * Requirements require at least a `Type` or `ID` to be imported. All other values are optional.
 * Requirements without an ID or with a duplicate ID are assigned a new ID automatically. You cannot overwrite/update existing requirements by importing.
-* If a requirement's type does not match one of the types in the repository (defined in the [[card templates|Customize-Card-Templates]]), the requirements is added as the default requirement type (the first card type defined in the card templates).
+* If an imported requirement's type does not match one of the types in the target repository (defined in the [[card templates|Customize-Card-Templates]]), the requirement is added as the default requirement type (the first card type defined in the card templates).
 * Requirements are always imported into a new workspace. If you import an Excel file containing requirements on a workspace with the same name as an existing workspace in your repository, a new workspace is added with the same name and the suffix "(1)", and the requirements are imported into the new workspace. You can move requirements to existing workspaces after importing to merge the workspaces.
 * Columns in the Excel sheet are mapped to fields in SpecLog based on the name of the column (as when exporting requirements).
