@@ -8,7 +8,7 @@ The following restrictions apply:
 
 * You cannot import a repository into itself
 * You cannot re-import a repository to update the requirements previously imported from that repository. The requirements in the source repository are always added as new requirements on new workspaces each time a repository is imported.
-* The card templates used by the two repositories must be identical. If a requirement's type does not match one of the types in the repository (defined in the [[card templates|Customize-Card-Templates]]), the requirements is added as the default requirement type (the first card type defined in the card templates). If you are using [[customised card templates|customize card templates]], you can duplicate the template between repositories as follows:
+* The card templates used by the two repositories must be identical. If an imported requirement's type does not match one of the types in the target repository (defined in the [[card templates|Customize-Card-Templates]]), the requirement is added as the default requirement type (the first card type defined in the card templates). If you are using [[customised card templates|customize card templates]], you can duplicate the template between repositories as follows:
   1. Open the repository containing the customised card template.
   1. Select **Edit card templates** from the **New Requirement** widget's menu.
   1. Switch to the **XML editor** tab in the **Edit card templates** dialog and copy the XML contents to the clipboard (Ctrl+A, Ctrl+C). 
