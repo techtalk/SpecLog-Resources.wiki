@@ -4,3 +4,26 @@ When installing the SpecLog server, two command line tools are installed that yo
 
 To display help on the command line tool, run the corresponding tool from the command line using the `help` option, e.g. (for the TFS tool):  
 `>SpecLog.TfsPlugin.TestClient.exe help`
+
+##TFS Test Parameters
+`SpecLog.TfsPlugin.TestClient.exe` supports the following parameters:
+
+[*] `<tfsURL>` (**required**): The URL of your TFS server, e.g. `https://tfs.location/tfs`
+[*] `/userName:<user>`: The name of the user to test the connection with. If not specified, the current Windows user is used.
+[*] `/userDomain:<domain>`: The user's domain.
+[*] `/password:<password>`: The user's password.
+
+**Example:**
+`SpecLog.TfsPlugin.TestClient.exe https://MyTFS.location/tfs /username:John /userDomain:DOMAIN /password:P@55w0rD1234`
+
+##JIRA Test Parameters
+`SpecLog.JiraPluginV2.TestClient.exe` supports the following parameters:
+
+[*] `<jiraURL>` (**required**): The URL of your JIRA server, e.g. `https://MySite.atlassian.net`
+[*] `<projectCode>` (**required**): The JIRA project's code.
+[*] `<userName>` (**required**): The name of the user to test the connection with.
+[*] `<password>` (**required**): The user's password.
+[*] `/issueType:<issue>`: The name of the issue type in JIRA that SpecLog entries are synchornised with. The default value is `UserStory`.
+
+**Example:**
+`SpecLog.JiraPluginV2.TestClient.exe https://MySite.tlassian.net MyCode John P@55w0rD1234`
