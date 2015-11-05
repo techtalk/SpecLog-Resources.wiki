@@ -5,7 +5,7 @@
 
 * [[Merge repositories|merging repositories]] by importing one repository into another
 
-##Bugfixes and small improvements
+##Bugfixes
 
 * Fixed logging of JIRA error messages
 * Exception when trying to delete a shared repository on the server with Gherkin scenario statistics in the database
