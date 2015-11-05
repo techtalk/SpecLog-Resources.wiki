@@ -14,7 +14,7 @@
 
 ##Upgrading the server and client
 
-This release does not require the server database schema to be upgraded. Please refer to the section on [[upgrading SpecLog|Upgrade-Installation]] for further details. Note that you do not need to perform steps 7-9 of the server upgrade (upgrading the database).
+This release does not require the server database schema to be upgraded. Please refer to the section on [[upgrading SpecLog|Upgrade-Installation]] for further details. Note that you do not need to perform steps 7-9 of the server upgrade (upgrading the database) when upgrading from SpecLog 1.16.
 
 ##Upgrading from older releases than v1.16 
 Please review all release notes from [[previous releases|Previous-Versions]]!
