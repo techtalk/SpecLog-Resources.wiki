@@ -24,13 +24,11 @@ To import a repository:
 1. If you only want to import a subset of the requirements in your source repository, filter the requirements and export them to a standalone repository (see below).
 1. Close the source repository if necessary.
 1. Open the *target* repository, i.e. the repository you want to merge the two repositories into.
-1. If the target repository is a shared repository, click on the synchronisation widget to disable synchronisation for performance reasons before starting the import. The widget should display the status "Not connected":  
-  [[ScreenShots/SynchronizationStatusNotConnected.png]]
 1. Select **Import other repository into repository** from the menu.
 1. Select the source repository’s file. If you want to import the contents of a shared repository, you need to select the local cache of the shared repository. The local cache is created the first time you connect to a share repository.
 1. Click on **Import**. The repository is imported.
-1. Once the import is complete, re-enable synchronisation for shared repositories to update the repository on the server. An asterisk (*) is displayed next to the ID of requirements that have not yet been synchronised with the server.
-1. The name of imported workspaces is preceded by the “Imported: “ suffix. Rename your imported workspaces as desired.
+  **Note:** During the import, synchronisation is disabled automatically and re-enabled once the import process is complete. An asterisk (*) is displayed next to the ID of requirements that have not yet been synchronised with the server.
+1. The name of imported workspaces is preceded by the "Imported:" suffix. Rename your imported workspaces as desired.
 
 ##Merging a Subset of Requirements
 You can export a subset of requirements to a new repository, either for archiving purposes or so you can import only those requirements and workspaces you require into another repository.
