@@ -1,5 +1,3 @@
-**NOTE:** This page is a work in progress. This feature is not yet available in a public release of SpecLog.
-
 You can import another repository into your current SpecLog repository. The source repository’s requirements and workspaces are imported into the current repository. The layout of requirements on the imported workspaces is retained, and the import process also attempts to retain the IDs of imported requirements if possible. However if another requirement already exists with the same numeric ID, imported requirements are re-assigned the next available ID.
 
 You can also export a subset of requirements to a new repository, which you can then import into your target repository. This allows you to export a repository containing only those requirements and workspaces you want to import.
@@ -26,7 +24,7 @@ To import a repository:
 1. Open the *target* repository, i.e. the repository you want to merge the two repositories into.
 1. Select **Import other repository into repository** from the menu.
 1. Select the source repository’s file. If you want to import the contents of a shared repository, you need to select the local cache of the shared repository. The local cache is created the first time you connect to a share repository.
-1. Click on **Import**. The repository is imported.
+1. Click on **Import**. The repository is imported.  
   **Note:** During the import, synchronisation is disabled automatically and re-enabled once the import process is complete. An asterisk (*) is displayed next to the ID of requirements that have not yet been synchronised with the server.
 1. The name of imported workspaces is preceded by the "Imported:" suffix. Rename your imported workspaces as desired.
 
