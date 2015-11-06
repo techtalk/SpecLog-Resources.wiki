@@ -1,4 +1,4 @@
-**Note:** This page refers to an unreleased version of SpecLog.
+Version 1.17.5 released on 6th of November 2015
 ***
 
 ##New features
