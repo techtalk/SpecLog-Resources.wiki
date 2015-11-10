@@ -17,6 +17,7 @@ You can use specific search tags to search for a search term in particular areas
 |`value:`      |Requirements with a matching entry in the **Value** field |
 |`workspaces:` |Requirements on a matching workspace |
 |`gherkin:`    |Requirements containing the search term in a linked Gherkin file|
+|`has:`        |Returns requirements that have a specific property. See the table below for a list of options.|
 
 **Test Execution Result Values**
 <table>
@@ -26,6 +27,20 @@ You can use specific search tags to search for a search term in particular areas
 <tr><td><code>test:AllFailing</code></td><td>Requirements where all automated Gherkin scenarios are failing</td></tr>
 <tr><td><code>test:NoInformation</code></td><td>Requirements containing Gherkin scenarios with no test execution results</td></tr>
 </table>
+
+**Search Options for has: Tag**
+|Search Term|Behaviour|
+|-----------|---------|
+|attachment |Returns requirements that have attachments|
+|criteria   |Returns requirements that have acceptance criteria|
+|estimate   |Returns requirements that have an estimate|
+|file       |Returns requirements that have file attachments|
+|gherkin    |Returns requirements that have linked gherkin files|
+|image      |Returns requirements that have an image attached|
+|parent     |Returns requirements linked to a parent requirement|
+|refinement |Returns requirements that have a refinement (child)|
+|testresult |Returns requirements with test results|
+
 
 ###Wildcards
 You can use the following wildcards in your searches:
@@ -55,6 +70,7 @@ To search for a particular phrase containing spaces, include the phrase in quota
 |------------|-------------|
 |`displayId:US*`|All user stories (requirements pre-fixed with *US*)|
 |`displayId:US5`|User story *US5*|
+|`has:gherkin`|Returns all requirements linked to a Gherkin file|
 |`workspaces:Sprint1`|All requirements on the *Sprint1* workspace|
 |`tags:Ready`|All requirements with the tag *Ready*|
 |`estimate:3`|All requirements with an estimate of *3*|
