@@ -32,6 +32,8 @@ To rearrange the order of acceptance criteria, drag-and-drop them with the mouse
 
 Click on the small triangle to the right of a criterion and select **Attach file** to add [[attachments to acceptance criteria|File Attachments For Acceptance Criteria]]. You can also paste the contents of your clipboard (Ctrl+V) to the body text.
 
+**Note:** By default, only image files are listed when searching for a file to attach. Change the filter to `All files(*.*)` in the **Open** dialog to add other file types as an attachment.
+
 ### <a id="FilterAcceptanceCriteria"></a>Filtering acceptance criteria
 
 Enter a search term in the search field (shortcut: Ctrl+F) in the header to filter acceptance criteria. Any acceptance criteria not meeting your search term are hidden. Acceptance criteria where the body text contains the search term are expanded.
