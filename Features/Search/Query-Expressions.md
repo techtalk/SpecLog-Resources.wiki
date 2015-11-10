@@ -16,6 +16,7 @@ You can use specific search tags to search for a search term in particular areas
 |`title:`      |Requirements with a matching entry in the **Title** field |
 |`value:`      |Requirements with a matching entry in the **Value** field |
 |`workspaces:` |Requirements on a matching workspace |
+|`gherkin:`    |Requirements containing the search term in a linked Gherkin file|
 
 **Test Execution Result Values**
 <table>
