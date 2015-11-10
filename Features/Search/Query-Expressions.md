@@ -29,6 +29,7 @@ You can use specific search tags to search for a search term in particular areas
 </table>
 
 **Search Options for has: Tag**
+
 |Search Term|Behaviour|
 |-----------|---------|
 |attachment |Returns requirements that have attachments|
