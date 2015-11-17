@@ -39,7 +39,7 @@ To move a single requirement, click on the top of the card (where the ID and tit
 
 To move multiple requirements, select the requirements as described above, and then click on one of the selected cards and drag the cards to the desired position.
 
-###Removing Requirements from a Workspaces
+###Removing Requirements from a Workspace
 
 Removing a requirement from a workspace does not delete the requirement from the repository, nor is the requirement removed from other workspaces. To remove a requirement from a workspace:
 * Select **Delete** from the card's menu
