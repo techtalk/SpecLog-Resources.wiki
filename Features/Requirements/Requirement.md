@@ -7,15 +7,19 @@ To customize different kinds of requirements in SpecLog, use [[Customize Card Te
 
 ###Browsing requirements
 
-The [[Requirements Tool Widget]] lists all requirements contained in the [[Repository]].
+The **[[Requirements|Requirements Tool Widget]]** widget lists all requirements in your [[repository]].
 
 
 ###<a id="MappingOnWorkspaces"></a>Mapping requirements on workspaces
 
 You can map requirements on workspaces to provide a better overview of your backlog. 
 
-A requirement can be mapped on multiple (or no) workspaces, and you can map the same requirement multiple times on the same workspace. Requirements are mapped on a workspace, 
-by dragging existing requirements from the [[requirements tool widget]] on the workspace, or by dragging new requirements from the [[new requirement tool widget]].  
+A requirement can be mapped on multiple (or no) workspaces, and you can map the same requirement multiple times on the same workspace. To add a requirement to a a workspace:
+* Drag a requirement card from the **[[New Requirement|new requirement tool widget]]** widget to the desired position on the workspace
+* Double-click on a card in the **[[New Requirement|new requirement tool widget]]** widget
+* Dragging an existing requirement from the **[[Requirements|requirements tool widget]]** widget to the desired position on the workspace
+* Press Ctrl+N. If no requirement is currently in focus, a new requirement is added to the current workspace using the requirement type at the top of the **New Requirement** widget (the so-called "default" requirement). If a requirement is in focus, a new refinement is added to that requirement, i.e. the requirement selected in the **Refinement** drop-down list in the [[card template|Customize card templates]].
+
 
 Requirements are automatically aligned to a fine grid on the workspace (snap to grid).  
 
