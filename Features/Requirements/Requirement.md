@@ -29,15 +29,18 @@ When a requirement is mapped on a [[workspace]], it is displayed with a card:
 
 The requirement card shows the basic properties of the requirement (ID, title, actor, goal, value, estimate) and the relation to other requirements (parent, refinement).
 
+###Selecting requirements on a workspace
+You can select multiple requirements on a workspace. You can:
+* Hold down *Shift* or *Ctrl* and click on the requirement cards you want to select
+* Hold down *Shift* or *Ctrl* and drag a rectangle around the requirements you want to select. Note that the rectangle needs to fully enclose the requirement for it to be selected.
+
+When selecting requirements, the total effort of all selected elements is displayed at the top of the workspace as well as the number of selected requirements.
+
 ###Removing requirements from a workspaces
 
-Removing a requirement from a workspace does not delete the requirement from the repository (the requirement stays in the repository and on any other place where it has been mapped as well).
-You can remove a requirement from a workspace through the menu on the card, or you can press _Del_, which will remove all currently selected requirements from the workspace.
-
-###Selecting requirements on a workspace
-You can select multiple requirements on a workspace through individually clicking them while holding _Shift_ or _Ctrl_. You can also drag a rectangle while holding _Shift_ or _Control_ with the mouse to select multiple requirements at once on the workspace.
-
-When selecting elements, the total effort associated with all selected elements is displayed at the top of the workspace.
+Removing a requirement from a workspace does not delete the requirement from the repository, nor is the requirement removed from other workspaces. To remove a requirement from a workspace:
+* Select **Delete** from the card's menu
+* Select the card(s) and press the *Del* key
 
 ###<a id="CopyPaste"></a>Moving requirements between different workspaces (move, cut/copy/paste)
 You can copy the selected group of requirements to the clipboard using *Ctrl-C* and paste them on the same or another workspace using *Ctrl-V*.  
