@@ -1,4 +1,4 @@
-Version 1.17.5 released on 6th of November 2015
+Version 1.17.5 released on 6th of November 2015  
 Version 1.17.6 released on 20th of November 2015
 ***
 
