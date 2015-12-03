@@ -4,7 +4,7 @@ Use the **New Requirement** [[widget|Tool Widget]] to add new requirements to yo
 
 To add new requirements, drag a requirement type in the widget to a workspace or double-click on a requirement type.
 
-Select **[[Edit card templates|Customize Card Templates]] from the widget's menu to customise the requirement types you used by your repository.
+Select **[[Edit card templates|Customize Card Templates]]** from the widget's menu to customise the requirement types you used by your repository.
 
 ### Automatically Adding Refinements
 
