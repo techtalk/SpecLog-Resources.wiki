@@ -148,10 +148,10 @@ The requirement details also show a list of refinements and parents of the given
 
 [[/ScreenShots/RequirementDetailsParentRefinementList.png]]
 
-If you hover over an item in the list:
+You can use this list to:
 
-* you can remove the association by clicking the cross-mark [[/ScreenShots/RequirementDetailsParentRefinementListCrossmark.png]]
-* you can navigate to the parent or refinement details by clicking on the list item
-* you can set or unset the __default parent__ for the requirement - the default parent will be set in work item tracking systems where there is only one parent possible (e.g. TFS)
+* Remove the relationship between requirements by clicking on [[/ScreenShots/RequirementDetailsParentRefinementListCrossmark.png]]
+* Navigate to the linked requirement by clicking on it in the list
+* Set the requirement's *default parent* in cases where there are multiple parents. The default parent is indicated with a flag icon and is used as the parent in work item tracking systems that only permit a single parent (e.g. TFS)
 
 You can add parents and refinements by clicking [[/ScreenShots/RequirementDetailsNewRefinementButton.png]] or [[/ScreenShots/RequirementDetailsNewParentButton.png]], or by dragging a requirement from the [[requirements tool widget]] on this button.
