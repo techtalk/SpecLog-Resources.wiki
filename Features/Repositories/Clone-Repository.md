@@ -1,6 +1,6 @@
 You can clone a [[shared-repository]] as a [[stand-alone repository]]. To do so:
 
-1. Select **Repository settings** from the menu. **[[Repository settings]]** dialogue is displayed.
+1. Select **Repository settings** from the menu. The **[[Repository settings]]** dialogue is displayed.
 1. Click on the **Save As...** button next to **Clone as standalone**.  
   The **Save as standalone repository** dialogue is displayed.  
   [[/ScreenShots/SaveAsStandaloneRepositoryDialog.png]] 
