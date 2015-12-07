@@ -46,7 +46,7 @@ You can export the current search list results to [[Excel|Excel-ImportExport]]. 
 
 1. Select **Export to Excel** from the menu.  
  The **Export to Excel** dialogue is displayed.  
-  [[/ScreenShots/ExcelExportActiveList.png]]
+  [[/ScreenShots/ExcelExport.png]]
 1. Select **Active view** under **Select data for export**.  
 1. Click in the **Save file to** field or on the **Browse** icon next to the field and select the target file.
 1. Click on **Export.**  
