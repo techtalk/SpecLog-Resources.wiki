@@ -1,3 +1,5 @@
+**Warning:** SpecLog provides two different plugins for synchronising issues with JIRA. Migrating from SpecLog.JiraPlugin.V1 to SpecLog.JiraPlugin.V2 is currently unsupported. If you have a project using the SpecLog.JiraPlugin.V1, **do not** change the JIRA plugin to SpecLog.JiraPlugin.V2. Support for migrating between plugin versions is planned in a future release.
+
 ###Synchronisation Prerequisites
 
 The following core fields are required in the JIRA template to synchronise SpecLog requirements with JIRA:
