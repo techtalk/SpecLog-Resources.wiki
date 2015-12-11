@@ -21,7 +21,7 @@ The plugin uses version 2 of JIRA's REST API for synchronization. Later versions
 
 **Warning:** SpecLog provides two different plugins for synchronising issues with JIRA. Migrating from SpecLog.JiraPlugin.V1 to SpecLog.JiraPlugin.V2 is currently unsupported. If you have a project using the SpecLog.JiraPlugin.V1, **do not** change the JIRA plugin to SpecLog.JiraPlugin.V2. Support for migrating between plugin versions is planned in a future release.
 
-The following versions of the JIRA synchronisation plugin are available
+The following versions of the JIRA synchronisation plugin are available:
 
 * "SpecLog.JiraPlugin.V2": This plugin is recommended for synchronisation with JIRA. Synchronisation is bi-directional (including creating SpecLog requirements from new Jira issues) and collates multiple SpecLog updates into a single JIRA issue update. Details on configuring the plugin can be found [[here|Synchronization-Workitems-JIRA-V2]].  
 * "SpecLog.JiraPlugin.V1": This plugin is provided for backwards compatibility with previous SpecLog releases. It provides uni-directional synchronization (SpecLog to JIRA) for requirements, and back synchronization of estimates (JIRA to SpecLog). Furthermore, individual SpecLog updates are synchronised as JIRA issue updates whenever they occur. Details on configuring the plugin can be found [[here|Synchronization-Workitems-JIRA-V1]].
