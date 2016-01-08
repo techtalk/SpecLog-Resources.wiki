@@ -74,7 +74,7 @@ Requirement types are defined within the `<CardTemplate>` element. This element 
     
     
 ### Fields
-The `<Fields/>` element specifies which fields are displayed on the card. The following attributes are available:
+The `<Fields>` element specifies which fields are displayed on the card. The following attributes are available:
 
 * **Name**: The field name (Title, Actor, Goal or Value)
 * **Prefix**: The prefix displayed on the card before the field (can be empty)
@@ -92,7 +92,7 @@ The `<Fields/>` element specifies which fields are displayed on the card. The fo
     
 ### <a id="Synchronization"></a>Synchronization
 
-Cards that require synchronisation with your work item tracking system require the `<SynchronisedTo/>` element. Use the `<SynchTarget/>` element to determine which [[work item synchronization provider|Synchronization-Workitems]] should be used to synchronise requirements of this type. The following synchronization targets are supported by default:
+Cards that require synchronisation with your work item tracking system require the `<SynchronisedTo>` element. Use the `<SynchTarget>` element to determine which [[work item synchronization provider|Synchronization-Workitems]] should be used to synchronise requirements of this type. The following synchronization targets are supported by default:
 * TechTalk.TFSSync
 * SpecLog.JiraPlugin
 
