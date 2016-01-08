@@ -54,7 +54,7 @@ Card templates are stored as an XML file. You can edit the XML directly instead 
 
 ### Requirement Type
 
-Requirement types are defined within the `<CardTemplate/>` element. This element can contain the following attributes:
+Requirement types are defined within the `<CardTemplate>` element. This element can contain the following attributes:
 
 * `ID`: Unique card ID
 * `Name`: Unique name of the requirement type
