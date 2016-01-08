@@ -50,7 +50,7 @@ Card templates are stored as an XML file. You can edit the XML directly instead 
 
 [[/ScreenShots/EditCardTemplatesXml.png]]
 
-**Note:** You can use the XML code to transfer requirement card templates between repositories. To do so, copy the XML content to the clipboard (Ctrl+C), open the target repository's card templates, paste (Ctrl+V) the contents of the clipboard to the **XML editor** tab, and save your changes.
+**Note:** You can use the XML code to transfer requirement card templates between repositories. To do so, copy the XML content to the clipboard (Ctrl+C), open the target repository's card templates, paste (Ctrl+V) the contents of the clipboard to the **XML editor** tab, and save your changes. You can also do this for individual card templates by copying the card's entire `<CardTemplate>` element.
 
 ### Requirement Type
 
