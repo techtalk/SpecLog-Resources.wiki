@@ -16,6 +16,7 @@ Version 1.17.15 released on 11th of February 2016
 
 ##Bugfixes
 
+* Fixed various synchronisation failed errors
 * Fixed logging of JIRA error messages
 * Fixed exception when trying to delete a shared repository on the server with Gherkin scenario statistics in the database
 * Fixed Exception if the time tacking field in JIRA is not present
