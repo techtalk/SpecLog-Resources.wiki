@@ -1,12 +1,13 @@
 Version 1.17.5 released on 6th of November 2015  
 Version 1.17.6 released on 20th of November 2015
 Version 1.17.15 released on 11th of February 2016
+Version 1.17.19 released on 29th February 2016
 ***
 
 ##New features
 
 * [[Merge repositories|merging repositories]] by importing one repository into another
-* Improved logging of merge conflicts
+* Improved logging of merge conflicts and failed commands
 
 ##Improvements
 * Various performance improvements
@@ -24,6 +25,9 @@ Version 1.17.15 released on 11th of February 2016
 * Fixed null reference exception when dragging tabs
 * HTML is now navigable in Chrome
 * Fixed bug with server not logging to Windows event log
+* Fixed CannotUpgradeException when multiple clients attempt to connect to the same repository
+* Fixed SearchIndexError when opening large repositories
+* Fixed TFS repeated updates of the same changes in work items
 
 
 ##Upgrading the Server and Client
