@@ -99,6 +99,7 @@ The TFS user assigned to the plugin is used to synchronise data with TFS, and re
 
 * Member of the `tfs service accounts` group
 * In order to impersonate other users (so that the correct user name appears in the history), the account requires the `Make requests on behalf of others` permission (granted by default to users in the `tfs service accounts` group)
+* At least a "Basic" access level in order to link feature files (as this requires access to the Code area)
 
 If you are experiencing problems relating to permissions, we recommend first verifying whether you can access the TFS project with your user account. If so, enter your account details in the plugin's settings and test the synchronisation. Provided you can access the TFS project, the synchornisation service should also be able to synchronise requirements from SpecLog to TFS using your account (although impersonation may not work).
 
