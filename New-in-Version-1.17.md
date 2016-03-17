@@ -9,7 +9,7 @@ Version 1.17.21 released on 17th Match 2016
 
 * [[Merge repositories|merging repositories]] by importing one repository into another
 * Improved logging of merge conflicts and failed commands
-* Configure maximum attachment size in SpecLog (for TFS synchronization)
+* Configure maximum [[attachment size|File-Attachments-For-Acceptance-Criteria]] in SpecLog (for TFS synchronization)
 
 ##Improvements
 * Various performance improvements
