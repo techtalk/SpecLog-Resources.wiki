@@ -19,7 +19,7 @@ The setup procedure for the service depends on the type of work item tracking sy
 * [[Setup instructions for Microsoft Team Foundation Server|Synchronization-Workitems-TFS]]
 * [[Setup instructions for Atlassian JIRA|Synchronization-Workitems-JIRA]]
 
-### Enabling synchronistion for specific requirement types
+### Enabling synchronisation for specific requirement types
 
 You need to enable synchronisation for each individual requirement type using the `<SynchronisedTo/>` element in the [[card template configuration of the repository|Customize-Card-Templates#wiki-Synchronization]].
 
