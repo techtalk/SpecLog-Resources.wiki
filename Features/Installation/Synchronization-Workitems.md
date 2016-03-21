@@ -10,7 +10,7 @@ The following work item tracking systems are currently supported:
 
 Please <a href="http://www.speclog.net/discuss">contact us</a> if you require support for different templates or work item tracking systems.
 
-### Setting up work item tracking synchronistion service
+### Setting up work item tracking synchronisation service
 
 The work item tracking synchronistion service is executed as a plugin for the SpecLog server, and has to be configured individually for each repository.
 
