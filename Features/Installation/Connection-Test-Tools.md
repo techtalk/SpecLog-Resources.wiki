@@ -23,7 +23,7 @@ To display help on the command line tool, run the corresponding tool from the co
 * `<projectCode>` (**required**): The JIRA project's code.
 * `<userName>` (**required**): The name of the user to test the connection with.
 * `<password>` (**required**): The user's password.
-* `/issueType:<issue>`: The name of the issue type in JIRA that SpecLog entries are synchornised with. The default value is `UserStory`.
+* `/issueType:<issue>`: The name of the issue type in JIRA that SpecLog entries are synchronised with. The default value is `UserStory`.
 
 **Example:**
 `SpecLog.JiraPluginV2.TestClient.exe https://MySite.tlassian.net MyCode John P@55w0rD1234`
