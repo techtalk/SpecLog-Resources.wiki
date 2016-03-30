@@ -2,6 +2,10 @@ When installing the SpecLog server, two command line tools are installed that yo
 * **SpecLog.TfsPlugin.TestClient.exe:** Tests your TFS connection
 * **SpecLog.JiraPluginV2.TestClient.exe:** Test your JIRA connection
 
+The connection tool outputs a log file called `TFS.log`, provided the user running the tool has write access to the directory. As the default location is in `Program Files (x86)`, this means that you need to start a command prompt with administrator privileges or move the tool to a directory where you have write access to generate the log file.
+
+# Parameters
+
 To display help on the command line tool, run the corresponding tool from the command line using the `help` option, e.g. (for the TFS tool):  
 `>SpecLog.TfsPlugin.TestClient.exe help`
 
