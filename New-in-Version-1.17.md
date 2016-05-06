@@ -3,6 +3,7 @@ Version 1.17.6 released on 20th of November 2015
 Version 1.17.15 released on 11th of February 2016  
 Version 1.17.19 released on 29th February 2016  
 Version 1.17.21 released on 17th March 2016
+Version 1.17.26 released on 6th May 2016
 ***
 
 ##New features
@@ -17,6 +18,8 @@ Version 1.17.21 released on 17th March 2016
 * Significantly improved snapshot generation speed
 * Display associated tags when hovering mouse over a requirement card
 * Renamed menu items in acceptance criteria for clarity
+* Remember Open dialog directory between sessions (per repo)
+* Adjust grid snap to zoom level
 
 ##Bugfixes
 
@@ -28,13 +31,20 @@ Version 1.17.21 released on 17th March 2016
 * Fixed null reference exception when dragging tabs
 * HTML is now navigable in Chrome
 * Fixed bug with server not logging to Windows event log
-* Fixed CannotUpgradeException when multiple clients attempt to connect to the same repository
-* Fixed SearchIndexError when opening large repositories
-* Fixed TFS repeated updates of the same changes in work items
+* Fixed: CannotUpgradeException when multiple clients attempt to connect to the same repository
+* Fixed: SearchIndexError when opening large repositories
+* Fixed: TFS repeated updates of the same changes in work items
 * Fixed: Incorrect search results due to outdated cache (renamed workspaces, rerun tests, changed requirement type etc.)
 * Fixed: Various synchronisation deadlocks
 * Fixed: Synchronisation error when copying acceptance criteria to a requirement deleted by another user
 * Fixed: Removing formatting from bulleted lists copied from Word also removes text
+* Fixed: Timeout when deleting large shared repos
+* Fixed: Parent links to unsynchronised work items are no longer deleted unless the parent is set explicitly in SpecLog
+* Fixed: Lost hyperlinks when copy/pasting from one AC to another
+* Fixed: Repeated prompt when resizing large images
+* Fixed: Number of images/attachments displayed in tooltips
+* Fixed: Word export issues due to multiple instances of the same card on a workspace
+
 
 
 
