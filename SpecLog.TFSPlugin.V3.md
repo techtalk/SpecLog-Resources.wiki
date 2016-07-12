@@ -37,6 +37,24 @@ To configure the plugin:
 4. Select **Configure** for the plugin you want to configure from the menu on the right:  
 [[/ScreenShots/ManageRepositoriesPluginConfiguration.png]]  
 **XXX UPDATE SCREENSHOT WITH V3 XXX**
-5. Enter the necessary information to allow the service to access the TFS project:  
+5. The plugins settings are displayed:
 [[/ScreenShots/TFSSynchronizationConfiguration.png]]  
-**XXX UPDATE SCREENSHOT WITH V3 XXX**
+**XXX UPDATE SCREENSHOT WITH V3 XXX**  
+Configuring the plugin depends on whether you are using TFS on-premise or Visual Studio Online (TFS server, visualstudio.com).
+
+####On-premise settings####
+* **TFS URL**: Name of the TFS collection where the project is hosted (the default collection name in TFS is: `https://<YourTFSServerName>/tfs/DefaultCollection`)
+* **Project**: Name of the project in TFS
+* **TFS User**: Click on the **Change** button to enter the TFS user name and password used by the plugin to connect to TFS. See the notes [[below|Synchronization-Workitems-TFS#required-permissions-for-synchronizing-with-tfs]] for information on the permissions required by this user.
+* **Enable Impersonation**: If enabled, the plugin tries to map the SpecLog user to a matching TFS user when synchronising updates.
+* **Polling interval**: The interval in minutes used by the plugin to synchronise changes between TFS and SpecLog (in both directions).
+* **Enable back-synchronisation from TFS**: Enable this option to synchronise changes made in TFS to linked work items back to SpecLog.
+* **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated).	
+* **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new card mapping (XXX LINK XXX)
+--------
+XXX MOVE THIS TO CARD MAPPING XXX
+* **Project template**: The project template type configured for the project. The version number doesn't need to match exactly; choose the option that matches your template. For information on the supported templates, see [[above|Synchronization-Workitems-TFS#supported-tfs-versions-and-templates]].
+* **Create requirements from new TFS Work Items**: If enabled, the plugin creates new requirements in SpecLog for each work item created in TFS
+		* **Card template for created requirements**: The requirement type used by the plugin to create requirements from new work items in TFS. 
+		The default setting is `UserStory`, meaning that a new User Story is created in SpecLog for each work item created in TFS. Enter the ID of the requirement type (e.g. `UserStory`). You can look up the ID in the repository's [[card templates|Customize-Card-Templates]]. Note that if you change the template's ID in the repository, you need to update the value here as well.       
+		* **Idle time in TFS before requirement creation**: Duration in minutes that must elapse without any changes to the work item in TFS before the corresponding requirements are created in SpecLog by the plugin. The default setting is 15 minutes, which means that you need to wait 15 minutes without making any changes before work items created in TFS are visible as requirements in SpecLog.  
