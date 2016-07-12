@@ -19,7 +19,7 @@ Synchronising work items with TFS requires the following core fields in the temp
 * Acceptance Criteria
 * Estimate
 
-Additional validation rules in custom templates can cause synchronisation errors if these rules are violated by updates synchronised from SpecLog.
+**Warning:** Additional validation rules in custom templates can cause synchronisation errors if these rules are violated by updates synchronised from SpecLog.
 
 You can log synchronisation errors encountered by the plugin in the SpecLog server logs (if [[logs|Server-Setup#troubleshooting-server-setup-problems]] are enabled), which can help you identify compatibility issues with customised templates.
 
