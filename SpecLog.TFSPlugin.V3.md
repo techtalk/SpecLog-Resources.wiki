@@ -51,6 +51,43 @@ Configuring the plugin depends on whether you are using TFS on-premise or Visual
 * **Enable back-synchronisation from TFS**: Enable this option to synchronise changes made in TFS to linked work items back to SpecLog.
 * **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated).	
 * **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new card mapping (XXX LINK XXX)
+
+####Visual Studio Online Settings####
+
+Before configuring the synchronisation plugin for Visual Studio online, you need to enable alternate credentials for your Visual Studio online account:
+
+1. Select **My profile** from the accounts control panel:  
+[[/ScreenShots/TFS_Service_MyProfile.png]]
+1. Select **Enable alternate credentials** on the **CREDENTIALS** tab of the profile:  
+[[/ScreenShots/TFS_Service_EnableAlternateCredentialsDialog.png]]
+1. Specify a password for the alternate credentials  
+[[/ScreenShots/TFS_Service_SetAlternateCredentialsDialog.png]]
+
+To configure the plugin for Visual Studio Online:
+
+* **TFS URL**: The name of the TFS collection of your TFS account subscription (this should be: `https://<YourAccountName>.visualstudio.com/DefaultCollection` - listed under `https://tfs.visualstudio.com/en-us/account/tfs-subscriptions`)
+* **Project**: The name of the team project, as created under this account
+* **TFS User**:  Click on the **Change** button to enter the TFS user name and password used by the plugin to connect to TFS.  
+	* **User name**: The (Live ID) user name the TFS account is registered to (this is usually an email address, e.g. `test.user999@outlook.com`)
+	* **Domain**: The domain the TFS account is registered for (e.g. `Windows Live ID`)
+	* **Password**: The password you specified in the alternate credentials
+	* **Confirm password**: Enter the password here a second time to confirm it
+* **Enable Impersonation**: If enabled, the plugin tries to map the SpecLog user to a matching TFS user when synchronising updates.
+* **Polling interval**: The interval in minutes used by the plugin to synchronise changes between TFS and SpecLog (in both directions).
+* **Enable back-synchronisation from TFS**: Enable this option to synchronise changes made in TFS to linked work items back to SpecLog.
+* **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated).	
+* **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new card mapping (XXX LINK XXX)
+
+
+--------------------- Online old stuff ----
+	* **Create requirements from new TFS Work Items**: If enabled, the plugin creates new requirements in SpecLog for each work item created in TFS
+		* **Card template for created requirements**: The requirement type used by the plugin to create requirements from new work items in TFS. 
+		The default setting is `UserStory`, meaning that a new User Story is created in SpecLog for each work item created in TFS. Enter the ID of the requirement type (e.g. `UserStory`). You can look up the ID in the repository's [[card templates|Customize-Card-Templates]]. Note that if you change the template's ID in the repository, you need to update the value here as well.       
+		* **Idle time in TFS before requirement creation**: Duration in minutes that must elapse without any changes to the work item in TFS before the corresponding requirements are created in SpecLog by the plugin. The default setting is 15 minutes, which means that you need to wait 15 minutes without making any changes before work items created in TFS are visible as requirements in SpecLog.
+
+
+
+
 --------
 XXX MOVE THIS TO CARD MAPPING XXX
 * **Project template**: The project template type configured for the project. The version number doesn't need to match exactly; choose the option that matches your template. For information on the supported templates, see [[above|Synchronization-Workitems-TFS#supported-tfs-versions-and-templates]].
