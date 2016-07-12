@@ -9,8 +9,8 @@ The following TFS versions are currently supported (more recent versions may als
 
 The following TFS templates are supported (customised templates and more recent versions may also be supported):
 
-* __MSF for Agile Software Development v5.x__ and v6.x
-* __Microsoft Visual Studio Scrum 1.x__ and 2.x
+* __MSF for Agile Software Development v5.x__ and **v6.x**
+* __Microsoft Visual Studio Scrum 1.x__ and **2.x**
 
 Synchronising work items with TFS requires the following core fields in the template:
 
