@@ -56,27 +56,46 @@ Configuring the plugin depends on whether you are using TFS on-premise or Visual
 
 Before configuring the synchronisation plugin for Visual Studio online, you need to enable alternate credentials for your Visual Studio online account:
 
-1. Select **My profile** from the accounts control panel:  
-[[/ScreenShots/TFS_Service_MyProfile.png]]
-1. Select **Enable alternate credentials** on the **CREDENTIALS** tab of the profile:  
-[[/ScreenShots/TFS_Service_EnableAlternateCredentialsDialog.png]]
+1. Select **My security** from the accounts control panel:  
+[[/ScreenShots/TFS_Service_MyProfile.png]]  
+XXX SCREENSHOT? IS THIS OUTDATED? XXX
+1. Select **Enable alternate credentials** on the **Alternate authentication credentials** tab:  
+[[/ScreenShots/TFS_Service_EnableAlternateCredentialsDialog.png]]  
+XXX SCREENSHOT? IS THIS OUTDATED? XXX
 1. Specify a password for the alternate credentials  
-[[/ScreenShots/TFS_Service_SetAlternateCredentialsDialog.png]]
+[[/ScreenShots/TFS_Service_SetAlternateCredentialsDialog.png]]  
+XXX SCREENSHOT? IS THIS OUTDATED? XXX
 
 To configure the plugin for Visual Studio Online:
 
-* **TFS URL**: The name of the TFS collection of your TFS account subscription (this should be: `https://<YourAccountName>.visualstudio.com/DefaultCollection` - listed under `https://tfs.visualstudio.com/en-us/account/tfs-subscriptions`)
+* **TFS URL**: The name of the VSTS account subscription (this should be: `https://<YourAccountName>.visualstudio.com` 
 * **Project**: The name of the team project, as created under this account
 * **TFS User**:  Click on the **Change** button to enter the TFS user name and password used by the plugin to connect to TFS.  
-	* **User name**: The (Live ID) user name the TFS account is registered to (this is usually an email address, e.g. `test.user999@outlook.com`)
-	* **Domain**: The domain the TFS account is registered for (e.g. `Windows Live ID`)
+	* **User name**: The user name that VSTS alternate authentication is enabled for (this is usually an email address, e.g. `test.user999@outlook.com`)
+	* **Domain**: Leave this field empty
 	* **Password**: The password you specified in the alternate credentials
 	* **Confirm password**: Enter the password here a second time to confirm it
-* **Enable Impersonation**: If enabled, the plugin tries to map the SpecLog user to a matching TFS user when synchronising updates.
+* **Enable Impersonation**: This option is not supported in VSTS
 * **Polling interval**: The interval in minutes used by the plugin to synchronise changes between TFS and SpecLog (in both directions).
 * **Enable back-synchronisation from TFS**: Enable this option to synchronise changes made in TFS to linked work items back to SpecLog.
 * **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated).	
 * **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new card mapping (XXX LINK XXX)
+
+###Configuring Card Mappings###
+You can map card templates (e.g. user stories, user activities) to specific TFS work item types (e.g. product backlog item, feature).
+
+To add a new card mapping:
+1. Select the template you are using from the drop-down list.
+1. Click on the **Add** button. A new section is added to the configuration:  
+XXX SCREENSHOT XXX  
+1. Configure the mapping:  
+  * **Card template ID**: Enter the ID of the card template. This is the entry in the XXX UNKNOWN XXX field in the card template. This value must be unique. 
+  **Note:** If you subsequently change the card's ID in the template, you will need to update this setting as well.
+  * **Work item type**: Name of the work item type in TFS that the card should be mapped to.
+  * **Area path**: The area the work item should be added to for requirements defined in SpecLog.
+  * **Acceptance criterion field**: The name of the TFS field used to store acceptance criteria for this card type.
+  * **Description field**: The name of the TFS field used to store the description.
+  * **Create requirement from new TFS Work Item**: If you enable this option and **Enable back-synchronisation from TFS is enabled, new requirements are added to SpecLog for each work item added to TFS.
 
 
 --------------------- Online old stuff ----
