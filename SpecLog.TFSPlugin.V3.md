@@ -117,7 +117,7 @@ This tool migrates repositories synchronised with TFS using a previous version o
 `SpecLog.TfsPlugin.Console.exe` supports the following commands:
 
 ####prepareforv3
-This command migrates a repository previously synchronised with an earlier version (V1 or V2) of the TFS plugin to be compatible with V3. This updates the database with 
+This command migrates a repository previously synchronised with an earlier version (V1 or V2) of the TFS plugin to be compatible with V3. This updates your database to include the synchronisation state which is required by V3 of the plugin. You can remove the synchronisation state using `removesyncstate` (see below).
 
 Usage:
 `SpecLog.TfsPlugin.Console prepareforv3 repositoryName tfsURL projectName [/connection:DBstring] [/projectTemplate:template] [/areaPath:path]`
@@ -130,7 +130,20 @@ Usage:
 * `/arePath:path`: Specifies an additional area path filter.
 
 ####removesyncstate
-This command removes the TFS.V3 synchronisation state stored in the database
+This command removes the TFS.V3 synchronisation state stored in the database (added using the `prepareforv3` command).
+
+Usage:
+`SpecLog.TfsPlugin.Console removesyncstate repositoryName [/connection:DBstring] [/q]`
+
+* `repositoryName`: The name of the SpecLog repository whose synchronisation state you want to remove
+* `/connection:DBstring`: Specifies SpecLog server's database connection string. If no database connection string is specified, the following default value is used: `Server=.;Database=SpecLog;Trusted_Connection=True`
+* `/q`: Disables interactive mode; all operations are performed without requiring confirmation
+
+####testconnection
+Tests the connection to TFS. This command's syntax is the same as the [[test connection tool|Connection-Test-Tools]].
+
+####help
+This command outputs information on the available commands. Use `SpecLog.TfsPlugin.Console help command` to display detailed information on a specific command.
 
 --------------------- Online old stuff ----
 	* **Create requirements from new TFS Work Items**: If enabled, the plugin creates new requirements in SpecLog for each work item created in TFS
