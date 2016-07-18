@@ -49,7 +49,8 @@ Configuring the plugin depends on whether you are using TFS on-premise or Visual
 * **Enable Impersonation**: If enabled, the plugin tries to map the SpecLog user to a matching TFS user when synchronising updates.
 * **Polling interval**: The interval in minutes used by the plugin to synchronise changes between TFS and SpecLog (in both directions).
 * **Enable back-synchronisation from TFS**: Enable this option to synchronise changes made in TFS to linked work items back to SpecLog.
-* **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated).	
+* **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated). You need to specify the full area path (e.g. `SpecLog.Dev.VSScrum\Demo`).  
+**Note:** If you move a work item in TFS to a path not specified here, the requirements is no longer synchronised in either direction.
 * **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new card mapping (XXX LINK XXX)
 
 ##Visual Studio Online Settings
@@ -159,6 +160,29 @@ XXX NO IDEA XXX
 ##Acceptance Criteria
 Acceptance criteria and attachments are written to the **Acceptance Criteria** field in TFS, and attachments are also listed on the **Attachments** tab.
 
+Reordering acceptance criteria in SpecLog does not count as a change and will not trigger the synchronisation with TFS. You need to make a manual change to the content to force synchronisation.
+
 **Warning:** Do not edit acceptance criteria in TFS! Changes made to acceptance criteria in TFS cannot be synchronised with SpecLog even if back-synchronisation is enabled. Changes made in TFS will be overwritten by the contents in your SpecLog repository.
 
 
+#Limitations
+The following limitations exist:
+
+* Changes to the order of acceptance criteria in SpecLog do not trigger synchronisation with TFS. You need to make a manual change to the content to force synchronisation.
+* Estimates cannot be synchronised
+* XXX DELETE??? XXX
+
+#Log Levels
+The plugin supports the following log levels:  
+* `Verbose`: Outputs detailed information for debugging and analysing. XXX NOT ENABLED BY DEFAULT, BUT HOW DO YOU ENABLE IT? XXXX
+* `Information`: Outputs the following:  
+  * Information on when the plugin is started and stopped
+  * Information on each sychronisation cycle with a summary of the actions performed
+* `Warning`: Outputs information on:
+  * TFS session creation exceptions
+  * Impersonation errors
+  * Errors parsing work items
+
+
+
+XXX WHERE DO I CONFIGURE THIS? XXX
