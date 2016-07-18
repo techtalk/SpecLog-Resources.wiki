@@ -2,7 +2,7 @@ _TODO: documentation_
 
 This section covers synchronising work items with with Microsoft Team Foundation Server using SpecLog.TFSPlugin.V3. More information on work item tracking synchronisation in general can be found [[here|Synchronization-Workitems]]. Information on synchronisation with earlier versions of the plugin can be found [[here|Synchronization-Workitems-TFS]].
 
-###Supported TFS Versions and Templates
+#Supported TFS Versions and Templates
 
 The following TFS versions are currently supported (more recent versions may also be supported):
 
@@ -25,7 +25,7 @@ Synchronising work items with TFS requires the following core fields in the temp
 
 You can log synchronisation errors encountered by the plugin in the SpecLog server logs (if [[logs|Server-Setup#troubleshooting-server-setup-problems]] are enabled), which can help you identify compatibility issues with customised templates.
 
-###Configuring the SpecLog server plugin
+#Configuring the SpecLog server plugin
 
 To configure the plugin:
 
@@ -42,7 +42,7 @@ To configure the plugin:
 **XXX UPDATE SCREENSHOT WITH V3 XXX**  
 Configuring the plugin depends on whether you are using TFS on-premise or Visual Studio Online (TFS server, visualstudio.com).
 
-####On-premise settings####
+##On-premise settings
 * **TFS URL**: Name of the TFS collection where the project is hosted (the default collection name in TFS is: `https://<YourTFSServerName>/tfs/DefaultCollection`)
 * **Project**: Name of the project in TFS
 * **TFS User**: Click on the **Change** button to enter the TFS user name and password used by the plugin to connect to TFS. See the notes [[below|Synchronization-Workitems-TFS#required-permissions-for-synchronizing-with-tfs]] for information on the permissions required by this user.
@@ -52,7 +52,7 @@ Configuring the plugin depends on whether you are using TFS on-premise or Visual
 * **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated).	
 * **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new card mapping (XXX LINK XXX)
 
-####Visual Studio Online Settings####
+##Visual Studio Online Settings
 
 Before configuring the synchronisation plugin for Visual Studio online, you need to enable alternate credentials for your Visual Studio online account:
 
@@ -81,7 +81,7 @@ To configure the plugin for Visual Studio Online:
 * **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated).	
 * **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new card mapping (XXX LINK XXX)
 
-###Configuring Card Mappings###
+##Configuring Card Mappings##
 You can map card templates (e.g. user stories, user activities) to specific TFS work item types (e.g. product backlog item, feature).
 
 To add a new card mapping:
@@ -97,6 +97,40 @@ XXX SCREENSHOT XXX
   * **Description field**: The name of the TFS field used to store the description.
   * **Create requirement from new TFS Work Item**: If you enable this option and **Enable back-synchronisation from TFS is enabled, new requirements are added to SpecLog for each work item added to TFS.
 
+#Migrating from Previous Plugin Versions
+If you have previously synchronised your repository using either V1 or V2 of the TFS plugin, you need to migrate yoour repository to V3. If you do not migrate to V3, all of the cards in your repository will be treated as new requirements and will be synchronised with TFS as new requirements, duplicating existing requirements in TFS.
+
+To migrate a repository to V3:  
+1. Stop the old plugin:  
+  1. Select **Manage repositories** from the main menu.
+  1. Connect to your server.
+  1. Click on the small arrow to the right of the repository you want to migrate and select **Configure plugins**
+  1. Scroll to the `SpecLog.TFSPlugin.V1` or `SpecLog.TFSPlugin.V2` entry and click on the small arrow on the right and select **Configure**.
+  1. Disable the **Enable plugin** check box and click on **Save**.
+1. Run `SpecLog.TfsPlugin.Console.exe prepareforv3` in the server's `Plugins` directory.
+1. Configure the V3 plugin (see above) and enable it.
+
+##SpecLog.TfsPlugin.Console.exe
+This tool migrates repositories synchronised with TFS using a previous version of the plugin to the new plugin version. You do not need to run this tool if you are creating a new repository: in this case, just configure the V3 plugin for the new repository.
+
+###Commands
+`SpecLog.TfsPlugin.Console.exe` supports the following commands:
+
+####prepareforv3
+This command migrates a repository previously synchronised with an earlier version (V1 or V2) of the TFS plugin to be compatible with V3. This updates the database with 
+
+Usage:
+`SpecLog.TfsPlugin.Console prepareforv3 repositoryName tfsURL projectName [/connection:DBstring] [/projectTemplate:template] [/areaPath:path]`
+
+* `repositoryName`: The name of the SpecLog repository to migrate
+* `tfsURL`: The URL of the TFS server, e.g. `https://yourTFS.domain/tfs`
+* `projectName`: The name of the project in TFS
+* `/connection:DBstring`: Specifies SpecLog server's database connection string. If no database connection string is specified, the following default value is used: `Server=.;Database=SpecLog;Trusted_Connection=True`
+* `/projectTemplate:template`: Specifies the name of the project template in TFS; either `VSScrum` (default) or `MSFAgile`
+* `/arePath:path`: Specifies an additional area path filter.
+
+####removesyncstate
+This command removes the TFS.V3 synchronisation state stored in the database
 
 --------------------- Online old stuff ----
 	* **Create requirements from new TFS Work Items**: If enabled, the plugin creates new requirements in SpecLog for each work item created in TFS
