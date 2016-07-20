@@ -8,7 +8,7 @@ This section covers synchronising work items with with Microsoft Team Foundation
 
 The following TFS versions are currently supported (more recent versions may also be supported):
 
-* Microsoft Team Foundation Server 2012, 2013 and 2015 XXX IS THIS UP-TO-DATE? XXX
+* Microsoft Team Foundation Server 2012, 2013 and 2015
 * Microsoft Visual Studio Online (Team Foundation Services, visualstudio.com)
 
 The following TFS templates are supported (customised templates and more recent versions may also be supported):
