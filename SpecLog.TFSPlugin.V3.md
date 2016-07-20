@@ -21,7 +21,7 @@ Synchronising work items with TFS requires the following core fields in the temp
 * Title
 * Description
 * Acceptance Criteria
-* Estimate
+* Estimate XXX NOT CURRENTLY WORKING XXX
 
 **Warning:** Additional validation rules in custom templates can cause synchronisation errors if these rules are violated by updates synchronised from SpecLog.
 
