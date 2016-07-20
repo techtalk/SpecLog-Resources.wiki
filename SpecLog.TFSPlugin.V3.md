@@ -130,7 +130,7 @@ Usage:
 * `projectName`: The name of the project in TFS
 * `/connection:DBstring`: Specifies SpecLog server's database connection string. If no database connection string is specified, the following default value is used: `Server=.;Database=SpecLog;Trusted_Connection=True`
 * `/projectTemplate:template`: Specifies the name of the project template in TFS; either `VSScrum` (default) or `MSFAgile`
-* `/arePath:path`: Specifies an additional area path filter.
+<!--- * `/arePath:path`: Specifies an additional area path filter. --->
 
 XXX + Password and user for TFS account XXX
 
