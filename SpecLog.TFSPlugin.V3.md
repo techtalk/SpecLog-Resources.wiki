@@ -132,6 +132,8 @@ Usage:
 * `/projectTemplate:template`: Specifies the name of the project template in TFS; either `VSScrum` (default) or `MSFAgile`
 * `/arePath:path`: Specifies an additional area path filter.
 
+XXX + Password and user for TFS account XXX
+
 ####removesyncstate
 This command removes the TFS.V3 synchronisation state stored in the database (added using the `prepareforv3` command).
 
