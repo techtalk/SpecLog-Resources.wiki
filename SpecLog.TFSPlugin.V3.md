@@ -89,19 +89,22 @@ You can map card templates (e.g. user stories, user activities) to specific TFS 
 
 To add a new card mapping:
 1. Select the template you are using from the drop-down list.
-1. Click on the **Add** button. A new section is added to the configuration:  
+1. Click on the **Add** button. A new section is added to the configuration with some fields pre-filled:  
   XXX SCREENSHOT XXX  
 1. Configure the mapping:  
   * **Card template ID**: Enter the ID of the card template. You can view the card's ID in the XML view of the card template. To view the XML, select **Edit card templates** from the **New Requirement** widget's menu, and switch to the **XML editor** tab.
   **Note:** If you subsequently change the card's ID in the template, you will need to update this setting as well.
   * **Work item type**: Name of the work item type in TFS that the card should be mapped to.
   * **Area path**: The area the work item should be added to in TFS for requirements defined in SpecLog.
+  **Note:** This path should be one of the paths entered under **Polled area paths**. If you enter a path that is not entered under **Polled area paths**, no synchronisation will take place.
   * **Acceptance criterion field**: The name of the TFS field used to store acceptance criteria for this card type.
   * **Description field**: The name of the TFS field used to store the description.
   * **Create requirement from new TFS Work Item**: If you enable this option and **Enable back-synchronisation from TFS is enabled, new requirements are added to SpecLog for each work item added to TFS.
 
 #Migrating from Previous Plugin Versions
 If you have previously synchronised your repository using either V1 or V2 of the TFS plugin, you need to migrate your repository first before using V3. If you do not migrate to V3, all of the cards in your repository will be treated as new requirements and will be synchronised with TFS as new requirements, duplicating existing requirements in TFS.
+
+**Warning:** After migrating to V3, **do not revert to a previous version of the synchronisation plugin**, as this can cause issues when synchronising existing requirements!
 
 To migrate a repository to V3:  
 1. Stop the old plugin:  
