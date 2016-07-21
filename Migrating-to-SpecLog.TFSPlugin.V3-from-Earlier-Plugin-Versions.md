@@ -1,0 +1,52 @@
+If you have previously synchronised your repository using either V1 or V2 of the TFS plugin, you need to migrate your repository first before using V3. If you do not migrate to V3, all of the cards in your repository will be treated as new requirements and will be synchronised with TFS as new requirements, duplicating existing requirements in TFS.
+
+**Warning:** After migrating to V3, **do not revert to a previous version of the synchronisation plugin**, as this can cause issues when synchronising existing requirements!
+
+To migrate a repository to V3:  
+1. Stop the old plugin:  
+  1. Select **Manage repositories** from the main menu.
+  1. Connect to your server.
+  1. Click on the small arrow to the right of the repository you want to migrate and select **Configure plugins**
+  1. Scroll to the `SpecLog.TFSPlugin.V1` or `SpecLog.TFSPlugin.V2` entry and click on the small arrow on the right and select **Configure**.
+  1. Disable the **Enable plugin** check box and click on **Save**.
+1. Run `SpecLog.TfsPlugin.Console.exe prepareforv3` in the server's `Plugins` directory (see below for details).
+1. Configure the V3 plugin (see above) and enable it.
+
+##SpecLog.TfsPlugin.Console.exe
+This tool migrates repositories synchronised with TFS using a previous version of the plugin to the new plugin version. You do not need to run this tool if you are creating a new repository: in this case, just configure the V3 plugin for the new repository.
+
+###Commands
+`SpecLog.TfsPlugin.Console.exe` supports the following commands:
+
+####prepareforv3
+This command migrates a repository previously synchronised with an earlier version (V1 or V2) of the TFS plugin to be compatible with V3. This updates your database to include the synchronisation state required by V3 of the plugin. You can remove the synchronisation state from the database using `removesyncstate` (see below).
+
+Usage:
+`SpecLog.TfsPlugin.Console prepareforv3 repositoryName tfsURL projectName [/connection:DBstring] [/projectTemplate:template] [/areaPath:path]`
+
+* `repositoryName`: The name of the SpecLog repository to migrate
+* `tfsURL`: The URL of the TFS server, e.g. `https://yourTFS.domain/tfs`
+* `projectName`: The name of the project in TFS
+* `/connection:DBstring`: Specifies SpecLog server's database connection string. If no database connection string is specified, the following default value is used: `Server=.;Database=SpecLog;Trusted_Connection=True`
+* `/projectTemplate:template`: Specifies the name of the project template in TFS; either `VSScrum` (default) or `MSFAgile`  
+
+
+<!--- * `/areaPath:path`: Specifies an additional area path filter. --->
+
+XXX + Password and user for TFS account XXX
+
+####removesyncstate
+This command removes the TFS.V3 synchronisation state stored in the database (added using the `prepareforv3` command).
+
+Usage:
+`SpecLog.TfsPlugin.Console removesyncstate repositoryName [/connection:DBstring] [/q]`
+
+* `repositoryName`: The name of the SpecLog repository whose synchronisation state you want to remove
+* `/connection:DBstring`: Specifies the SpecLog server's database connection string. If no database connection string is specified, the following default value is used: `Server=.;Database=SpecLog;Trusted_Connection=True`
+* `/q`: Disables interactive mode; all operations are performed without requiring confirmation
+
+####testconnection
+Tests the connection to TFS. This command's syntax is the same as the [[test connection tool|Connection-Test-Tools]]. Use this command to verify that you can connect to TFS successfully.
+
+####help
+This command outputs information on the available commands. Use `SpecLog.TfsPlugin.Console help command` to display detailed information on a specific command.
