@@ -158,10 +158,10 @@ Tags are added to the `Tags` section in TFS. if back-synchronistaion is enabled,
 **Note:** If a SpecLog requirements contains duplicate tags, i.e. the same tag has been assigned more than once, the tag is only displayed once in TFS.
 
 ##Fields
-XXX NO IDEA, THE FOLLOWING IS GUESSWORKXXX
+Fields in requirements in SpecLog (i.e. header, goal, title, actor) are transferred to TFS as follows:
 
 * The field defined as the **Header** in the requirement card template is synchronised with the `Title` field in TFS.
-* The remaining fields in the requirement card are synchronised with the `Description` field in TFS
+* All fields in the requirement card are synchronised with the `Description` field in TFS, including any prefixes.
 
 ##Acceptance Criteria
 Acceptance criteria and attachments are written to the **Acceptance Criteria** field in TFS, and attachments are also listed on the **Attachments** tab.
