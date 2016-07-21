@@ -175,11 +175,11 @@ The following limitations exist:
 
 * Changes to the order of acceptance criteria in SpecLog do not trigger synchronisation with TFS. You need to make a manual change to the content to force synchronisation.
 * Estimates cannot be synchronised
-* XXX DELETE??? XXX
+* Deletions performed in SpecLog cannot be attributed to a user even if impersonation is enabled
 
 #Log Levels
-The plugin outputs the following information to the log file depending on the configured log level:  
-* `Verbose`: Detailed information for debugging and analysing. XXX NOT ENABLED BY DEFAULT, BUT HOW DO YOU ENABLE IT? XXXX
+The plugin outputs the following information to the log file depending on the configured [[log level|Server-Setup#troubleshooting-server-setup-problems]]:  
+* `Verbose`: Detailed information for debugging and analysing.
 * `Information`:
   * Information on when the plugin is started and stopped
   * Information on each sychronisation cycle with a summary of the actions performed
