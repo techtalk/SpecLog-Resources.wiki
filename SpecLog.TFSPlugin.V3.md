@@ -92,7 +92,7 @@ To add a new card mapping:
 1. Click on the **Add** button. A new section is added to the configuration:  
   XXX SCREENSHOT XXX  
 1. Configure the mapping:  
-  * **Card template ID**: Enter the ID of the card template. This is the entry in the XXX UNKNOWN XXX field in the card template. This value must be unique. 
+  * **Card template ID**: Enter the ID of the card template. You can view the card's ID in the XML view of the card template. To view the XML, select **Edit card templates** from the **New Requirement** widget's menu, and switch to the **XML editor** tab.
   **Note:** If you subsequently change the card's ID in the template, you will need to update this setting as well.
   * **Work item type**: Name of the work item type in TFS that the card should be mapped to.
   * **Area path**: The area the work item should be added to in TFS for requirements defined in SpecLog.
