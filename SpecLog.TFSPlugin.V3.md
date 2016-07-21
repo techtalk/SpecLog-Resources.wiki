@@ -2,7 +2,8 @@
 
 This section covers synchronising work items with with Microsoft Team Foundation Server using SpecLog.TFSPlugin.V3. More information on work item tracking synchronisation in general can be found [[here|Synchronization-Workitems]]. Information on synchronisation with earlier (legacy) versions of the plugin can be found [[here|Synchronization-Workitems-TFS]].
 
-**Warning:** If you have previously synchronised a repository with an earlier version of the TFS synchronisation plugin (V1 or V2), you should first migrate your repositories before enabling V3 of the new plugin and sychronising these repositories with TFS. If you do not migrate your repository, all requirements in your repository will be treated as new requirements, and will be added to TFS, resulting in duplicate work items.
+**Warning:** If you have previously synchronised a repository with an earlier version of the TFS synchronisation plugin (V1 or V2), you should first migrate your repositories before enabling V3 of the new plugin and sychronising these repositories with TFS. If you do not migrate your repository, all requirements in your repository will be treated as new requirements, and will be added to TFS, resulting in duplicate work items.  
+Once you have migrated to V3, you should not revert to an earlier plugin version, as this can cause issues with the synchronisation of existing items!
 
 #Supported TFS Versions and Templates
 
