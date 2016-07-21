@@ -187,5 +187,3 @@ The plugin outputs the following information to the log file depending on the co
   * TFS session creation exceptions
   * Impersonation errors
   * Errors parsing work items
-
-XXX WHERE DO I CONFIGURE THIS? Is this the normal log file? XXX
