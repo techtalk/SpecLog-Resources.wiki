@@ -77,8 +77,7 @@ To add a new card mapping:
   **Note:** This path should be one of the paths entered under **Polled area paths**. If you enter a path that is not entered under **Polled area paths**, no synchronisation will take place.
   * **Acceptance criterion field**: The name of the TFS field used to store acceptance criteria for this card type.
   * **Description field**: The name of the TFS field used to store the description.
-  * **Create requirement from new TFS Work Item**: If you enable this option and **Enable back-synchronisation from TFS is enabled, new requirements are added to SpecLog for each work item added to TFS.
-
+  * **Create requirement from new TFS Work Item**: If you enable this option and **Enable back-synchronisation from TFS** is enabled, new requirements are added to SpecLog for each work item added to TFS.
 
 
 #Synchronisation
