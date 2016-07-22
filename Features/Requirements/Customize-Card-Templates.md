@@ -66,12 +66,13 @@ Requirement types are defined within the `<CardTemplate>` element. This element 
 
 **Example:**
 
+```xml
     <Templates>
         <CardTemplate ID="UserStory" Obsolete="false" Name="User Story" DisplayIdPrefix="US" HeaderField="Goal" ColorScheme="Azure" RefinementType="UserStory">
             ...
         </CardTemplate>
     </Templates>
-    
+```
     
 ### Fields
 The `<Fields>` element specifies which fields are displayed on the card. The following attributes are available:
@@ -81,6 +82,7 @@ The `<Fields>` element specifies which fields are displayed on the card. The fol
 
 **Example:**
 
+```xml
     <CardTemplate ...>
         <Fields>
             <Field Name="Actor" Prefix="As a" />
@@ -89,6 +91,7 @@ The `<Fields>` element specifies which fields are displayed on the card. The fol
         </Fields>
         ...
     </CardTemplate>
+```
     
 ### <a id="Synchronization"></a>Synchronization
 
@@ -98,11 +101,13 @@ Cards that require synchronisation with your work item tracking system require t
 
 **Example:**
 
+```xml
     <CardTemplate ...>
       ...
         <SynchronisedTo>
             <SynchTarget>TechTalk.TFSSync</SynchTarget>
         </SynchronisedTo>
     </CardTemplate>
-    
+```
+
 More information on synchronisation providers and their configuration can be found [[here|Synchronization-Workitems]].
