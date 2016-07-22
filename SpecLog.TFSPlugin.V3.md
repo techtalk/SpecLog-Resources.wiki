@@ -26,7 +26,7 @@ Synchronising work items with TFS requires the following core fields in the temp
 
 **Warning:** Additional validation rules in custom templates can cause synchronisation errors if these rules are violated by updates synchronised from SpecLog.
 
-You can log synchronisation errors encountered by the plugin in the SpecLog server logs (if [[logs|Server-Setup#troubleshooting-server-setup-problems]] are enabled), which can help you identify compatibility issues with customised templates.
+You can log synchronisation errors encountered by the plugin in the SpecLog server logs (if [[logs|Server-Setup#troubleshooting-server-setup-problems]] are enabled), which can help you identify compatibility issues with customised templates. Details on what information is included in log entries can be found [[below|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#log-entries]].
 
 #Migrating from Previous Plugin Versions
 If you have previously synchronised a repository with an earlier version of the TFS synchronisation plugin (V1 or V2), you should first migrate your repositories before enabling V3 of the new plugin and synchronising these repositories with TFS. Details on migrating to V3 of the plugin can be found [[here|Migrating-to-SpecLog.TFSPlugin.V3-from-Earlier-Plugin-Versions]].
