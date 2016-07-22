@@ -103,33 +103,39 @@ To analyse problems during setup, we recommended you first run the server from t
 
 Logs are generated using Microsoft's Enterprise Library and can be configured in `service.entlib.config` for troubleshooting purposes. For example, the following configuration changes cause the server to write detailed logs to: `%LOCALAPPDATA%\SpecLog\service.log`
 
-* Change `filter="Information"` to `filter="All"`
-
-            <add name="FlatFileTraceListener" fileName="%LOCALAPPDATA%\SpecLog\service.log"
-             filter="All"
-             rollFileExistsBehavior="Increment" rollInterval="Day" rollSizeKB="1024" traceOutputOptions="None"
-             formatter="Text Formatter" header="----------------------------------------" footer="----------------------------------------"
-             listenerDataType="Microsoft.Practices.EnterpriseLibrary.Logging.Configuration.RollingFlatFileTraceListenerData, Microsoft.Practices.EnterpriseLibrary.Logging" type="Microsoft.Practices.EnterpriseLibrary.Logging.TraceListeners.RollingFlatFileTraceListener, Microsoft.Practices.EnterpriseLibrary.Logging" />
+* Change `filter="Information"` to `filter="All"`  
+```xml
+    <add name="FlatFileTraceListener" fileName="%LOCALAPPDATA%\SpecLog\service.log"
+    filter="All"
+    rollFileExistsBehavior="Increment" rollInterval="Day" rollSizeKB="1024" 
+    traceOutputOptions="None"
+    formatter="Text Formatter" header="----------------------------------------"
+    footer="----------------------------------------"
+    listenerDataType="Microsoft.Practices.EnterpriseLibrary.Logging.Configuration.RollingFlatFileTraceListenerData, Microsoft.Practices.EnterpriseLibrary.Logging"
+    type="Microsoft.Practices.EnterpriseLibrary.Logging.TraceListeners.RollingFlatFileTraceListener,
+    Microsoft.Practices.EnterpriseLibrary.Logging" />
+```
+* Add `<add name="FlatFileTraceListener" />`
+```xml
+    <specialSources>
+        <allEvents switchValue="All" name="All Events">
+            <listeners>
+                <add name="Console Writer Trace Listener" />
+                <add name="FlatFileTraceListener" />
+                <!-- <add name="Email Trace Listener" />-->
+            </listeners>
+        </allEvents>
+```
 
 * Add `<add name="FlatFileTraceListener" />`
-
-            <specialSources>
-              <allEvents switchValue="All" name="All Events">
-                <listeners>
-                  <add name="Console Writer Trace Listener" />
-                  <add name="FlatFileTraceListener" />
-                  <!-- <add name="Email Trace Listener" />-->
-                </listeners>
-              </allEvents>
-
-* Add `<add name="FlatFileTraceListener" />`
-
-            <errors switchValue="All" name="Logging Errors &amp; Warnings">
-                <listeners>
-                    <add name="EventLogListener" />
-                    <add name="FlatFileTraceListener" />
-                </listeners>
-            </errors>
+```xml
+    <errors switchValue="All" name="Logging Errors &amp; Warnings">
+        <listeners>
+            <add name="EventLogListener" />
+            <add name="FlatFileTraceListener" />
+        </listeners>
+    </errors>
+```
 
 **Note:** Don't forget to disable extend logging once you have finished analysing and troubleshooting!
 
