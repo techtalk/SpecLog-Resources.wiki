@@ -91,6 +91,15 @@ To add a new card mapping:
 
 #Synchronisation
 
+##Required Permissions for Synchronising with TFS
+The TFS user assigned to the plugin is used to synchronise data with TFS, and requires the following permissions (group memberships) in TFS:
+
+* Member of the `tfs service accounts` group
+* In order to impersonate other users (so that the correct user name appears in the history), the account requires the `Make requests on behalf of others` permission (granted by default to users in the `tfs service accounts` group)
+* An access level (e.g. "Basic") that allows access to the Code area in order to link feature files
+
+If you are experiencing problems relating to permissions, we recommend first verifying whether you can access the TFS project with your user account. If so, enter your account details in the plugin's settings and test the synchronisation. Provided you can access the TFS project, the synchornisation service should also be able to synchronise requirements from SpecLog to TFS using your account (although impersonation may not work).
+
 ##Tags
 Tags are added to the `Tags` section in TFS. if back-synchronistaion is enabled, tags modified in TFS are also updated in SpecLog.
 
