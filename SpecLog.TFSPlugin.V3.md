@@ -31,7 +31,7 @@ You can log synchronisation errors encountered by the plugin in the SpecLog serv
 #Migrating from Previous Plugin Versions
 If you have previously synchronised a repository with an earlier version of the TFS synchronisation plugin (V1 or V2), you should first migrate your repositories before enabling V3 of the new plugin and synchronising these repositories with TFS. Details on migrating to V3 of the plugin can be found [[here|Migrating-to-SpecLog.TFSPlugin.V3-from-Earlier-Plugin-Versions]].
 
-#Configuring the SpecLog server plugin
+#Configuring the SpecLog Server Plugin
 
 **Attention:** If you are using Visual Studio Online, you need to [[enable alternate credentials|Visual-Studio-Online-Settings-for-TFS-Synchronisation]] for your Visual Studio online account before configuring the plugin.
 
