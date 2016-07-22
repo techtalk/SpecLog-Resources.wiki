@@ -68,8 +68,8 @@ Requirement types are defined within the `<CardTemplate>` element. This element 
 
 ```xml
     <Templates>
-        <CardTemplate ID="UserStory" Obsolete="false" Name="User Story" DisplayIdPrefix="US" HeaderField="Goal"
-         ColorScheme="Azure" RefinementType="UserStory">
+        <CardTemplate ID="UserStory" Obsolete="false" Name="User Story" DisplayIdPrefix="US" 
+        HeaderField="Goal" ColorScheme="Azure" RefinementType="UserStory">
             ...
         </CardTemplate>
     </Templates>
