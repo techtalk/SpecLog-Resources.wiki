@@ -69,7 +69,7 @@ Configuring the plugin depends on whether you are using TFS on-premise or Visual
 * **Enable back-synchronisation from TFS**: Enable this option to synchronise changes made in TFS to linked work items back to SpecLog.
 * **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated). You need to specify the full area path (e.g. `SpecLog.Dev.VSScrum\Demo`).  
   **Note:** If you move a work item in TFS to a path not specified here, the requirements is no longer synchronised in either direction.
-* **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new card mapping (XXX LINK XXX)
+* **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new [[card mapping|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#configuring-card-mappings]]
 
 ##Configuring Card Mappings##
 You can map card templates (e.g. user stories, user activities) to specific TFS work item types (e.g. product backlog item, feature).
