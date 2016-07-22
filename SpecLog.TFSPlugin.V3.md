@@ -71,6 +71,17 @@ Configuring the plugin depends on whether you are using TFS on-premise or Visual
   **Note:** If you move a work item in TFS to a path not specified here, the requirements is no longer synchronised in either direction.
 * **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new [[card mapping|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#configuring-card-mappings]]
 
+<a id="Impersonation"></a>
+##Impersonation for TFS Users  
+If the **Enable Impersonation** option is enabled in the plugin settings, the plugin attempts to map the SpecLog user who modified a requirement to a matching TFS user. If a matching user is found, the change is synchronised with TFS using that user. The email address [[of the user account|Server-Access-Management]] on the SpecLog server (e.g. `MyName@MyCompany.com`) is taken as a basis. Based on this email address, SpecLog searches for a matching TFS user in the following order:
+
+1. A TFS user with a matching __Active Directory Domain User Email Address__ (note that the __Preferred Email Adress__ entered for the user in TFS is currently ignored)
+1. A TFS user with an __Active Directory Domain User Name__ that matches the name in the email address (e.g. `MyName@MyCompany.com` corresponds to the domain user `MyName`)
+1. TFS user and domain name: the Active Directory Domain User Name of the TFS user with the domain name. (E.g. `MyName@MyCompany.com` is matched to the domain account `MyCompany\MyName`)
+
+If no matching TFS user can be found the plugin synchronises the updates without impersonation.
+
+
 ##Configuring Card Mappings##
 You can map card templates (e.g. user stories, user activities) to specific TFS work item types (e.g. product backlog item, feature).
 
