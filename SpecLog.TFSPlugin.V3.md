@@ -71,6 +71,21 @@ Configuring the plugin depends on whether you are using TFS on-premise or Visual
   **Note:** If you move a work item in TFS to a path not specified here, the requirements is no longer synchronised in either direction.
 * **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new [[card mapping|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#configuring-card-mappings]]
 
+##Visual Studio Online Settings  
+
+* **TFS URL**: The name of the VSTS account subscription (this should be: `https://<YourAccountName>.visualstudio.com` 
+* **Project**: The name of the team project, as created under this account
+* **TFS User**:  Click on the **Change** button to enter the TFS user name and password used by the plugin to connect to TFS:  
+	* **User name**: The user name that VSTS alternate authentication is enabled for (this is usually an email address, e.g. `test.user999@outlook.com`)
+	* **Domain**: Leave this field empty
+	* **Password**: The password you specified in the alternate credentials
+	* **Confirm password**: Enter the password here a second time to confirm it
+* **Enable Impersonation**: This option is not supported in VSTS
+* **Polling interval**: The interval in minutes used by the plugin to synchronise changes between TFS and SpecLog (in both directions).
+* **Enable back-synchronisation from TFS**: Enable this option to synchronise changes made in TFS to linked work items back to SpecLog.
+* **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated).	
+* **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new card mapping (XXX LINK XXX)
+
 <a id="Impersonation"></a>
 ##Impersonation for TFS Users  
 If the **Enable Impersonation** option is enabled in the plugin settings, the plugin attempts to map the SpecLog user who modified a requirement to a matching TFS user. If a matching user is found, the change is synchronised with TFS using that user. The email address [[of the user account|Server-Access-Management]] on the SpecLog server (e.g. `MyName@MyCompany.com`) is taken as a basis. Based on this email address, SpecLog searches for a matching TFS user in the following order:
