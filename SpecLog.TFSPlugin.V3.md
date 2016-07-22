@@ -23,7 +23,6 @@ Synchronising work items with TFS requires the following core fields in the temp
 * Description
 * Acceptance Criteria
 * Estimate  
-  ***Note:*** *The estimate field is not currently synchronised, but you should include this field in your template to ensure future compatibility for when estimates can be synchronised.*
 
 **Warning:** Additional validation rules in custom templates can cause synchronisation errors if these rules are violated by updates synchronised from SpecLog.
 
@@ -105,8 +104,8 @@ Reordering acceptance criteria in SpecLog does not count as a change and thus wi
 The following limitations exist:
 
 * Changes to the order of acceptance criteria in SpecLog do not trigger synchronisation with TFS. You need to make a manual change to the content to force synchronisation.
-* Estimates cannot be synchronised
 * Deletions performed in SpecLog cannot be attributed to a user even if impersonation is enabled
+* Gherkin files attached to requirements XXX What was it we can't do? XXX
 
 #Log Entries
 The plugin outputs the following information to the log file depending on the configured [[log level|Server-Setup#troubleshooting-server-setup-problems]]:  
