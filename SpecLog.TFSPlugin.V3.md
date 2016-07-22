@@ -33,7 +33,7 @@ If you have previously synchronised a repository with an earlier version of the 
 
 #Configuring the SpecLog server plugin
 
-If you are using Visual Studio Online, you need to [[enable alternate credentials|Visual-Studio-Online-Settings-for-TFS-Synchronisation]] for your Visual Studio online account before configuring the plugin.
+**Attention:** If you are using Visual Studio Online, you need to [[enable alternate credentials|Visual-Studio-Online-Settings-for-TFS-Synchronisation]] for your Visual Studio online account before configuring the plugin.
 
 
 To configure the plugin:
