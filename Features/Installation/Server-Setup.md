@@ -38,7 +38,8 @@ You can install SpecLog using the installer wizard or by copying the files from 
 1. Set the database connection string in the `SpecLog.Server.exe.config` file, e.g.:  
 ```xml
     <connectionStrings>
-        <add name="database" connectionString="Data Source=MyServer;Database=SpecLog;Trusted_Connection=True" />
+        <add name="database" connectionString="Data Source=MyServer;Database=SpecLog;
+        Trusted_Connection=True" />
     </connectionStrings>
 ```
 
@@ -46,9 +47,12 @@ You can install SpecLog using the installer wizard or by copying the files from 
 1. Configure the desired service connection settings for the SpecLog server service in the `<appSettings/>` element of the `SpecLog.Server.exe.config` file:  
 ```xml
     <appSettings>
-        <add key="ServiceUrlPort"  value="4242" />   <!-- Optional: the port on which SpecLog services communicate; default: 4242 -->
-        <add key="SecureUrlSchema" value="false" />  <!-- Optional: whether services use transport level security (SSL); default: false -->
-        <add key="ReducedSecurity" value="false" />  <!-- Optional: whether request and response urls have to match; default: false -->
+        <add key="ServiceUrlPort"  value="4242" />   
+        <!-- Optional: the port on which SpecLog services communicate; default: 4242 -->
+        <add key="SecureUrlSchema" value="false" />  
+        <!-- Optional: whether services use transport level security (SSL); default: false -->
+        <add key="ReducedSecurity" value="false" />  
+        <!-- Optional: whether request and response urls have to match; default: false -->
         <!-- Optional: the folder for plugin repositories; default: <CommonApplicationData>\TechTalk\SpecLog -->
         <!-- <add key="PluginRepositoryFolder" value="C:\ProgramData\TechTalk\SpecLog" /> -->
     </appSettings>
