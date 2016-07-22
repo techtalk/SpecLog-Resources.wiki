@@ -48,13 +48,18 @@ You can install SpecLog using the installer wizard or by copying the files from 
 ```xml
     <appSettings>
         <add key="ServiceUrlPort"  value="4242" />   
-        <!-- Optional: the port on which SpecLog services communicate; default: 4242 -->
+        <!-- Optional: the port on which SpecLog services communicate; 
+        default: 4242 -->
         <add key="SecureUrlSchema" value="false" />  
-        <!-- Optional: whether services use transport level security (SSL); default: false -->
+        <!-- Optional: whether services use transport level security (SSL); 
+        default: false -->
         <add key="ReducedSecurity" value="false" />  
-        <!-- Optional: whether request and response urls have to match; default: false -->
-        <!-- Optional: the folder for plugin repositories; default: <CommonApplicationData>\TechTalk\SpecLog -->
-        <!-- <add key="PluginRepositoryFolder" value="C:\ProgramData\TechTalk\SpecLog" /> -->
+        <!-- Optional: whether request and response urls have to match; 
+        default: false -->
+        <!-- Optional: the folder for plugin repositories; 
+        default: <CommonApplicationData>\TechTalk\SpecLog -->
+        <!-- <add key="PluginRepositoryFolder" 
+        value="C:\ProgramData\TechTalk\SpecLog" /> -->
     </appSettings>
 ```
 1. Refer to [[Secure Server Connection|Secure-Server-Connection]] if you want run the server using SSL/https.
