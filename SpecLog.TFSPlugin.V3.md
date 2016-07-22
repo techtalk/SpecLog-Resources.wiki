@@ -107,7 +107,7 @@ The following limitations exist:
 * Estimates cannot be synchronised
 * Deletions performed in SpecLog cannot be attributed to a user even if impersonation is enabled
 
-#Log Levels
+#Log Entries
 The plugin outputs the following information to the log file depending on the configured [[log level|Server-Setup#troubleshooting-server-setup-problems]]:  
 * `Verbose`: Detailed information for debugging and analysing.
 * `Information`:
