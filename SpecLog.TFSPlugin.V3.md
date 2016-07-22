@@ -73,7 +73,7 @@ To add a new card mapping:
   * **Card template ID**: Enter the ID of the card template. You can view the card's ID in the [[XML view|https://github.com/techtalk/SpecLog-Resources/wiki/Customize-Card-Templates#xml-elements]] of the card template. To view the XML, select **Edit card templates** from the **New Requirement** widget's menu, and switch to the **XML editor** tab.
   **Note:** If you subsequently change the card's ID in the template, you will need to update this setting as well.
   * **Work item type**: Name of the work item type in TFS that the card should be mapped to.
-  * **Area path**: The area the work item should be added to in TFS for requirements defined in SpecLog.
+  * **Area path**: The area the work item should be added to in TFS for requirements defined in SpecLog.  
   **Note:** This path should be one of the paths entered under **Polled area paths**. If you enter a path that is not entered under **Polled area paths**, no synchronisation will take place.
   * **Acceptance criterion field**: The name of the TFS field used to store acceptance criteria for this card type.
   * **Description field**: The name of the TFS field used to store the description.
