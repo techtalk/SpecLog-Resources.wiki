@@ -2,9 +2,15 @@
 
 This section covers synchronising work items with with Microsoft Team Foundation Server using SpecLog.TFSPlugin.V3. More information on work item tracking synchronisation in general can be found [[here|Synchronization-Workitems]]. Information on synchronisation with earlier (legacy) versions of the plugin can be found [[here|Synchronization-Workitems-TFS]].
 
-**Warning:** If you have previously synchronised a repository with an earlier version of the TFS synchronisation plugin (V1 or V2), you should first [[migrate your repositories|Migrating-to-SpecLog.TFSPlugin.V3-from-Earlier-Plugin-Versions]] before enabling the V3 plugin and synchronising these repositories with TFS. If you do not migrate your repository, all requirements in your repository will be treated as new requirements, and will be added to TFS, resulting in duplicate work items.  
-**Once you have migrated to V3, you should not revert to an earlier plugin version, as this can cause issues with the synchronisation of existing items!**
-
+<table>
+<tr>
+<td>
+[[ScreenShots/warning.png]] <b>WARNING</b><br>
+If you have previously synchronised a repository with an earlier version of the TFS synchronisation plugin (V1 or V2), you should first [[migrate your repositories|Migrating-to-SpecLog.TFSPlugin.V3-from-Earlier-Plugin-Versions]] before enabling the V3 plugin and synchronising these repositories with TFS. If you do not migrate your repository, all requirements in your repository will be treated as new requirements, and will be added to TFS, resulting in duplicate work items.<br>
+<b>Once you have migrated to V3, you should not revert to an earlier plugin version, as this can cause issues with the synchronisation of existing items!</b>
+</td>
+</tr>
+</table>
 
 This topic consists of the following sections:  
 [[Supported TFS Versions and Templates|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#supported-tfs-versions-and-templates]]  
