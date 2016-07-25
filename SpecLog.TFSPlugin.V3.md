@@ -107,7 +107,8 @@ If no matching TFS user can be found the plugin synchronises the updates without
 ##Configuring Card Mappings##
 You can map card templates (e.g. user stories, user activities) to specific TFS work item types (e.g. product backlog item, feature).
 
-To add a new card mapping:
+To add a new card mapping:  
+
 1. Select the template you are using from the drop-down list.
 1. Click on the **Add** button. A new section is added to the configuration with some fields pre-filled:  
   XXX SCREENSHOT XXX  
