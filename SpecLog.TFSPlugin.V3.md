@@ -7,7 +7,8 @@ This section covers synchronising work items with with Microsoft Team Foundation
 <td>
 [[ScreenShots/warning.png]] <b>WARNING</b><br>
 If you have previously synchronised a repository with an earlier version of the TFS synchronisation plugin (V1 or V2), you should first [[migrate your repositories|Migrating-to-SpecLog.TFSPlugin.V3-from-Earlier-Plugin-Versions]] before enabling the V3 plugin and synchronising these repositories with TFS. If you do not migrate your repository, all requirements in your repository will be treated as new requirements, and will be added to TFS, resulting in duplicate work items.<br>
-<b>Once you have migrated to V3, you should not revert to an earlier plugin version, as this can cause issues with the synchronisation of existing items!</b>
+<b>Once you have migrated to V3, you should not revert to an earlier plugin version, as this can cause issues with the synchronisation of existing items!</b><br>
+Please also refer to the [[known limitations|SpecLog.TFSPlugin.V3#limitations]] before upgrading, as the current version of the plugin has a few minor limitations compared to previous versions.
 </td>
 </tr>
 </table>
@@ -164,7 +165,8 @@ The following limitations exist:
 
 * Changes to the order of acceptance criteria in SpecLog do not trigger synchronisation with TFS. You need to make a manual change to the content to force synchronisation.
 * Deletions performed in SpecLog cannot be attributed to a user even if impersonation is enabled
-* Gherkin files attached to requirements XXX What was it we can't do? XXX
+* When using V3 of the TFS plugin, **Gherkin files stored in TFS version control cannot currently be synchronised**. If you link a Gherkin file with a requirement in this way, an error message will be displayed instead of the contents of the Gherkin file. The Gherkin synchronisation plugin will be upgrade accordingly in future. 
+  **You can still link and synchronise Gherkin files in other source control systems.**
 
 #Log Entries
 The plugin outputs the following information to the log file depending on the configured [[log level|Server-Setup#troubleshooting-server-setup-problems]]:  
