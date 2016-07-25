@@ -6,8 +6,8 @@ This section covers synchronising work items with with Microsoft Team Foundation
 <tr>
 <td>
 [[ScreenShots/warning.png]] <b>WARNING</b><br>
-If you have previously synchronised a repository with an earlier version of the TFS synchronisation plugin (V1 or V2), you should first [[migrate your repositories|Migrating-to-SpecLog.TFSPlugin.V3-from-Earlier-Plugin-Versions]] before enabling the V3 plugin and synchronising these repositories with TFS. If you do not migrate your repository, all requirements in your repository will be treated as new requirements, and will be added to TFS, resulting in duplicate work items.<br>
-<b>Once you have migrated to V3, you should not revert to an earlier plugin version, as this can cause issues with the synchronisation of existing items!</b><br>
+If you have previously synchronised a repository with an earlier version of the TFS synchronisation plugin (V1 or V2), you should first [[migrate your repositories|Migrating-to-SpecLog.TFSPlugin.V3-from-Earlier-Plugin-Versions]] before enabling the V3 plugin and synchronising these repositories with TFS. If you do not migrate your repository, all requirements in your repository will be treated as new requirements, and will be added to TFS, resulting in duplicate work items.<br><br>
+<b>Once you have migrated to V3, you should not revert to an earlier plugin version, as this can cause issues with the synchronisation of existing items!</b><br><br>
 Please also refer to the [[known limitations|SpecLog.TFSPlugin.V3#limitations]] before upgrading, as the current version of the plugin has a few minor limitations compared to previous versions.
 </td>
 </tr>
