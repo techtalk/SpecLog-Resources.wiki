@@ -69,7 +69,7 @@ Configuring the plugin depends on whether you are using TFS on-premise or Visual
 ##On-premise settings
 * **TFS URL**: Name of the TFS collection where the project is hosted (the default collection name in TFS is: `https://<YourTFSServerName>/tfs/DefaultCollection`)
 * **Project**: Name of the project in TFS
-* **TFS User**: Click on the **Change** button to enter the TFS user name and password used by the plugin to connect to TFS. See the notes [[below|Synchronization-Workitems-TFS#required-permissions-for-synchronizing-with-tfs]] XXX UPDATE LINK XXX for information on the permissions required by this user.
+* **TFS User**: Click on the **Change** button to enter the TFS user name and password used by the plugin to connect to TFS. See the notes [[below|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#required-permissions-for-synchronising-with-tfs]] for information on the permissions required by this user.
 * **Enable Impersonation**: If enabled, the plugin tries to map the SpecLog user to a matching TFS user when synchronising updates. If a matching user is found, changes made in TFS are attributed to this user (with the exception of deletions).
 * **Polling interval**: The interval in minutes used by the plugin to synchronise changes between TFS and SpecLog (in both directions).
 * **Enable back-synchronisation from TFS**: Enable this option to synchronise changes made in TFS to linked work items back to SpecLog.
