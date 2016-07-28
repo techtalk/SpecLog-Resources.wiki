@@ -93,6 +93,8 @@ Configuring the plugin depends on whether you are using TFS on-premise or Visual
 
 <a id="Impersonation"></a>
 ##Impersonation for TFS Users  
+**Note:** Impersonation is not supported with Visual Studio Online.
+
 If the **Enable Impersonation** option is enabled in the plugin settings, the plugin attempts to map the SpecLog user who modified a requirement to a matching TFS user. If a matching user is found, the change is synchronised with TFS using that user. The email address [[of the user account|Server-Access-Management]] on the SpecLog server (e.g. `MyName@MyCompany.com`) is taken as the basis. Based on this email address, SpecLog searches for a matching TFS user in the following order:
 
 1. A TFS user with a matching __Active Directory Domain User Email Address__ (note that the __Preferred Email Adress__ entered for the user in TFS is currently ignored)
