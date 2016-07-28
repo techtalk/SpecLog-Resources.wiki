@@ -60,10 +60,10 @@ To configure the plugin:
 1. Select **Configure plugins** for the repository you want to synchronise work items with:  
   [[/ScreenShots/ManageRepositoriesConfigurePlugins.png]]  
 1. Select **Configure** for the plugin you want to configure from the menu on the right:  
-  [[/ScreenShots/ManageRepositoriesPluginConfiguration.png]]  
+  [[/ScreenShots/Server_plugin_config.png]]  
   **XXX UPDATE SCREENSHOT WITH V3 XXX**
-1. The plugins settings are displayed:
-  [[/ScreenShots/TFSSynchronizationConfiguration.png]]  
+1. The plugins settings are displayed:  
+  [[/ScreenShots/TFSPlugin-V3-Settings.png]]  
   **XXX UPDATE SCREENSHOT WITH V3 XXX**  
 Configuring the plugin depends on whether you are using TFS on-premise or Visual Studio Online (TFS server, visualstudio.com).
 
@@ -112,7 +112,7 @@ To add a new card mapping:
 
 1. Select the template you are using from the drop-down list.
 1. Click on the **Add** button. A new section is added to the configuration with some fields pre-filled:  
-  XXX SCREENSHOT XXX  
+  [[/ScreenShots/V3-card-mapping.png]] 
 1. Configure the mapping:  
   * **Card template ID**: Enter the ID of the card template. You can view the card's ID in the [[XML view|https://github.com/techtalk/SpecLog-Resources/wiki/Customize-Card-Templates#xml-elements]] of the card template. To view the XML, select **Edit card templates** from the **New Requirement** widget's menu, and switch to the **XML editor** tab.
   **Note:** If you subsequently change the card's ID in the template, you will need to update this setting as well.
