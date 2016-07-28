@@ -121,6 +121,11 @@ To add a new card mapping:
   * **Description field**: The name of the TFS field used to store the description.
   * **Create requirement from new TFS Work Item**: If you enable this option and **Enable back-synchronisation from TFS** is enabled, new requirements are added to SpecLog for each work item added to TFS.
 
+##Changes to Requirements after Synchronisation
+
+
+If a requirement in SpecLog has already been synchronised with TFS, you can change the requirement card type in SpecLog and the TFS 
+
 
 #Synchronisation
 
