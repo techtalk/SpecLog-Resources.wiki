@@ -179,7 +179,7 @@ The following limitations exist:
 
 #Log Entries
 The plugin outputs the following information to the log file depending on the configured [[log level|Server-Setup#troubleshooting-server-setup-problems]]:  
-* `Verbose`: Detailed information for debugging and analysing.
+* `Verbose`: Detailed information for debugging and analysing (disabled by default).
 * `Information`:
   * Information on when the plugin is started and stopped
   * Information on each sychronisation cycle with a summary of the actions performed
