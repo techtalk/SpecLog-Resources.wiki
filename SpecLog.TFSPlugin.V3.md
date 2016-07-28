@@ -61,10 +61,8 @@ To configure the plugin:
   [[/ScreenShots/ManageRepositoriesConfigurePlugins.png]]  
 1. Select **Configure** for the plugin you want to configure from the menu on the right:  
   [[/ScreenShots/Server_plugin_config.png]]  
-  **XXX UPDATE SCREENSHOT WITH V3 XXX**
 1. The plugins settings are displayed:  
   [[/ScreenShots/TFSPlugin-V3-Settings.png]]  
-  **XXX UPDATE SCREENSHOT WITH V3 XXX**  
 Configuring the plugin depends on whether you are using TFS on-premise or Visual Studio Online (TFS server, visualstudio.com).
 
 ##On-premise settings
