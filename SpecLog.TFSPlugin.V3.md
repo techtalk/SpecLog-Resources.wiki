@@ -90,7 +90,7 @@ Configuring the plugin depends on whether you are using TFS on-premise or Visual
 * **Enable Impersonation**: This option is not supported in VSTS
 * **Polling interval**: The interval in minutes used by the plugin to synchronise changes between TFS and SpecLog (in both directions).
 * **Enable back-synchronisation from TFS**: Enable this option to synchronise changes made in TFS to linked work items back to SpecLog.
-* **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated).	
+* **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated). You need to specify the full area path (e.g. `SpecLog.Dev.VSScrum\Demo`).  
 * **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new [[card mapping|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#configuring-card-mappings]]
 
 <a id="Impersonation"></a>
