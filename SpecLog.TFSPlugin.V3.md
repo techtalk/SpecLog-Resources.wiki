@@ -148,6 +148,9 @@ The TFS user assigned to the plugin is used to synchronise data with TFS, and re
 
 If you are experiencing problems relating to permissions, we recommend first verifying whether you can access the TFS project with your user account. If so, enter your account details in the plugin's settings and test the synchronisation. Provided you can access the TFS project, the synchornisation service should also be able to synchronise requirements from SpecLog to TFS using your account (although impersonation may not work).
 
+##Resolving Synchronisation Conflicts
+If conflicting changes are made in both SpecLog and TFS, the changes in SpecLog take precedence, and those made in TFS are discarded. There is no merge function.
+
 <a id="SyncSchedule"></a>
 ##Synchronisation Schedule
 
@@ -171,7 +174,8 @@ Fields in requirements in SpecLog (i.e. header, goal, title, actor) are transfer
 * All fields in the requirement card are synchronised with the `Description` field in TFS, including any prefixes.
 
 ##Acceptance Criteria
-Acceptance criteria and attachments are written to the **Acceptance Criteria** field in TFS, and attachments are also listed on the **Attachments** tab.
+Acceptance criteria and attachments are written to the **Acceptance Criteria** field in TFS, and attachments are also listed on the **Attachments** tab.  
+**Note:** You can only delete attachments in SpecLog. If you delete an attachment in TFS but keep the attachment in SpecLog, the attachment will be restored in TFS the next time the requirement is synchronised.
 
 Reordering acceptance criteria in SpecLog does not count as a change and thus will not trigger the synchronisation with TFS. You need to make a manual change to the content to force synchronisation in this case.
 
