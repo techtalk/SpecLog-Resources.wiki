@@ -93,6 +93,11 @@ Configuring the plugin depends on whether you are using TFS on-premise or Visual
 * **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated). You need to specify the full area path (e.g. `SpecLog.Dev.VSScrum\Demo`).  
 * **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new [[card mapping|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#configuring-card-mappings]]
 
+###Changing the TFS Project or URL
+If you move an existing project to a new URL or change the project name, you can simply update the entries in the plugin's configuration, and the synchronisation will continue to work.
+
+If you add a new (blank) TFS project to replace the old project, use the migration tool to remove the existing synchronisation data from the SpecLog database before synchronising with the new project.
+
 <a id="Impersonation"></a>
 ##Impersonation for TFS Users  
 **Note:** Impersonation is not supported with Visual Studio Online.
@@ -121,7 +126,8 @@ To add a new card mapping:
   * **Work item type**: Name of the work item type in TFS that the card should be mapped to.  
     **Note:** If you edit the target work item type after synchronising requirements with TFS, previously synchronised requirements will retain their original work item type. The new target work item type is only applied to new (i.e. previously unsynchronised) requirements.
   * **Area path**: The area the work item should be added to in TFS for requirements defined in SpecLog.  
-  **Note:** This path should be one of the paths entered under **Polled area paths**. If you enter a path that is not entered under **Polled area paths**, no synchronisation will take place.
+  **Note:** This path should be one of the paths entered under **Polled area paths**. If you enter a path that is not entered under **Polled area paths**, no synchronisation will take place.  
+  If you change this path after previously synchronising requirements, previously synchronised requirements will retain their original area path, and changes made in SpecLog will continue to be synchronised at that location. However, any changes made **in TFS** can no longer be synchronised with SpecLog, as SpecLog will no longer poll this area path for updates. In this case, you can manually change the area path in TFS to allow these work items to synchronise.
   * **Acceptance criterion field**: The name of the TFS field used to store acceptance criteria for this card type.
   * **Description field**: The name of the TFS field used to store the description.
   * **Create requirement from new TFS Work Item**: If you enable this option and **Enable back-synchronisation from TFS** is enabled, new requirements are added to SpecLog for each work item added to TFS.
