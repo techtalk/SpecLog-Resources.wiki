@@ -126,11 +126,10 @@ To add a new card mapping:
   * **Description field**: The name of the TFS field used to store the description.
   * **Create requirement from new TFS Work Item**: If you enable this option and **Enable back-synchronisation from TFS** is enabled, new requirements are added to SpecLog for each work item added to TFS.
 
-##Changes to Requirements after Synchronisation
+##Changes to Card Template after Synchronisation
+If you update a card template (e.g. add a new field), the changes are not immediately synchronised with TFS. Changes are only communicated once you make a change to the contents (e.g. entering data in the new field).
 
-
-If a requirement in SpecLog has already been synchronised with TFS, you can change the requirement card type in SpecLog and the TFS 
-
+You should not make changes of this type in TFS; apply the changes to the card template in SpecLog and synchronise with TFS to update the TFS work items. If make changes to a TFS work item that would require changes to the card template in SpecLog, the contents of the TFS work item can no longer by synchronised and the contents of the TFS card will instead be added to the SpecLog requirements as acceptance criteria.
 
 #Synchronisation
 
