@@ -13,7 +13,7 @@ The following plugins are currently available:
 <table>
 <tr>
 <td>
-[[ScreenShots/warning.png]] <b>ATTENTION</b><br>
+[[ScreenShots/warning.png]] <b>WARNING</b><br>
 The Gherkin synchronisation with TFS is only supported by V1 and V2 of the TFS synchronisation plugin. V3 does not currently support synchronising Gherkin with TFS.
 </td>
 </tr>
