@@ -25,6 +25,8 @@
 * Synchronisation
   * [[Synchronising Repositories|Synchronization Gherkin Git]]
   * [[Synchronising Work Items|Synchronization workitems]]  
+    * [[JIRA Synchronisation|Synchronization-Workitems-JIRA-V2]]
+    * [[TFS Synchronisation|Synchronization-Workitems-TFS]]
   * [[Synchronising with SpecRun|Synchronization SpecRun]]
 * Plugins  
   * [[Server Plugins]]  
