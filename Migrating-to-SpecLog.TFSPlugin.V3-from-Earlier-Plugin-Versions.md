@@ -9,13 +9,14 @@ After migrating to V3, <b>do not revert to a previous version of the synchronisa
 </tr>
 </table>
 
-To migrate a repository to V3:  
-1. Stop the old plugin:
-  1. Select **Manage repositories** from the main menu.
+To migrate a repository to V3: 
+ 
+1. Stop the old plugin:  
+  1. Select **Manage repositories** from the main menu.  
   1. Connect to your server.
   1. Click on the small arrow to the right of the repository you want to migrate and select **Configure plugins**.
   1. Scroll to the `SpecLog.TFSPlugin.V1` or `SpecLog.TFSPlugin.V2` entry and click on the small arrow on the right and select **Configure**.
-  1. Disable the **Enable plugin** check box and click on **Save**.
+  1. Disable the **Enable plugin** check box and click on **Save**.  
 1. Run `SpecLog.TfsPlugin.Console.exe prepareforv3` in the server's `Plugins` directory (see below for details).
 1. Configure the V3 plugin (see above) and enable it.
 
