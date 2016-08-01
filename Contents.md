@@ -23,7 +23,7 @@
   * [[Repository Settings]]  
   * [[Importing and Exporting Repositories]]
 * Synchronisation
-  * [[Synchronising Repositories|Synchronization Gherkin Git]]
+  * [[Synchronising GitHub Repositories|Synchronization Gherkin Git]]
   * [[Synchronising Work Items|Synchronization workitems]]  
     * [[JIRA Synchronisation|Synchronization-Workitems-JIRA-V2]]
     * [[TFS Synchronisation|Synchronization-Workitems-TFS]]
