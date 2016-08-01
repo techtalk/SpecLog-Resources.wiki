@@ -1,12 +1,19 @@
 If you have previously synchronised your repository using either V1 or V2 of the TFS plugin, you need to migrate your repository first before using V3. If you do not migrate to V3, all of the cards in your repository will be treated as new requirements and will be synchronised with TFS as new requirements, duplicating existing requirements in TFS.
 
-**Warning:** After migrating to V3, **do not revert to a previous version of the synchronisation plugin**, as this can cause issues when synchronising existing requirements!
+<table>
+<tr>
+<td>
+[[ScreenShots/warning.png]] <b>WARNING</b><br>
+After migrating to V3, <b>do not revert to a previous version of the synchronisation plugin</b>, as this can cause issues when synchronising existing requirements!
+</td>
+</tr>
+</table>
 
 To migrate a repository to V3:  
-1. Stop the old plugin:  
+1. Stop the old plugin:
   1. Select **Manage repositories** from the main menu.
   1. Connect to your server.
-  1. Click on the small arrow to the right of the repository you want to migrate and select **Configure plugins**
+  1. Click on the small arrow to the right of the repository you want to migrate and select **Configure plugins**.
   1. Scroll to the `SpecLog.TFSPlugin.V1` or `SpecLog.TFSPlugin.V2` entry and click on the small arrow on the right and select **Configure**.
   1. Disable the **Enable plugin** check box and click on **Save**.
 1. Run `SpecLog.TfsPlugin.Console.exe prepareforv3` in the server's `Plugins` directory (see below for details).
