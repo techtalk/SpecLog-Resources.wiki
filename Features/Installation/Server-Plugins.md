@@ -1,12 +1,3 @@
-<table>
-<tr>
-<td>
-[[ScreenShots/warning.png]] <b>WARNING</b><br>
-The Gherkin synchronisation with TFS is only supported by V1 and V2 of the TFS synchronisation plugin. V3 does not currently support synchronising Gherkin with TFS.
-</td>
-</tr>
-</table>
-
 The SpecLog server provides an extensible plug-in infrastructure for connecting with other systems
 and configuring individual per-repository services.
 
@@ -19,7 +10,14 @@ The following plugins are currently available:
 * [[TFS 2010 Gherkin and Workitem Synchronization|Synchronization-Workitems-TFS]] (TechTalk.TFS2010)  
 * [[TFS 2012 Gherkin and Workitem Synchronization|Synchronization-Workitems-TFS|]] (TechTalk.TFS2012)
 
-
+<table>
+<tr>
+<td>
+[[https://raw.githubusercontent.com/wiki/techtalk/SpecLog-Resources/ScreenShots/warning.png]] <b>WARNING</b><br>
+The Gherkin synchronisation with TFS is only supported by V1 and V2 of the TFS synchronisation plugin. V3 does not currently support synchronising Gherkin with TFS.
+</td>
+</tr>
+</table>
 
 ###Configuring plugins
 
