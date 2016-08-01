@@ -1,3 +1,16 @@
+<!---
+<table>
+<tr>
+<td>
+[[ScreenShots/warning.png]] <b>ATTENTION</b><br>
+This section refers to legacy versions of the TFS synchronisation plugin. We recommend using V3 of the TFS plugin instead. Please refer to [[SpecLog.TFSPlugin.V3]] for more details.
+
+Note that if you have synchronised a repository with one of the legacy version of the TFS synchronisation plugin (V1 or V2), you need to first [[migrate your repositories|Migrating-to-SpecLog.TFSPlugin.V3-from-Earlier-Plugin-Versions]] before using the V3 plugin. Please also refer to the [[known limitations|SpecLog.TFSPlugin.V3#limitations]] before upgrading to V3, as V3 currently has a few minor limitations compared to previous versions.
+</td>
+</tr>
+</table>
+--->
+
 This section covers synchronising work items with with Microsoft Team Foundation Server. More information on work item tracking synchronisation in general can be found [[here|Synchronization-Workitems]].
 
 ###Supported TFS versions and templates
