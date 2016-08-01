@@ -10,6 +10,15 @@ The following plugins are currently available:
 * [[TFS 2010 Gherkin and Workitem Synchronization|Synchronization-Workitems-TFS]] (TechTalk.TFS2010)  
 * [[TFS 2012 Gherkin and Workitem Synchronization|Synchronization-Workitems-TFS|]] (TechTalk.TFS2012)
 
+<table>
+<tr>
+<td>
+[[ScreenShots/warning.png]] <b>ATTENTION</b><br>
+The Gherkin synchronisation with TFS is only supported by V1 and V2 of the TFS synchronisation plugin. V3 does not currently support synchronising Gherkin with TFS.
+</td>
+</tr>
+</table>
+
 ###Configuring plugins
 
 Plugins are configured per repository, as they run as a separate instance for each repository.
