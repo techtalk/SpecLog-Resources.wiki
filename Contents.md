@@ -17,6 +17,8 @@
   * [[Adding Requirements|Getting Started - Adding Requirements]]  
   * [[Managing Workspaces|Getting Started - Managing Workspaces]]  
   * [[Further Reading|Getting Started - Further Reading]]  
+* [[Acceptance Criteria]]
+  * [[Linking Gherkin files|Gherkin Attachments For Acceptance Criteria]]
 * [[Repositories|Repository]]  
   * [[Creating Repositories|Create repository]]  
   * [[Stand-alone Repositories|Stand alone repository]]  
