@@ -1,0 +1,22 @@
+Version 1.18.x released on Xth August 2016
+
+***
+##New features
+* Version 3 of the [[TFS synchronisation plugin|SpecLog.TFSPlugin.V3]]
+
+##Improvements
+* When closing the detailed view of a card, the card remains selected on the workspace
+* "Gaspar Nagy" is no longer the prolific author behind all SpecLog-generated Word files
+
+
+##Bugfixes
+* Duplicate IDs (e.g. "US2 (2)") are no longer assigned to new requirements
+* Copying text containing SpecLog links no longer adds XML tags to acceptance criteria
+
+##Upgrading the Server and Client
+
+XXX STATUS? XXX
+Both the client and server components have been updated in 1.17. This release requires the server database schema to be upgraded. Please refer to the section on [[upgrading SpecLog|Upgrade-Installation]] for further details.
+
+##Upgrading from older releases than v1.17 
+Please review all release notes from [[previous releases|Previous-Versions]]!
