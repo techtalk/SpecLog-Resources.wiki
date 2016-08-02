@@ -9,7 +9,7 @@ To install a server to host shared repositories:
 
 The following optional settings can also be configured for shared repositories:
 * [[Work item synchronisation|Synchronization-Workitems]]
-* Source control synchronisation for Gherkin feature files
+* [[Source control synchronisation for Gherkin feature files|Gherkin Attachments For Acceptance Criteria]]
 
 Two license models are available for granting access to shared repositories; server licenses and client licenses. [[Use the evaluation period|Licensing-And-Evaluation]] to determine which model best suits your needs.
 
