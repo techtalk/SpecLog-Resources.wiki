@@ -6,7 +6,7 @@
     * [[Server Setup]]
     * [[Server Access Management]]
     * [[Server Backups|Server Backup]]
-  * [[User Token Files|User Token Files]]  
+  * [[User Token Files|User Token File]]  
 * [[User Interface]]
   * [[Workspaces|Workspace]]
   * [[Requirements Tool Widget]]
