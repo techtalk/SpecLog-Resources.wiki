@@ -30,18 +30,21 @@ This tool migrates repositories synchronised with TFS using a previous version o
 This command migrates a repository previously synchronised with an earlier version (V1 or V2) of the TFS plugin to be compatible with V3. This updates your database to include the synchronisation state required by V3 of the plugin. You can remove the synchronisation state from the database using `removesyncstate` (see below).
 
 Usage:
-`SpecLog.TfsPlugin.Console prepareforv3 repositoryName tfsURL projectName [/connection:DBstring] [/projectTemplate:template] [/areaPath:path]`
+`SpecLog.TfsPlugin.Console prepareforv3 repositoryName tfsURL projectName [/tfsUserName:UserName] [/tfsPassword:Password] [/tfsDomain:Domain] [/connection:DBstring] [/projectTemplate:template]`
 
 * `repositoryName`: The name of the SpecLog repository to migrate
 * `tfsURL`: The URL of the TFS server, e.g. `https://yourTFS.domain/tfs`
 * `projectName`: The name of the project in TFS
+* `/tfsUserName:UserName`: Specifies the TFS user used to authenticate with TFS
+* `/tfsPassword:Password`: Specifies the TFS user's password for authenticating with TFS
+* `/tfsDomain:Domain`: Specifies the domain of the TFS account
 * `/connection:DBstring`: Specifies SpecLog server's database connection string. If no database connection string is specified, the following default value is used: `Server=.;Database=SpecLog;Trusted_Connection=True`
 * `/projectTemplate:template`: Specifies the name of the project template in TFS; either `VSScrum` (default) or `MSFAgile`  
 
 
 <!--- * `/areaPath:path`: Specifies an additional area path filter. --->
+XXX Is  [/areaPath:path] still not used? command line still lists it under help XXX
 
-XXX + Password and user for TFS account XXX
 
 ####removesyncstate
 This command removes the TFS.V3 synchronisation state stored in the database (added using the `prepareforv3` command).
