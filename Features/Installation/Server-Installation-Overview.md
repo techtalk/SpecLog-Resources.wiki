@@ -1,4 +1,4 @@
-SpecLog allows [[repositories to be shared|Shared-Repository]] between clients using a server.
+SpecLog allows [[repositories to be shared|Shared-Repository]] between clients using a server. The server components are included in the installer, but need to be selected during the installation process.
 
 To install a server to host shared repositories:
 
