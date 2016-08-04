@@ -19,7 +19,7 @@ To display help on the command line tool, run the corresponding tool from the co
 * `/password:<password>`: The user's password.
 
 **Example:**
-`SpecLog.TfsPlugin.TestClient.exe https://MyTFS.location/tfs /username:John /userDomain:DOMAIN /password:P@55w0rD1234`
+`SpecLog.TfsPlugin.Console.exe https://MyTFS.location/tfs /username:John /userDomain:DOMAIN /password:P@55w0rD1234`
 
 ##JIRA Test Parameters
 `SpecLog.JiraPluginV2.TestClient.exe` supports the following parameters:
