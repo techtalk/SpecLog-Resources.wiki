@@ -30,7 +30,7 @@ This tool migrates repositories synchronised with TFS using a previous version o
 This command migrates a repository previously synchronised with an earlier version (V1 or V2) of the TFS plugin to be compatible with V3. This updates your database to include the synchronisation state required by V3 of the plugin. You can remove the synchronisation state from the database using `removesyncstate` (see below).
 
 Usage:
-`SpecLog.TfsPlugin.Console prepareforv3 repositoryName tfsURL projectName [/tfsUserName:UserName] [/tfsPassword:Password] [/tfsDomain:Domain] [/connection:DBstring] [/projectTemplate:template]`
+`SpecLog.TfsPlugin.Console prepareforv3 repositoryName tfsURL projectName [/tfsUserName:UserName] [/tfsPassword:Password] [/tfsDomain:Domain] [/connection:DBstring] [/projectTemplate:Template] [/areaPath:Path]`
 
 * `repositoryName`: The name of the SpecLog repository to migrate
 * `tfsURL`: The URL of the TFS server, e.g. `https://yourTFS.domain/tfs`
@@ -40,10 +40,7 @@ Usage:
 * `/tfsDomain:Domain`: Specifies the domain of the TFS account
 * `/connection:DBstring`: Specifies SpecLog server's database connection string. If no database connection string is specified, the following default value is used: `Server=.;Database=SpecLog;Trusted_Connection=True`
 * `/projectTemplate:template`: Specifies the name of the project template in TFS; either `VSScrum` (default) or `MSFAgile`  
-
-
-<!--- * `/areaPath:path`: Specifies an additional area path filter. --->
-XXX Is  [/areaPath:path] still not used? command line still lists it under help XXX
+* `/areaPath:path`: You can specify the area paths (comma-separated) in TFS used to store requirements synchronised from SpecLog
 
 
 ####removesyncstate
