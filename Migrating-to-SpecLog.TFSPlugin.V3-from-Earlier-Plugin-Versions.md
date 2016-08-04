@@ -40,7 +40,7 @@ Usage:
 * `/tfsDomain:Domain`: Specifies the domain of the TFS account
 * `/connection:DBstring`: Specifies SpecLog server's database connection string. If no database connection string is specified, the following default value is used: `Server=.;Database=SpecLog;Trusted_Connection=True`
 * `/projectTemplate:template`: Specifies the name of the project template in TFS; either `VSScrum` (default) or `MSFAgile`  
-* `/areaPath:path`: You can specify the area paths (comma-separated) in TFS whose requirements synchronised from SpecLog will be migrated.
+* `/areaPath:path`: You can specify the area paths (comma-separated) in TFS whose requirements synchronised from SpecLog will be migrated. If not specified, the default area (with the same name as the project) is used.
 
 
 ####removesyncstate
