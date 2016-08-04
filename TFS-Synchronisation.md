@@ -39,3 +39,8 @@ Acceptance criteria and attachments are written to the **Acceptance Criteria** f
 Reordering acceptance criteria in SpecLog does not count as a change and thus will not trigger the synchronisation with TFS. You need to make a manual change to the content to force synchronisation in this case.
 
 **Warning:** Do not edit acceptance criteria in TFS! Changes made to acceptance criteria in TFS cannot be synchronised with SpecLog even if back-synchronisation is enabled. Changes made in TFS will be overwritten by the contents in your SpecLog repository.
+
+# Related Links
+[[TFS Synchronisation Plugin V3|SpecLog.TFSPlugin.V3]]  
+[[Migrating to SpecLog.TFSPlugin.V3 from Earlier Plugin Versions]]  
+[[Configuring the SpecLog Server Plugin|Configuring-the-SpecLog-Server-TFS-Plugin]]  
