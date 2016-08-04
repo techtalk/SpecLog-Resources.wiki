@@ -171,7 +171,7 @@ Tags are added to the `Tags` section in TFS. if back-synchronistaion is enabled,
 Fields in requirements in SpecLog (i.e. header, goal, title, actor) are transferred to TFS as follows:
 
 * The field defined as the **Header** in the [[requirement card template|Customize-Card-Templates]] is synchronised with the `Title` field in TFS.
-* All fields in the requirement card are synchronised with the `Description` field in TFS, including any prefixes.
+* All fields in the requirement card are synchronised with the `Description` field in TFS, including any field prefixes.
 
 ##Acceptance Criteria
 Acceptance criteria and attachments are written to the **Acceptance Criteria** field in TFS, and attachments are also listed on the **Attachments** tab.  
