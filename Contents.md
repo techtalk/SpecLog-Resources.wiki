@@ -32,8 +32,12 @@
 * Synchronisation
    * [[Synchronising GitHub Repositories|Synchronization Gherkin Git]]
    * [[Synchronising Work Items|Synchronization workitems]]  
-     * [[JIRA Synchronisation|Synchronization-Workitems-JIRA-V2]]
-     * [[TFS Synchronisation|Synchronization-Workitems-TFS]]
+   * [[JIRA Synchronisation|Synchronization-Workitems-JIRA-V2]]
+   * [[TFS Synchronisation|Synchronization-Workitems-TFS]]
+      * [[TFS Synchronisation Plugin V3|SpecLog.TFSPlugin.V3]]
+      * [[Migrating from Previous Plugin Versions|Migrating to SpecLog.TFSPlugin.V3 from Earlier Plugin Versions]]
+      * [[Configuring the SpecLog Server TFS Plugin]]
+      * [[TFS Synchronisation]]
    * [[Synchronising with SpecRun|Synchronization SpecRun]]
 * Plugins  
    * [[Server Plugins]]  
