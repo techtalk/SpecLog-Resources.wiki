@@ -69,3 +69,8 @@ The plugin outputs the following information to the log file depending on the co
   * TFS session creation exceptions
   * Impersonation errors
   * Errors parsing work items
+
+# Related Links
+[[Migrating from Previous Plugin versions|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#migrating-from-previous-plugin-versions]]  
+[[Configuring the SpecLog Server Plugin|Configuring-the-SpecLog-Server-TFS-Plugin]]  
+[[Synchronisation|TFS-Synchronisation]]
