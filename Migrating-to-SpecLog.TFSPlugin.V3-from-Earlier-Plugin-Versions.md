@@ -35,8 +35,8 @@ Usage:
 * `repositoryName`: The name of the SpecLog repository to migrate
 * `tfsURL`: The URL of the TFS server, e.g. `https://yourTFS.domain/tfs`
 * `projectName`: The name of the project in TFS
-* `/tfsUserName:UserName`: Specifies the TFS user used to authenticate with TFS
-* `/tfsPassword:Password`: Specifies the TFS user's password for authenticating with TFS
+* `/tfsUserName:UserName`: Specifies the TFS user used to authenticate with TFS; default: the current user
+* `/tfsPassword:Password`: Specifies the TFS user's password for authenticating with TFS; default: the current user's password
 * `/tfsDomain:Domain`: Specifies the domain of the TFS account
 * `/connection:DBstring`: Specifies SpecLog server's database connection string. If no database connection string is specified, the following default value is used: `Server=.;Database=SpecLog;Trusted_Connection=True`
 * `/projectTemplate:template`: Specifies the name of the project template in TFS; either `VSScrum` (default) or `MSFAgile`  
