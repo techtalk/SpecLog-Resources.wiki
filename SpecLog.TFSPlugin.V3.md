@@ -73,6 +73,6 @@ The plugin outputs the following information to the log file depending on the co
   * Errors parsing work items
 
 # Related Links
-[[Migrating to SpecLog.TFSPlugin.V3 from Earlier Plugin Versions]]
+[[Migrating to SpecLog.TFSPlugin.V3 from Earlier Plugin Versions]]  
 [[Configuring the SpecLog Server Plugin|Configuring-the-SpecLog-Server-TFS-Plugin]]  
 [[Synchronisation|TFS-Synchronisation]]
