@@ -58,3 +58,8 @@ Tests the connection to TFS. For more details, see [[test connection tool|Connec
 
 ####help
 This command outputs information on the available commands. Use `SpecLog.TfsPlugin.Console help command` to display detailed information on a specific command.
+
+# Related Links
+[[TFS Synchronisation Plugin V3|SpecLog.TFSPlugin.V3]]  
+[[Configuring the SpecLog Server Plugin|Configuring-the-SpecLog-Server-TFS-Plugin]]  
+[[Synchronisation|TFS-Synchronisation]]
