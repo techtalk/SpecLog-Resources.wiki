@@ -54,7 +54,7 @@ Usage:
 * `/q`: Disables interactive mode; all operations are performed without requiring confirmation
 
 ####testconnection
-Tests the connection to TFS. This command's syntax is the same as the [[test connection tool|Connection-Test-Tools]]. Use this command to verify that you can connect to TFS successfully.
+Tests the connection to TFS. For more details, see [[test connection tool|Connection-Test-Tools]]. Use this command to verify that you can connect to TFS successfully.
 
 ####help
 This command outputs information on the available commands. Use `SpecLog.TfsPlugin.Console help command` to display detailed information on a specific command.
