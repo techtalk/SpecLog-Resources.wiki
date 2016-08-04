@@ -84,3 +84,9 @@ To add a new card mapping:
 If you update a card template (e.g. add a new field), the changes are not immediately synchronised with TFS. Changes are only communicated once you make a change to the contents (e.g. entering data in the new field).
 
 You should not make changes of this type in TFS; apply the changes to the card template in SpecLog and synchronise with TFS to update the TFS work items. If make changes to a TFS work item that would require changes to the card template in SpecLog, the contents of the TFS work item can no longer by synchronised and the contents of the TFS card will instead be added to the SpecLog requirements as acceptance criteria.
+
+
+# Related Links
+[[TFS Synchronisation Plugin V3|SpecLog.TFSPlugin.V3]]  
+[[Migrating from Previous Plugin versions|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#migrating-from-previous-plugin-versions]]  
+[[Synchronisation|TFS-Synchronisation]]
