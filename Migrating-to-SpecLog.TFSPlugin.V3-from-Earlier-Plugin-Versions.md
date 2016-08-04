@@ -4,7 +4,7 @@ If you have previously synchronised your repository using either V1 or V2 of the
 <tr>
 <td>
 [[ScreenShots/warning.png]] <b>WARNING</b><br>
-After migrating to V3, <b>do not revert to a previous version of the synchronisation plugin</b>, as this can cause issues when synchronising existing requirements!
+After migrating to V3, <b>we recommend not reverting back to a previous version of the synchronisation plugin</b>, as this may cause issues when synchronising existing requirements!
 </td>
 </tr>
 </table>
