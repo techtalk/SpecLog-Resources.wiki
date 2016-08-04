@@ -11,7 +11,7 @@ To display help on the command line tool, run the corresponding tool from the co
 `>SpecLog.TfsPlugin.TestClient.exe help`
 
 ##TFS Test Parameters
-`SpecLog.TfsPlugin.TestClient.exe` supports the following parameters:
+`SpecLog.TfsPlugin.Console.exe` and `SpecLog.TfsPlugin.TestClient.exe` (legacy) support the following parameters:
 
 * `<tfsURL>` (**required**): The URL of your TFS server, e.g. `https://tfs.location/tfs`
 * `/userName:<user>`: The name of the user to test the connection with. If not specified, the current Windows user is used.
