@@ -18,7 +18,7 @@ Please also refer to the [[known limitations|SpecLog.TFSPlugin.V3#limitations]] 
 This topic consists of the following sections:  
 [[Supported TFS Versions and Templates|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#supported-tfs-versions-and-templates]]  
 [[Migrating from Previous Plugin versions|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#migrating-from-previous-plugin-versions]]  
-[[Configuring the SpecLog Server Plugin|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#configuring-the-speclog-server-plugin]]  
+[[Configuring the SpecLog Server Plugin|Configuring-the-SpecLog-Server-TFS-Plugin]]  
 [[Synchronisation|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#synchronisation]]  
 [[Known Limitations|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#limitations]]  
 [[Log Entries|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#log-entries]]  
