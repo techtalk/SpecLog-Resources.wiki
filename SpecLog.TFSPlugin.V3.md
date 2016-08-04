@@ -21,7 +21,7 @@ This topic consists of the following sections:
 [[Log Entries|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#log-entries]]  
 
 The following topics contain relevant information on configuring synchronisation and migrating from previous versions of the synchronisation plugin:  
-[[Migrating from Previous Plugin versions|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#migrating-from-previous-plugin-versions]]  
+[[Migrating to SpecLog.TFSPlugin.V3 from Earlier Plugin Versions]]  
 [[Configuring the SpecLog Server Plugin|Configuring-the-SpecLog-Server-TFS-Plugin]]  
 [[Synchronisation|TFS-Synchronisation]]  
 
