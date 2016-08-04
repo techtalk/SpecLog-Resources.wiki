@@ -88,5 +88,5 @@ You should not make changes of this type in TFS; apply the changes to the card t
 
 # Related Links
 [[TFS Synchronisation Plugin V3|SpecLog.TFSPlugin.V3]]  
-[[Migrating to SpecLog.TFSPlugin.V3 from Earlier Plugin Versions]]
+[[Migrating to SpecLog.TFSPlugin.V3 from Earlier Plugin Versions]]  
 [[Synchronisation|TFS-Synchronisation]]
