@@ -12,6 +12,7 @@
     * [[Requirements Tool Widget]]
     * [[New Requirement Tool Widget]]
     * [[Navigator|Navigator Tool Widget]]
+    * [[Keyboard shortcuts|Hot keys]]
 * [[Getting Started]]
    * [[Creating a Stand-alone Repository|Getting Started - Creating a Stand-alone Repository]]  
    * [[Adding Requirements|Getting Started - Adding Requirements]]  
@@ -42,5 +43,5 @@
    * [[Server Plugins]]  
    * [[Custom Plugins]]  
 * Release Notes
-   * [[Latest Version (1.17)|New-in-Version-1.17]]
-* [[Previous Versions]]
+  * [[Latest Version (1.17)|New-in-Version-1.17]]
+  * [[Previous Versions]]
