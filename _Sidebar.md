@@ -42,6 +42,7 @@
 * Plugins  
   * [[Server Plugins]]  
   * [[Custom Plugins]]  
+* [[Story Maps|Story-Map]]
 * Release Notes
   * [[Latest Version (1.17)|New-in-Version-1.17]]
   * [[Previous Versions]]
