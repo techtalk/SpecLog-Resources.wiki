@@ -97,7 +97,9 @@ The `<Fields>` element specifies which fields are displayed on the card. The fol
     
 ### <a id="Synchronization"></a>Synchronization
 
-Cards that require synchronisation with your work item tracking system require the `<SynchronisedTo>` element. Use the `<SynchTarget>` element to determine which [[work item synchronization provider|Synchronization-Workitems]] should be used to synchronise requirements of this type. The following synchronization targets are supported by default:
+**Note:** When using V3 of the synchronisation plugin, card mappings are defined in the plugin's configuration instead.
+
+When using V1 or V2 of the synchronisation plugins, you need to determine which card types should be synchronised with your work item tracking system. To determine that a card type should be synchronised, enable the corresponding check box (**SpecLog.JiraPlugin** or **Techtalk.TFSSync**) in the card template. You can also customise the XML directly; in this case your card templates require the `<SynchronisedTo>` element. Use the `<SynchTarget>` element to determine which [[work item synchronization provider|Synchronization-Workitems]] should be used to synchronise requirements of this type. The following synchronization targets are supported by default:
 * TechTalk.TFSSync
 * SpecLog.JiraPlugin
 
