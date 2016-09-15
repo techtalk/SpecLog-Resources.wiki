@@ -19,9 +19,12 @@ The setup procedure for the service depends on the type of work item tracking sy
 * [[Setup instructions for Microsoft Team Foundation Server|Synchronization-Workitems-TFS]]
 * [[Setup instructions for Atlassian JIRA|Synchronization-Workitems-JIRA]]
 
-### Enabling synchronisation for specific requirement types
+### Enabling synchronisation for specific requirement types (V2 and earlier plugins)
 
-You need to enable synchronisation for each individual requirement type using the `<SynchronisedTo/>` element in the [[card template configuration of the repository|Customize-Card-Templates#wiki-Synchronization]].
+If you are using V1 or V2 of the synchronisation plugin for JIRA/TFS, you need to enable synchronisation for each individual requirement type by enabling the corresponding check box in the card template or using the `<SynchronisedTo/>` XML element in the [[card template configuration of the repository|https://github.com/techtalk/SpecLog-Resources/wiki/Customize-Card-Templates#Synchronization]].
+
+**This step is not necessary when using V3 of the synchronisation plugin**, as the card mappings are defined in the plugin's configuration instead.
+
 
 <a id="ReSyncWorkItems"></a>
 ### Re-synchronising existing requirements to work items
