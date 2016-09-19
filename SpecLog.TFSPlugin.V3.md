@@ -1,5 +1,3 @@
-*This page is a work in progress and relates to a feature that has not yet been released!*
-
 This section covers synchronising work items with with Microsoft Team Foundation Server using SpecLog.TFSPlugin.V3. More information on work item tracking synchronisation in general can be found [[here|Synchronization-Workitems]]. Information on synchronisation with earlier (legacy) versions of the TFS plugin can be found [[here|Synchronization-Workitems-TFS]].
 
 <table>
