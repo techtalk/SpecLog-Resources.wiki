@@ -7,11 +7,14 @@ Version 1.18.x released on Xth August 2016
 ##Improvements
 * When closing the detailed view of a card, the card remains selected on the workspace
 * "Gaspar Nagy" is no longer the prolific author behind all SpecLog-generated Word files
+* The .config files in the installer no longer overwritten existing files, but are installed with the .sample ending instead 
 
-
-##Bugfixes
+##Bug fixes
 * Duplicate IDs (e.g. "US2 (2)") are no longer assigned to new requirements
 * Copying text containing SpecLog links no longer adds XML tags to acceptance criteria
+* Acceptance criteria no longer sometimes get cluttered with FlowDocument markup
+* SpecLog now opens on the same screen as in the last session when using multiple monitors
+
 
 ##Upgrading the Server and Client
 
