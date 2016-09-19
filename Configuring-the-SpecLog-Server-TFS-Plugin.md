@@ -21,7 +21,7 @@ Configuring the plugin depends on whether you are using TFS on-premise or Visual
 * **TFS User**: Click on the **Change** button to enter the TFS user name and password used by the plugin to connect to TFS. Refer to the [[TFS Synchronisation]] chapter for information on the permissions required by this user.
 * **Enable Impersonation**: If enabled, the plugin tries to map the SpecLog user to a matching TFS user when synchronising updates. If a matching user is found, changes made in TFS are attributed to this user (with the exception of deletions).
 * **Polling interval**: The interval in minutes used by the plugin to synchronise changes between TFS and SpecLog (in both directions).
-* **Enable back-synchronisation from TFS**: Enable this option to synchronise changes made in TFS to linked work items back to SpecLog.
+* **Enable back-synchronisation from TFS**: Enable this option to synchronise changes made in TFS to linked work items back to SpecLog. If this option is enabled, deleting a work items in TFS linked to a SpecLog requirement also deletes the SpecLog requirement.
 * **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated). You need to specify the full area path (e.g. `SpecLog.Dev.VSScrum\Demo`).  
   **Note:** If you move a work item in TFS to a path not specified here, the requirements is no longer synchronised in either direction.
 * **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new [[card mapping|https://github.com/techtalk/SpecLog-Resources/wiki/Configuring-the-SpecLog-Server-TFS-Plugin#configuring-card-mappings]]
@@ -37,7 +37,7 @@ Configuring the plugin depends on whether you are using TFS on-premise or Visual
 	* **Confirm password**: Enter the password here a second time to confirm it
 * **Enable Impersonation**: This option is not supported in VSTS
 * **Polling interval**: The interval in minutes used by the plugin to synchronise changes between TFS and SpecLog (in both directions).
-* **Enable back-synchronisation from TFS**: Enable this option to synchronise changes made in TFS to linked work items back to SpecLog.
+* **Enable back-synchronisation from TFS**: Enable this option to synchronise changes made in TFS to linked work items back to SpecLog. If this option is enabled, deleting a work items in TFS linked to a SpecLog requirement also deletes the SpecLog requirement.
 * **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated). You need to specify the full area path (e.g. `SpecLog.Dev.VSScrum\Demo`).  
 * **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new [[card mapping|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#configuring-card-mappings]]
 
