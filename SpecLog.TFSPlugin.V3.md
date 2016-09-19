@@ -51,8 +51,9 @@ The following limitations exist:
 
 * Changes to the order of acceptance criteria in SpecLog do not trigger synchronisation with TFS. You need to make a manual change to the content to force synchronisation.
 * Deletions performed in SpecLog cannot be attributed to a user even if impersonation is enabled
-* When using V3 of the TFS plugin, **Gherkin files stored in TFS version control cannot currently be synchronised**. If you link a Gherkin file with a requirement in this way, an error message will be displayed instead of the contents of the Gherkin file. The Gherkin synchronisation plugin will be upgrade accordingly in future. 
-  **You can still link and synchronise Gherkin files in other source control systems.**
+* When using V3 of the TFS plugin, **Gherkin files stored in TFS version control cannot currently be synchronised**. If you link a Gherkin file with a requirement in this way, an error message will be displayed instead of the contents of the Gherkin file. The Gherkin synchronisation plugin will be upgrade accordingly in future.  
+
+  **You can still link and synchronise Gherkin files in other source control systems.** This means you can synchronise Gherkin files with TFS using the Git synchronisation plugin instead.
 
 #Log Entries
 The plugin outputs the following information to the log file depending on the configured [[log level|Server-Setup#troubleshooting-server-setup-problems]]:  
