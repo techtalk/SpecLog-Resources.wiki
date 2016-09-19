@@ -10,10 +10,10 @@ The connection tool outputs a log file called `TFS.log`, provided the user runni
 To display help on the command line tool, run the corresponding tool from the command line using the `help` option, e.g. (for the TFS tool):  
 `>SpecLog.TfsPlugin.Console.exe help`
 
-##TFS Options
+##TFS
 
 ###Testing Your Connection
-`SpecLog.TfsPlugin.Console.exe testconnection` and `SpecLog.TfsPlugin.TestClient.exe` (legacy) support the following parameters:
+Use `SpecLog.TfsPlugin.Console.exe testconnection` or `SpecLog.TfsPlugin.TestClient.exe` (legacy) to test your connection to TFS. The following parameters are supported:
 
 * `<tfsURL>` (**required**): The URL of your TFS server, e.g. `https://tfs.location/tfs`
 * `/userName:<user>`: The name of the user to test the connection with. If not specified, the current Windows user is used.
@@ -22,20 +22,6 @@ To display help on the command line tool, run the corresponding tool from the co
 
 **Example:**
 `SpecLog.TfsPlugin.Console.exe https://MyTFS.location/tfs /username:John /userDomain:DOMAIN /password:P@55w0rD1234`
-
-###Migrating to V3 of the TFS Plugin
-Use `SpecLog.TfsPlugin.Console.exe prepareforv3` to migrate your repository to V3 of the TFS plugin if you have been using an earlier version of the plugin. For more details see [[Migrating to SpecLog.TFSPlugin.V3 from Earlier Plugin Versions]].
-
-###Removing the Synchronisation Status
-Use `SpecLog.TfsPlugin.Console.exe removesyncstate` to remove the synchronisation state created with the `prepareforv3` option. For more details see [[Migrating to SpecLog.TFSPlugin.V3 from Earlier Plugin Versions]]
-
-###Listing Synchronisation Errors
-Use `SpecLog.TfsPlugin.Console.exe listsyncerrors` to display synchronisation errors. The following optional parameters are supported:  
-* `/repositoryName:Name`: The name of the SpecLog repository to monitory. If no repository is specified, all repositories using the V3 plugin are monitored.
-* `/connection:Connection`: The SpecLog server database connection string. If not specified, the tool uses the previously configured "database" connection string, i.e. "Server=.;Database=Speclog;Trusted_Connection=True".
-* `/minFailureCount:X`: The minimum number of synchronisation errors required before a problem is listed. The default is 5.
-
-If you are encountering synchronisation errors, these can often be solved by making a minimal change to the requirement causing the problem, for example by adding a space (which you can later remove).
 
 ##JIRA Test Parameters
 `SpecLog.JiraPluginV2.TestClient.exe` supports the following parameters:
