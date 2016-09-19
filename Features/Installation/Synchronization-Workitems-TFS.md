@@ -1,4 +1,4 @@
-[[ScreenShots/warning.png]]
+[[https://raw.githubusercontent.com/wiki/techtalk/SpecLog-Resources/ScreenShots/warning.png]]
 
 fgfd
 
