@@ -35,6 +35,8 @@ Use `SpecLog.TfsPlugin.Console.exe listsyncerrors` to display synchronisation er
 * `/connection:Connection`: The SpecLog server database connection string. If not specified, the tool uses the previously configured "database" connection string, i.e. "Server=.;Database=Speclog;Trusted_Connection=True".
 * `/minFailureCount:X`: The minimum number of synchronisation errors required before a problem is listed. The default is 5.
 
+If you are encountering synchronisation errors, these can often be solved by making a minimal change to the requirement causing the problem, for example by adding a space (which you can later remove).
+
 ##JIRA Test Parameters
 `SpecLog.JiraPluginV2.TestClient.exe` supports the following parameters:
 
