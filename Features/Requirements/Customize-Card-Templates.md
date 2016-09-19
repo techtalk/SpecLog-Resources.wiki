@@ -1,7 +1,7 @@
 <table>
 <tr>
 <td>
-[[ScreenShots/warning.png]] <b>WARNING</b><br>
+[[https://github.com/techtalk/SpecLog-Resources/wiki/ScreenShots/warning.png]] <b>WARNING</b><br>
 Problems can occur if you update both the card template in SpecLog and your work item settings in TFS at the same time. Make your changes in SpecLog first, and let the changes in SpecLog synchronise with TFS before making any changes to TFS. Do not modify items in TFS that are not yet up-to-date.
 </td>
 </tr>
