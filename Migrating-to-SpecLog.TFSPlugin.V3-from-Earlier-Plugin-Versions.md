@@ -17,8 +17,14 @@ To migrate a repository to V3:
   1. Click on the small arrow to the right of the repository you want to migrate and select **Configure plugins**.
   1. Scroll to the `SpecLog.TFSPlugin.V1` or `SpecLog.TFSPlugin.V2` entry and click on the small arrow on the right and select **Configure**.
   1. Disable the **Enable plugin** check box and click on **Save**.  
-1. Run `SpecLog.TfsPlugin.Console.exe prepareforv3` in the server's `Plugins` directory (see below for details).
+1. Run `SpecLog.TfsPlugin.Console.exe prepareforv3` in the server's `Plugins` directory (see below for details).  
 1. Configure the V3 plugin (see above) and enable it.
+
+Note that migrating stores the current synchronisation state in your database, but does not make any changes to data in either SpecLog or TFS. Unsynchronised requirements are not updated until the next synchronisation: 
+
+* The first time requirements are synchronised, requirements linked to work items in TFS that have been deleted in TFS will also be deleted in SpecLog if back synchronisation is enabled. 
+* Items added to TFS and not yet present in SpecLog are only added to SpecLog (if back synchronisation is enabled) after a change has been made to the requirement in TFS (you can simply add a space or any other minor alteration and then undo the change).
+* You can force requirements and work items to synchronise by making a small change in the system whose changes you want to propagate, e.g. add a space and then delete it.
 
 ##SpecLog.TfsPlugin.Console.exe
 This tool migrates repositories synchronised with TFS using a previous version of the plugin to the new plugin version. You do not need to run this tool if you are creating a new repository: in this case, just configure the V3 plugin for the new repository.
