@@ -1,4 +1,3 @@
-<!---
 <table>
 <tr>
 <td>
@@ -9,7 +8,7 @@ Note that if you have synchronised a repository with one of the legacy version o
 </td>
 </tr>
 </table>
---->
+
 
 This section covers synchronising work items with with Microsoft Team Foundation Server. More information on work item tracking synchronisation in general can be found [[here|Synchronization-Workitems]].
 
