@@ -62,6 +62,16 @@ Usage:
 ####testconnection
 Tests the connection to TFS. For more details, see [[test connection tool|Connection-Test-Tools]]. Use this command to verify that you can connect to TFS successfully.
 
+###listsyncerrors
+Use `SpecLog.TfsPlugin.Console.exe listsyncerrors` to display synchronisation errors. The following optional parameters are supported:  
+* `/repositoryName:Name`: The name of the SpecLog repository to monitory. If no repository is specified, all repositories using the V3 plugin are monitored.
+* `/connection:Connection`: The SpecLog server database connection string. If not specified, the tool uses the previously configured "database" connection string, i.e. "Server=.;Database=Speclog;Trusted_Connection=True".
+* `/minFailureCount:X`: The minimum number of synchronisation errors required before a problem is listed. The default is 5.
+
+If you are encountering synchronisation errors, these can often be solved by making a minimal change to the requirement causing the problem, for example by adding a space (which you can later remove).
+
+
+
 ####help
 This command outputs information on the available commands. Use `SpecLog.TfsPlugin.Console help command` to display detailed information on a specific command.
 
