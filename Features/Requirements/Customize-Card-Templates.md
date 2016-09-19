@@ -1,3 +1,12 @@
+<table>
+<tr>
+<td>
+[[ScreenShots/warning.png]] <b>WARNING</b><br>
+Problems can occur if you update both the card template in SpecLog and your work item settings in TFS at the same time. Make your changes in SpecLog first, and let the changes in SpecLog synchronise with TFS before making any changes to TFS. Do not modify items in TFS that are not yet up-to-date.
+</td>
+</tr>
+</table>
+
 You can customize card templates in order to change the appearance of requirements placed on a workspace. To edit the card templates:
 
 1. Either select **Edit Card Templates** from the **[[New Requirement|New Requirement Tool Widget]]** widget's menu or select **Repository settings** from the main menu and click on the **Edit** button next to **Card templates**.
