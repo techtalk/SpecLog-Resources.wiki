@@ -24,7 +24,7 @@ Note that migrating stores the current synchronisation state in your database, b
 
 * The first time requirements are synchronised, requirements linked to work items in TFS that have been deleted in TFS will also be deleted in SpecLog if back synchronisation is enabled. 
 * Items added to TFS and not yet present in SpecLog are only added to SpecLog (if back synchronisation is enabled) after a change has been made to the requirement in TFS (you can simply add a space or any other minor alteration and then undo the change).
-* You can force requirements and work items to synchronise by making a small change in the system whose changes you want to propagate, e.g. add a space and then delete it.
+* You can force requirements and work items to synchronise by making a small change in the to the requirement or work item whose changes you want to propagate, e.g. add a space and then delete it.
 
 ##SpecLog.TfsPlugin.Console.exe
 This tool migrates repositories synchronised with TFS using a previous version of the plugin to the new plugin version. You do not need to run this tool if you are creating a new repository: in this case, just configure the V3 plugin for the new repository.
