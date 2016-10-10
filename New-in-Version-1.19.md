@@ -16,6 +16,8 @@ Version 1.19.2 released on 10th October 2016
 
 ##Upgrading the Server and Client
 
+**Note:** When upgrading from version 1.18, your configuration files are no longer overwritten (see above).
+
 The database has not  been changed in 1.19, and you do not need to upgrade both the server and client at once. Refer to the section on [[upgrading SpecLog|Upgrade-Installation]] for further details on how to upgrade.
 
 ##Upgrading from older releases than v1.18
