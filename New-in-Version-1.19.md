@@ -4,7 +4,7 @@ Version 1.19.2 released on 10th October 2016
 ##New features
 * Switch directly to linked TFS work items from [[SpecLog requirements|https://github.com/techtalk/SpecLog-Resources/wiki/Requirement#requirement-details-visible-on-workspace]]
 * Copy requirement to clipboard (as text)
-* TFS V3 Synchornisation Plugin: [[**Synchronise all requirements**|https://github.com/techtalk/SpecLog-Resources/wiki/TFS-Synchronisation#manual-synchronisation]] to TFS option
+* TFS V3 Synchornisation Plugin: **[[Synchronise all requirements|https://github.com/techtalk/SpecLog-Resources/wiki/TFS-Synchronisation#manual-synchronisation]]** to TFS option
 
 ##Improvements
 * The `.config` files included in the installer no longer overwrite existing files when upgrading from 1.18 or higher. The [[existing files are retained|https://github.com/techtalk/SpecLog-Resources/wiki/Upgrade-Installation#configuration-files]] and the default configuration files in the installer are copied with the `.sample` extension instead.
