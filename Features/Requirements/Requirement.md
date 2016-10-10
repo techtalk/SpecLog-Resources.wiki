@@ -131,18 +131,17 @@ In the details, you can see:
 
 <a id="RequirementDetailsOnCard"></a>
 ###Requirement Details Visible on Workspace
-
-When the requirement is mapped on the workspace, you can see on the card what details were defined:
-
+The following icons are displayed on requirement cards on workspaces to indicate what the requirement contains:
 
 [[/ScreenShots/RequirementCardIcons.png]]
 
-
-* number of defined acceptance criteria
-* number of parents/refinements for this requirement
-* on which workspaces this requirement is mapped
-* tags assigned to this requirement
-* attachments and images for this requirement
+* [[/ScreenShots/ICON_AC.png]] Displayed if acceptance criteria have been defined. Mouse over the icon to display the number of acceptance criteria. Click on the icon to display the card details where you can view and edit the acceptance criteria.
+* [[/ScreenShots/ICON_Related.png]] Displayed if parents/refinements have been defined. Mouse over the icon to display the number of parents and refinements.
+* [[/ScreenShots/ICON_Mapping.png]] Mouse over this icon to displays the workspaces the requirement is present on.
+* [[/ScreenShots/ICON_Tags.png]] Displayed if tags have been assigned to the requirement. Mouse over the icon to display the tags. Click on the icon to switch to the card details where you can edit the tags.
+* [[/ScreenShots/ICON_Attachments.png]] Displayed if attachments/images have been added to the requirement. Mouse over the icon to display the number of files and images. Click on the icon to display the requirement details where you can also access the attachments.
+* [[ScreenShots/ICON_Features.png]] Displayed if Gherkin feature files have been linked to the requirement. Mouse over the icon to display the number of feature files. Click on the icon to display the requirement details where you can also view the feature files.
+* [[ScreenShots/ICON_WorkItem.png]] Displayed if the requirement is linked to a work item in TFS. Click on the icon to open the corresponding work item in TFS>
 
 
 ###Adding, Removing and Navigating between Parent-Refinement Relationships in the Details View
