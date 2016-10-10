@@ -1,4 +1,4 @@
-##Required Permissions for Synchronising with TFS
+#Required Permissions for Synchronising with TFS
 The TFS user assigned to the plugin is used to synchronise data with TFS, and requires the following permissions (group memberships) in TFS:
 
 * Member of the `tfs service accounts` group
@@ -7,6 +7,7 @@ The TFS user assigned to the plugin is used to synchronise data with TFS, and re
 
 If you are experiencing problems relating to permissions, we recommend first verifying whether you can access the TFS project with your user account. If so, enter your account details in the plugin's settings and test the synchronisation. Provided you can access the TFS project, the synchornisation service should also be able to synchronise requirements from SpecLog to TFS using your account (although impersonation may not work).
 
+#Synchronisation
 ##Resolving Synchronisation Conflicts
 If conflicting changes are made in both SpecLog and TFS, the changes in SpecLog take precedence, and those made in TFS are discarded. There is no merge function.
 
@@ -20,7 +21,7 @@ Changing this interval affects how quickly changes in SpecLog are synchronised w
 You can configure the synchronisation schedule in the [[PluginSynchronizationSettings|Server-Plugins-SyncSchedule]] section of `SpecLog.server.exe.config`.
 
 ##Manual Synchronisation
-You can manually synchronise SpecLog with **all** linked TFS work items. To do so:
+When using V3 of the TFS synchronisation plugin, you can manually synchronise SpecLog with **all** linked TFS work items. To do so:
 
 1. Select **Manage repositories** from the menu.
 1. Connect to your server.
