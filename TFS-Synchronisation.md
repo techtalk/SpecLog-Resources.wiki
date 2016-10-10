@@ -31,6 +31,9 @@ When using V3 of the TFS synchronisation plugin, you can manually synchronise Sp
 
 **Note:** Even if no changes are made to the contents of work items in TFS, SpecLog makes a minor change to ensure that the history is updated to include this synchronisation.
 
+##Synchronisation Issues
+If the V3 plugin's status changes from "Busy" (synchronising) to "Running", but not all requirements have been synchronised, check the [[server logs|https://github.com/techtalk/SpecLog-Resources/wiki/Server-Setup#troubleshooting-server-setup-problems]] for information on any errors. No explicit error messages are displayed in the application itself.
+
 ##Tags
 Tags are added to the `Tags` section in TFS. if back-synchronistaion is enabled, tags modified in TFS are also updated in SpecLog. If tags are modified for the same requirement in both TFS and SpecLog in the same synchronisation interval, the changes made in SpecLog are retained and those made in TFS are ignored.
 
