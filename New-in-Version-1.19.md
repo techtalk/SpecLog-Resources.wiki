@@ -7,7 +7,7 @@ Version 1.19.2 released on 10th October 2016
 * TFS V3 Synchornisation Plugin: **Synchronise all requirements** to TFS option
 
 ##Improvements
-* The .config files included in the installer no longer overwrite existing files when upgrading from 1.18 or higher. The existing files are retained and the default configuration files in the installer are copied with the .sample extension instead.
+* The `.config` files included in the installer no longer overwrite existing files when upgrading from 1.18 or higher. The existing files are retained and the default configuration files in the installer are copied with the `.sample` extension instead.
 
 ##Bug fixes
 * Synchronisation no longer hangs if a SpecLog requirements and matching TFS work item are both deleted manually within a short space of time.
