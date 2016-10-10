@@ -21,7 +21,7 @@ When upgrading the server:
 
 1. Create a backup of the following:
   - The server's database
-  - The `.config` files from the server directory
+  - The `.config` files from the server directory (optional when upgrading from 1.18 or later, as these files are no longer overwritten)
   - The `admin.sltoken` from the server directory
   - Any other files you have added to the server directory (and its sub-directories) you want to keep
   - Local repository files used by plugins (e.g. TFS synchronization). By default, these are located in `%ALLUSERSPROFILE%\TechTalk\SpecLog`
@@ -30,7 +30,9 @@ When upgrading the server:
 - Stop the server service.
 - Install the new SpecLog release on the server. (If you have installed the release on another machine, you can also copy the contents of the server directory from there to the appropriate directory on the server. In this case, delete all content from the target directory before copying the files.)
 
-1. Update the config files: In most cases, you can simply copy your old config files (backed up in step 2) back to the server directory. However if the file structure has changed, you will need to update the new config file with your previous settings (database connection string, server URL).
+1. Update the `.config` files if necessary:   
+  * **When updating from a version prior to 1.18**: In most cases, you can simply copy your old `.config` files (backed up earlier) back to the server directory. However if the file structure has changed, you will need to update the new `.config` file with your previous settings (database connection string, server URL).
+  * **When updating from a version 1.18 or higher**: Your existing files are not overwritten, and in most cases you do not need to do anything. However if the file structure has changed, you will need to update your `.config` file accordingly. Use the `.sample` files as the basis for updating your `.config` files.
 
 1. Migrate the database:
 - Use SpecLog.ServerManager to upgrade the server database to the schema of the new SpecLog release:
