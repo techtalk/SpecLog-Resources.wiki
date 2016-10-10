@@ -1,4 +1,9 @@
-SpecLog automatically upgrades data from previous versions. The structure of the `.config` files may however change between version, in which case you will need to update the new `.config` file with your settings after upgrading. If this step is required, it will be mentioned in the [[release notes|Previous-Versions]].  
+SpecLog automatically upgrades data from previous versions. 
+
+##Configuration Files
+When upgrading SpecLog from version 1.18 or later, your configuration files (`.config` extension) are not overwritten when upgrading to a new version. The default configuration files in the installer are copied to your installation with the `.sample` extension. If you want to use the default configuration file, simply rename it to the `.config` extension.
+
+Note that the structure of the `.config` files may change between versions. If this is the case, it will be mentioned in the [[release notes|Previous-Versions]], and you will need to update your `.config` files after upgrading.  
 
 ###Upgrading the Client
 To upgrade the client, simply run the installer.
