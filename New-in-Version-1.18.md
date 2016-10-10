@@ -1,4 +1,4 @@
-Version 1.18.x released on Xth August 2016
+Version 1.18.13 released on 19th September 2016
 
 ***
 ##New features
