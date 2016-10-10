@@ -1,0 +1,22 @@
+Version 1.19.2 released on 10th October 2016
+
+***
+##New features
+* Switch directly to linked TFS work items from SpecLog requirements
+* Copy requirement to clipboard (as text)
+* TFS V3 Synchornisation Plugin: **Synchronise all requirements** to TFS option
+
+##Improvements
+* The .config files included in the installer no longer overwrite existing files when upgrading from 1.18 or higher. The existing files are retained and the default configuration files in the installer are copied with the .sample extension instead.
+
+##Bug fixes
+* Synchronisation no longer hangs if a SpecLog requirements and matching TFS work item are both deleted manually within a short space of time.
+* Template changes are no longer ignored until the TFS V3 synchronisation plugin is restarted.
+* Removing a previously tracked work item in TFS from an untracked area no longer deletes the requirement in SpecLog.
+
+##Upgrading the Server and Client
+
+The database has not  been changed in 1.19, and you do not need to upgrade both the server and client at once. Refer to the section on [[upgrading SpecLog|Upgrade-Installation]] for further details on how to upgrade.
+
+##Upgrading from older releases than v1.18
+Please review all release notes from [[previous releases|Previous-Versions]]!
