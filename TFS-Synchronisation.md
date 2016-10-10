@@ -19,6 +19,17 @@ Changing this interval affects how quickly changes in SpecLog are synchronised w
 
 You can configure the synchronisation schedule in the [[PluginSynchronizationSettings|Server-Plugins-SyncSchedule]] section of `SpecLog.server.exe.config`.
 
+##Manual Synchronisation
+You can manually synchronise SpecLog with **all** linked TFS work items. To do so:
+
+1. Select **Manage repositories** from the menu.
+1. Connect to your server.
+1. Click on the small right arrow next to the repository you want to synchronise and select **Configure plugins**.
+1. Locate the TFS V3 plugin in the list. Click on the small right arrow to access the menu and select **Sync all requirements to TFS**.
+1. The requirements in the repository are synchronised with TFS. This may take a while to complete!
+
+**Note:** Even if no changes are made to the contents of work items in TFS, SpecLog makes a minor change to ensure that the history is updated to include this synchronisation.
+
 ##Tags
 Tags are added to the `Tags` section in TFS. if back-synchronistaion is enabled, tags modified in TFS are also updated in SpecLog. If tags are modified for the same requirement in both TFS and SpecLog in the same synchronisation interval, the changes made in SpecLog are retained and those made in TFS are ignored.
 
