@@ -1,3 +1,4 @@
+Version 1.19.4 released on 1st December 2016
 Version 1.19.2 released on 10th October 2016
 
 ***
@@ -13,6 +14,8 @@ Version 1.19.2 released on 10th October 2016
 * Synchronisation no longer hangs if a SpecLog requirements and matching TFS work item are both deleted manually within a short space of time.
 * Template changes are no longer ignored until the TFS V3 synchronisation plugin is restarted.
 * Removing a previously tracked work item in TFS from an untracked area no longer deletes the requirement in SpecLog.
+* Fixed synchronisation error caused by multiple card types being mapped to the same work item type. Ambiguous mappings are no longer permitted when adding requirements in SpecLog.
+* Fixed possible conflict caused by updating TFS Link IDs
 
 ##Upgrading the Server and Client
 
