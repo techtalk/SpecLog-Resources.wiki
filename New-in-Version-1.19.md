@@ -1,3 +1,4 @@
+Version 1.19.4 released on 12th January 2017
 Version 1.19.4 released on 1st December 2016
 Version 1.19.2 released on 10th October 2016
 
@@ -16,6 +17,11 @@ Version 1.19.2 released on 10th October 2016
 * Removing a previously tracked work item in TFS from an untracked area no longer deletes the requirement in SpecLog.
 * Fixed synchronisation error caused by multiple card types being mapped to the same work item type. Ambiguous mappings are no longer permitted when adding requirements in SpecLog.
 * Fixed possible conflict caused by updating TFS Link IDs
+* removesyncstate option no longer takes hours to complete if the repository contains a large number (10s of thousands) of synchronisation actions
+* Word template path is now remembered correctly
+* Fixed retry issue when creating a work item with impersonation enabled
+* Fixed "em" HTML tags appearing when synchronising work items with TFS with the V2 plugin
+* Fixed InvalidOperationException bug when clicking on a TFS link
 
 ##Upgrading the Server and Client
 
