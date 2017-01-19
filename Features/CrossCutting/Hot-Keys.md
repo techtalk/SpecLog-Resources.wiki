@@ -15,7 +15,7 @@ The following hotkeys are available when viewing a [[workspace]].
 <tr><th>Hotkey</th><th>Action</th></tr>
 <tr><td>Home</td><td>Zoom out and display all cards on the workspace</td></tr>
 <tr><td>End</td><td>Zoom in to 100% at current mouse position</td></tr>
-<tr><td>Ctrl+Drag</td><td>Draws a selection box. Note that requirements are only selected if the entire card is within the selection. If no requirements are in the selection, this clears the current selection.</td></tr>
+<tr><td>Ctrl+Drag/Shift+Drag</td><td>Draws a selection box. Note that requirements are only selected if the entire card is within the selection. If no requirements are in the selection, this clears the current selection.</td></tr>
 <tr><td>Ctrl+Click/Shift+Click</td><td>Adds/removes a requirement to the current selection.</td></tr>
 <tr><td>Ctrl+N</td><td>Add a new requirement to the workspace. If a card is selected, a refinement is added for the card, otherwise the default (top-most) requirement type is added.</td></tr>
 <tr><td>Ctrl+Enter</td><td>Open the details of all cards currently selected on workspace in separate tabs</td></tr>
