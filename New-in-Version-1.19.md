@@ -1,5 +1,5 @@
-Version 1.19.4 released on 12th January 2017
-Version 1.19.4 released on 1st December 2016
+Version 1.19.4 released on 12th January 2017  
+Version 1.19.4 released on 1st December 2016  
 Version 1.19.2 released on 10th October 2016
 
 ***
