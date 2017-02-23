@@ -78,3 +78,7 @@ To configure synchronisation with JIRA:
     * **Create requirements from new JIRA Work Items**: If enabled, the plugin creates new requirements in SpecLog for each issue created in JIRA (using the **Issue type** specified above) 
       * **Card template for created requirements**: The requirement type used by the plugin to create requirements from new issues in JIRA.  
 		The default setting is `UserStory`, meaning that a new user story is created in SpecLog for each issue created in JIRA. Enter the ID of the requirement type (e.g. `UserStory`), which is displayed in the repository's [[card templates|Customize-Card-Templates]]. Note that if you change the template's ID in the repository, you need to update the value here as well.
+
+## Opening Linked Issues in JIRA
+If a requirement is linked to an issue in JIRA, a link icon is displayed on requirement cards. Click on the link to open the linked issue in the JIRA web interface:  
+[[ScreenShots/Open_in_JIRA.png]]
