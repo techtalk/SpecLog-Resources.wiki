@@ -81,4 +81,4 @@ To configure synchronisation with JIRA:
 
 ## Opening Linked Issues in JIRA
 If a requirement is linked to an issue in JIRA, a link icon is displayed on requirement cards. Click on the link to open the linked issue in the JIRA web interface:  
-[[ScreenShots/Open_in_JIRA.png]]
+[[/ScreenShots/Open_in_JIRA.png]]
