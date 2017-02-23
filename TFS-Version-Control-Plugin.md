@@ -10,7 +10,7 @@ To configure the Version Control plugin:
 1. Click on the small arrow next to the desired repository and select **Configure plugins**.
 1. Locate SpecLog.TfsGherkinSyncPlugin in the list. Click on the small arrow on the right and select **Configure**. 
 1. The following screen is displayed:  
-  XXX SCREENSHOT XXX
+  [[ScreenShots/TFS_Gherkin_sync.png]]
 1. Activate the **Enable plugin** check box.
 1. Enter the **TFS URL**. This is the name of the TFS collection where the project is hosted (the default collection name in TFS is: https://<YourTFSServerName>/tfs/DefaultCollection)
 1. Click on **Change** next to TFS User and enter the credentials used by the plugin to connect to TFS. You should use the same settings as defined in the [[TFS synchronisation plugin|Synchronization-Workitems-TFS]] depending on whether you are using the [[on-premise version of TFS|Synchronization-Workitems-TFS#configuration-parameters-step-5-when-using-tfs-on-premise]] or [[Visual Studio Online|Synchronization-Workitems-TFS#configuration-parameters-step-5-for-synchronising-with-visual-studio-online-tfs-server-visualstudiocom]].
