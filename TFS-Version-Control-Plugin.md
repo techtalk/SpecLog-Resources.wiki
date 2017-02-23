@@ -16,3 +16,6 @@ To configure the Version Control plugin:
 1. Click on **Change** next to TFS User and enter the credentials used by the plugin to connect to TFS. You should use the same settings as defined in the [[TFS synchronisation plugin|Synchronization-Workitems-TFS]] depending on whether you are using the [[on-premise version of TFS|Synchronization-Workitems-TFS#configuration-parameters-step-5-when-using-tfs-on-premise]] or [[Visual Studio Online|Synchronization-Workitems-TFS#configuration-parameters-step-5-for-synchronising-with-visual-studio-online-tfs-server-visualstudiocom]].
 1. Enter the **Polling interval** in minutes. The polling interval determines the frequency with which the Gherkin files are checked for updates and synchronised.
 1. Click on **Save**.
+
+##Adding Gherkin Files
+When [[adding Gherkin files to requirements|Gherkin-Attachments-For-Acceptance-Criteria]], select **TFS Sync Provider (TFS Gherkin Sync)** from the drop-down menu.
