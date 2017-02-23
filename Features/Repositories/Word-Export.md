@@ -15,7 +15,7 @@ To export a repository to a Word document:
   * **Active list**: Exports all requirements in the search list displayed in the current tab (this option is only available if the current tab contains a [[search list]])
   * **Search result**: Exports all requirements that are currently displayed in the [[Requirements widget|Requirements Tool Widget]]
 1. Enable **Include Gherkin files** to include linked Gherkin files in the export.
-1. Enable **Include acceptance criteria** if you also want to export the acceptance criteria defined for the requirements.  
+1. Enable **Include acceptance criteria** if you also want to export the acceptance criteria defined for the requirements. Enable **Export ACs without formatting** to export the acceptance criteria as plain text instead of with the formatting entered in SpecLog.
 1. Select the Word template to use in tn the **Template file** field.
 1. Enter the target file in the **Save file to** field.
 1. Click on **Export** to export the Word file.  
