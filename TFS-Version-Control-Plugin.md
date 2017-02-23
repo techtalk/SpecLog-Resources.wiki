@@ -1,0 +1,1 @@
+The TFS Version Control Plugin allows you to synchronise Gherkin files with TFS.
