@@ -38,6 +38,7 @@
     * [[Migrating from Previous Plugin Versions|Migrating to SpecLog.TFSPlugin.V3 from Earlier Plugin Versions]]
     * [[Configuring the SpecLog Server TFS Plugin]]
       * [[TFS Synchronisation]]
+  * [[TFS Version Control Plugin for SpecLog.TFSPlugin.V3|TFS-Version-Control-Plugin]]
   * [[Synchronising with SpecRun|Synchronization SpecRun]]
 * Plugins  
   * [[Server Plugins]]  
