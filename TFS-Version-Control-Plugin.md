@@ -1,4 +1,4 @@
-The TFS Version Control Plugin allows you to synchronise Gherkin files with TFS Version Control when using V3 of the TFS synchronisation plugin. 
+The TFS Version Control Plugin allows you to synchronise Gherkin files with TFS Version Control. Note that V2 of the TFS synchronisation plugin handles TFS Version Control synchronisation, however V3 of the TFS synchronisation plugin does not include this feature. 
 
 **Note:** If you are using [[V1 or V2|Synchronization-Workitems-TFS]] of the TFS synchronisation plugin, the TFS plugin takes care of synchronising Gherkin files with TFS Version Control. If you are using git source control with TFS, use the [[SpecLog.GitPlugin|Synchronization-Gherkin-Git]] instead.
 
@@ -13,7 +13,7 @@ To configure the Version Control plugin:
   [[ScreenShots/TFS_Gherkin_sync.png]]
 1. Activate the **Enable plugin** check box.
 1. Enter the **TFS URL**. This is the name of the TFS collection where the project is hosted (the default collection name in TFS is: https://<YourTFSServerName>/tfs/DefaultCollection)
-1. Click on **Change** next to TFS User and enter the credentials used by the plugin to connect to TFS. You should use the same settings as defined in the [[TFS synchronisation plugin|Synchronization-Workitems-TFS]] depending on whether you are using the [[on-premise version of TFS|Synchronization-Workitems-TFS#configuration-parameters-step-5-when-using-tfs-on-premise]] or [[Visual Studio Online|Synchronization-Workitems-TFS#configuration-parameters-step-5-for-synchronising-with-visual-studio-online-tfs-server-visualstudiocom]].
+1. Click on **Change** next to TFS User and enter the credentials used by the plugin to connect to TFS. In most cases, you should use the same settings as defined in the [[TFS synchronisation plugin|Synchronization-Workitems-TFS]] depending on whether you are using the [[on-premise version of TFS|Synchronization-Workitems-TFS#configuration-parameters-step-5-when-using-tfs-on-premise]] or [[Visual Studio Online|Synchronization-Workitems-TFS#configuration-parameters-step-5-for-synchronising-with-visual-studio-online-tfs-server-visualstudiocom]].
 1. Enter the **Polling interval** in minutes. The polling interval determines the frequency with which the Gherkin files are checked for updates and synchronised.
 1. Click on **Save**.
 
