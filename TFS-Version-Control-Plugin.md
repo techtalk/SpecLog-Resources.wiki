@@ -1,6 +1,6 @@
-The TFS Version Control Plugin allows you to synchronise Gherkin files with TFS Version Control. Note that V2 of the TFS synchronisation plugin handles TFS Version Control synchronisation, however V3 of the TFS synchronisation plugin does not include this feature. 
+The TFS Version Control Plugin allows you to synchronise Gherkin files with TFS Version Control. 
 
-**Note:** If you are using [[V1 or V2|Synchronization-Workitems-TFS]] of the TFS synchronisation plugin, the TFS plugin takes care of synchronising Gherkin files with TFS Version Control. If you are using git source control with TFS, use the [[SpecLog.GitPlugin|Synchronization-Gherkin-Git]] instead.
+**Note:** If you are using [[V2|Synchronization-Workitems-TFS]] of the TFS synchronisation plugin, the TFS plugin takes care of synchronising Gherkin files with TFS Version Control. If you are using git source control with TFS, use the [[SpecLog.GitPlugin|Synchronization-Gherkin-Git]] instead.
 
 ##Configuring the Plugin
 To configure the Version Control plugin:
