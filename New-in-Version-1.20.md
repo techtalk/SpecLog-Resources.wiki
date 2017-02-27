@@ -1,4 +1,4 @@
-Version 1.19.6 released on 27th February 2017
+Version 1.20.2 released on 27th February 2017
 
 ##New features
 * New [[TFS Version Control plugin]]: Synchronise Gherkin files with TFS Version Control. This new plugin restores the TFS Version Control function that was available with V2 of the TFS synchronisation plugin and removed in V3. Note that unlike V2, the V3 TFS synchronisation plugin and TFS Version Control plugin are separate plugins and can also be used independently.
