@@ -10,4 +10,4 @@ Version 1.20.2 released on 27th February 2017
 
 
 ##Bug fixes
-* Fixed an issue that caused JIRA synchronisation to fail if user story tags included spaces.
+* Fixed an issue that caused JIRA synchronisation to fail if user story tags contained spaces.
