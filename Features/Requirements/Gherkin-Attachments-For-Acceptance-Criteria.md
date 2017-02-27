@@ -9,7 +9,7 @@ To link a Gherkin file to a requirement:
   * **File System**: A file stored on a locally accessible drive.
   * **Git repository**: A git repository.
   * **TFS Sync Provider (TFS.V2)**: Select this option to synchronise Gherkin files with TFS Version Control using V2 of the synchronisation plugin.
-  * **TFS Sync Provider (TFS Gherkin Sync)**: Select this option to synchronise Gherkin files with TFS Version Control using the TFS Version Control Plugin if you are using V3 of the TFS synchronisation plugin.
+  * **TFS Sync Provider (TFS Gherkin Sync)**: Select this option to synchronise Gherkin files with TFS Version Control using the [[TFS Version Control Plugin]] if you are not using V2 of the TFS synchronisation plugin.
 1. Enter the full **Path** to the file.
 1. Click on **Link**.
 1. The selected Gherkin file is linked to the requirement.
