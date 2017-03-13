@@ -60,7 +60,8 @@ The following work item synchronization mechanisms are available:
   * estimates, 
   * parent/refinements and relations
 * Backward synchronization from the work item tracking system to SpecLog: 
-  * estimates and tags (JIRA)
+  * estimates (JIRA V1)
+  * tags (JIRA)
   * requirement estimates only (TFS V1)  
   * updates to requirements created initially in SpecLog (TFS V2)
   * automatically create requirements from new TFS work items (TFS V2 with `Create requirements from new TFS Work Items` enabled) 
