@@ -2,7 +2,7 @@
 
 # SpecLog documentation
 
-[[New in version 1.19]]  
+[[New in version 1.20]]  
 [[Installation and Configuration]]  
 [[Table of Contents|Contents]]  
 [[Getting Started]]
