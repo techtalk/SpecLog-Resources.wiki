@@ -1,15 +1,15 @@
 Requirements are represented as cards that can be mapped on [[workspaces|Workspace]].
 
-###Requirements Types and Cards
+### Requirements Types and Cards
 
 You can define different types of requirements (e.g. user stories, epics, features, themes, goals, ...) that are represented differently on cards (color, template text on the card).
 To customize different kinds of requirements in SpecLog, use [[Customize Card Templates]].
 
-###Browsing Requirements
+### Browsing Requirements
 
 The **[[Requirements|Requirements Tool Widget]]** widget lists all requirements in your [[repository]].
 
-###<a id="MappingOnWorkspaces"></a>Mapping requirements on workspaces
+### <a id="MappingOnWorkspaces"></a>Mapping requirements on workspaces
 
 You can map requirements on workspaces to provide a better overview of your backlog. 
 
@@ -27,32 +27,32 @@ When a requirement is mapped on a [[workspace]], it is displayed with a card:
 
 The requirement card shows the basic properties of the requirement (ID, title, actor, goal, value, estimate) and the relation to other requirements (parent, refinement).
 
-###Selecting Requirements on a Workspace
+### Selecting Requirements on a Workspace
 You can select multiple requirements on a workspace. You can:
 * Hold down *Shift* or *Ctrl* and click on the requirement cards you want to select
 * Hold down *Shift* or *Ctrl* and drag a rectangle around the requirements you want to select. Note that the rectangle needs to fully enclose the requirement for it to be selected.
 
 When selecting requirements, the total effort of all selected elements is displayed at the top of the workspace as well as the number of selected requirements.
 
-###Moving Requirements on a Workspace
+### Moving Requirements on a Workspace
 To move a single requirement, click on the top of the card (where the ID and title are displayed) and drag the card to the desired position.
 
 To move multiple requirements, select the requirements as described above, and then click on one of the selected cards and drag the cards to the desired position.
 
-###Removing Requirements from a Workspace
+### Removing Requirements from a Workspace
 
 Removing a requirement from a workspace does not delete the requirement from the repository, nor is the requirement removed from other workspaces. To remove a requirement from a workspace:
 * Select **Delete** from the card's menu
 * Select the card(s) and press the *Del* key
 
-###<a id="CopyPaste"></a>Moving requirements between different workspaces (move, cut/copy/paste)
+### <a id="CopyPaste"></a>Moving requirements between different workspaces (move, cut/copy/paste)
 You can copy the selected group of requirements to the clipboard using *Ctrl-C* and paste them on the same or another workspace using *Ctrl-V*.  
 You can cut the selected group of requirements to the clipboard using *Ctrl-X*.  
 
 You can also drag a group of requirements from a workspace, and drop them on the tab of another opened workspace, to move the cards there. When you press *Ctrl* while dropping, the cards will be copied to the other workspace.
 
 
-###Copying Requirements to Excel
+### Copying Requirements to Excel
 
 You can paste a group of requirements that have been copied from the workspace to the clipboard (using *Ctrl-C* or *Ctrl-X*), into an Excel sheet (without their acceptance criteria).
 
@@ -60,7 +60,7 @@ You can also export requirements to [[Excel|Excel-ImportExport]] and [[Word|Word
 
 
 <a id="RequirementIdAndType"></a>
-###Further Requirement Actions: Copy, Delete, Change ID 
+### Further Requirement Actions: Copy, Delete, Change ID 
 <!-- and Type -->
 
 **Deleting requirements** means that they are removed from the repository as well as from all workspaces where they have been mapped to.
@@ -107,7 +107,7 @@ If you select one or more requirements on the workspace, all direct relations of
 
 [[/ScreenShots/RequirementWithHighlightedRelations.png]]
 
-###Requirement Details
+### Requirement Details
 
 You can view the details of a requirement in a separate [[Tab]] by:
  
@@ -130,7 +130,7 @@ In the details, you can see:
 
 
 <a id="RequirementDetailsOnCard"></a>
-###Requirement Details Visible on Workspace
+### Requirement Details Visible on Workspace
 The following icons are displayed on requirement cards on workspaces to indicate what the requirement contains:
 
 [[/ScreenShots/RequirementCardIcons.png]]
@@ -144,7 +144,7 @@ The following icons are displayed on requirement cards on workspaces to indicate
 * [[/ScreenShots/ICON_WorkItem.png]] Displayed if the requirement is linked to a work item in TFS. Click on the icon to open the corresponding work item in TFS.
 
 
-###Adding, Removing and Navigating between Parent-Refinement Relationships in the Details View
+### Adding, Removing and Navigating between Parent-Refinement Relationships in the Details View
 
 The requirement details also show a list of refinements and parents of the given requirement:
 
