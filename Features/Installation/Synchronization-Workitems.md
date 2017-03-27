@@ -4,9 +4,9 @@ SpecLog requirements can be synchronised with a work item tracking system throug
 
 The following work item tracking systems are currently supported:
 
-* Microsoft Team Foundation Server 2010, 2012 and 2013 (or later)
+* Microsoft Team Foundation Server 2010 or later
 * Microsoft Visual Studio Online (Team Foundation Services, visualstudio.com)
-* Atlassian JIRA 5.2 (or later)
+* Atlassian JIRA 5.2 or later
 
 Please <a href="http://www.speclog.net/discuss">contact us</a> if you require support for different templates or work item tracking systems.
 
