@@ -39,7 +39,7 @@ This can be useful if:
 * You are [[publishing|publish-repository]] a [[stand-alone repository]] to a [[shared repository]] (where you can only set up work item synchronization after publishing).
 
 <a id="Mechanism"></a>
-###Work item synchronisation mechanisms
+### Work item synchronisation mechanisms
 
 The plugin acts as a SpecLog client that connects to the shared repository. Updates received from the server are forwarded to the configured work item tracking system as updates.
 The plugin may combine individual updates before forwarding them to work item tracking systems, in order to shorten the change history (this depends on the plugin).
