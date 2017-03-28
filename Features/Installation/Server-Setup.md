@@ -1,11 +1,11 @@
 To set up a SpecLog server, you need to initialize the server database and configure a service URL and port where the server should listen to requests from clients.
 
-###Prerequisites
+### Prerequisites
 
 - .NET 4.5 runtime installed on the server machine
 - Microsoft SQL Server 2008 (or later, any edition) accessible from the server machine for hosting repositories
 
-###Installing the SpecLog package
+### Installing the SpecLog package
 You can install SpecLog using the installer wizard or by copying the files from another installation's `/Server` directory. To use the installer:
 
 1. Download the SpecLog installer from [[here|http://www.speclog.net/download]].
@@ -15,7 +15,7 @@ You can install SpecLog using the installer wizard or by copying the files from 
 **Note:** The *SpecLog Management* feature includes administrative command line tools, and is automatically installed along with the SpecLog server. This option is available separately to allow these tools to be installed without installing the server as well.
 1. Choose whether to you want to send anonymous analytical data to the development team at TechTalk to help improve SpecLog.
 
-###Setting up the server database
+### Setting up the server database
 
 1. Initialize SpecLog server database with the [[SpecLog ServerManager]] tool
 	- Open a command prompt with administrator permissions
@@ -85,18 +85,18 @@ To allow the server to run without requiring administrator permissions, execute 
 `> netsh http add urlacl url=http://+:4242/ user=%USERDOMAIN%\%USERNAME%`  
 This allows the server to run under the selected user's account.
 
-###Configuring the server for HTTPS (secure transport protocol)
+### Configuring the server for HTTPS (secure transport protocol)
 
 You can enable a [[secure server connection]] using https for communication between client and server.
 
-###Resetting the admin server token
+### Resetting the admin server token
 
 An administrator user token (e.g. `admin.sltoken`) is required to [[manage users on the server|Server-Access-Management]]. An administrator user is created when initializing the server database. If you lose this token, you can re-create a new admin user and token using the [[SpecLog ServerManager]] (provided that you have access to the server database) using the following command:  
 `>SpecLog.ServerManager.exe resetadmin http://MyServerURL`
 
 The existing admin user is overwritten and the previously generated `admin.sltoken` file is no longer valid on the server.
 
-###Troubleshooting server setup problems
+### Troubleshooting server setup problems
 
 To analyse problems during setup, we recommended you first run the server from the console instead of as a service, as all errors are logged to the console in this case. Use the following command to run the server from an *admin console* (cmd - Run as administrator):  
 `>SpecLog.Server.exe /console`
@@ -140,5 +140,5 @@ Logs are generated using Microsoft's Enterprise Library and can be configured in
 **Note:** Don't forget to disable extend logging once you have finished analysing and troubleshooting!
 
 
-###Server backup and restore
+### Server backup and restore
 **Note:** Don't  forget to configure regular [[server backups|Server Backup]]!
