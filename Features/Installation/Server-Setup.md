@@ -18,34 +18,31 @@ You can install SpecLog using the installer wizard or by copying the files from 
 ### Setting up the server database
 
 1. Initialize SpecLog server database with the [[SpecLog ServerManager]] tool
-	- Open a command prompt with administrator permissions
-	- Change directory to the SpecLog server folder, e.g.:  
-	  `>cd C:\Program Files\TechTalk\SpecLog\Server`  
-	- initialize the SpecLog server database with the command line, e.g.:
-````>SpecLog.ServerManager.exe initialize http://myserver:4242 /connection:"Data Source=MyServer;Database=SpecLog;Trusted_Connection=True"````
+    - Open a command prompt with administrator permissions
+    - Change directory to the SpecLog server folder, e.g.:  
+    `>cd C:\Program Files\TechTalk\SpecLog\Server`  
+    - initialize the SpecLog server database with the command line, e.g.:  
+    ````>SpecLog.ServerManager.exe initialize http://myserver:4242 /connection:"Data Source=MyServer;Database=SpecLog;Trusted_Connection=True"````  
+    - The first parameter is the URL of the SpecLog server service (e.g http://mySpecLogServerUrl:4242) that is written to the `admin.sltoken` file that is generated when initializing the server database.
+    The SpecLog server service URL is configured in step 5. 
+    If you change the server URL later, you can update the generated `admin.sltoken` file manually.
+    - The second parameter (`/connection:`) specifies a [a standard ASP.NET connection string for SQL Server](http://www.connectionstrings.com/sql-server/). The SQL server needs to be installed already and running.
+    The user specified in the connection string needs to have admin permissions on the SQL server.
+    The database specified in the connection string will be created or overwritten (if existing already) on the server.
+    You can also omit the `/connection:` parameter - in that case the connection string specified in `SpecLog.Server.exe.config` will be used (see step 3).
+    Example for using a local SQL Express instance: `/connection:localhost\SQLExpress;Database=SpecLog;Trusted_Connection=True`. Make sure the user account running the console has sufficient permissions for the SQL Server instance.
+    - Backup the `admin.sltoken` file generated during initialization. It is required for [[managing users on the server with SpecLog.UserManager.exe|Server-Access-Management]]
+    - Use `>SpecLog.ServerManager.exe help initialize` for a detailed description of the parameters
 
-  - The first parameter is the URL of the SpecLog server service (e.g http://mySpecLogServerUrl:4242) that is written to the `admin.sltoken` file that is generated when initializing the server database.
-  The SpecLog server service URL is configured in step 5. 
-  If you change the server URL later, you can update the generated `admin.sltoken` file manually.
-  - The second parameter (`/connection:`) specifies a [a standard ASP.NET connection string for SQL Server](http://www.connectionstrings.com/sql-server/). The SQL server needs to be installed already and running.
-  The user specified in the connection string needs to have admin permissions on the SQL server.
-  The database specified in the connection string will be created or overwritten (if existing already) on the server.
-  You can also omit the `/connection:` parameter - in that case the connection string specified in `SpecLog.Server.exe.config` will be used (see step 3).
-  Example for using a local SQL Express instance: `/connection:localhost\SQLExpress;Database=SpecLog;Trusted_Connection=True`. Make sure the user account running the console has sufficient permissions for the SQL Server instance.
-  - Backup the `admin.sltoken` file generated during initialization. It is required for [[managing users on the server with SpecLog.UserManager.exe|Server-Access-Management]]
-  - Use `>SpecLog.ServerManager.exe help initialize` for a detailed description of the parameters
-<a id="ServerServiceDBConnection"></a>
-1. Set the database connection string in the `SpecLog.Server.exe.config` file, e.g.:  
-```xml
+1. Set the database connection string in the `SpecLog.Server.exe.config` file, e.g.:<a id="ServerServiceDBConnection"></a>  
+    ```xml
     <connectionStrings>
         <add name="database" connectionString="Data Source=MyServer;Database=SpecLog;
         Trusted_Connection=True" />
     </connectionStrings>
-```
-
-<a id="ServerServiceSettings"></a>
-1. Configure the desired service connection settings for the SpecLog server service in the `<appSettings/>` element of the `SpecLog.Server.exe.config` file:  
-```xml
+    ```
+1. Configure the desired service connection settings for the SpecLog server service in the `<appSettings/>` element of the `SpecLog.Server.exe.config` file<a id="ServerServiceSettings"></a>:  
+    ```xml
     <appSettings>
         <add key="ServiceUrlPort"  value="4242" />   
         <!-- Optional: the port on which SpecLog services communicate; 
@@ -61,7 +58,7 @@ You can install SpecLog using the installer wizard or by copying the files from 
         <!-- <add key="PluginRepositoryFolder" 
         value="C:\ProgramData\TechTalk\SpecLog" /> -->
     </appSettings>
-```
+    ```
 1. Refer to [[Secure Server Connection|Secure-Server-Connection]] if you want run the server using SSL/https.
 1. Configure the `SpeclogServerUrl` key in the files: `SpecLog.UserManager.exe.config` and `SpecLog.AccessManager.exe.config` according to the `ServiceUrlPort` configured in step 4 and the service URL configured in step 2.
 1. The default logging on the server is configured to log events to `%LOCALAPPDATA%\SpecLog\syncservice.log`. If you want to change this (e.g. to use EventLog or to send e-mails) edit the `service.entlib.config` file in the server folder.
@@ -79,7 +76,7 @@ You can install SpecLog using the installer wizard or by copying the files from 
 	  `> net start SpecLog`
 1. After evaluation: [[install server license key or use per-user licensing|Licensing-And-Evaluation]].
 
-###Running the server without administrative permissions
+### Running the server without administrative permissions
 
 To allow the server to run without requiring administrator permissions, execute the following command from an administrator command prompt (required only once):  
 `> netsh http add urlacl url=http://+:4242/ user=%USERDOMAIN%\%USERNAME%`  
