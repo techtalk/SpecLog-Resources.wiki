@@ -7,8 +7,12 @@ Version 1.20.2 released on 27th February 2017
 * [[Open JIRA issues|Synchronization-Workitems-JIRA-V2#opening-linked-issues-in-jira]] from within SpecLog: Requirement cards display a link icon if the requirement is linked to a JIRA issue. Click on the link icon to open the issue in JIRA.
 * [[Word export]]: You can now export acceptance criteria as plain text to remove all text formatting in the resulting Word file. List formatting is retained, but text formatting (bold, font colour etc.) is ignored when exporting.
 * V3 TFS Synchronisation plugin: Gherkin file links in SpecLog are added to TFS work items if present.
+* [[HTML export]]:   
+  * Added scroll bars for wide tables to allow the full table to be viewed
+  * **Preview** check box moved to the first column instead of the last one
 
 
 ## Bug fixes
 * Fixed an issue that caused JIRA synchronisation to fail if user story tags contained spaces.
 * Fixed an issue with JIRA work items not synchronising with V2 of the sync plugin after upgrading SpecLog
+* HTML export: Example previews now displayed correctly in tables
