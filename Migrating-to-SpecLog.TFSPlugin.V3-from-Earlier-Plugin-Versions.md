@@ -26,13 +26,13 @@ Note that migrating stores the current synchronisation state in your database, b
 * Items added to TFS and not yet present in SpecLog are only added to SpecLog (if back synchronisation is enabled) after a change has been made to the requirement in TFS (you can simply add a space or any other minor alteration and then undo the change).
 * You can force requirements and work items to synchronise by making a small change in the to the requirement or work item whose changes you want to propagate, e.g. add a space and then delete it.
 
-##SpecLog.TfsPlugin.Console.exe
+## SpecLog.TfsPlugin.Console.exe
 This tool migrates repositories synchronised with TFS using a previous version of the plugin to the new plugin version. You do not need to run this tool if you are creating a new repository: in this case, just configure the V3 plugin for the new repository.
 
-###Commands
+### Commands
 `SpecLog.TfsPlugin.Console.exe` supports the following commands:
 
-####prepareforv3
+#### prepareforv3
 This command migrates a repository previously synchronised with an earlier version (V1 or V2) of the TFS plugin to be compatible with V3. This updates your database to include the synchronisation state required by V3 of the plugin. You can remove the synchronisation state from the database using `removesyncstate` (see below).
 
 Usage:
@@ -49,7 +49,7 @@ Usage:
 * `/areaPath:path`: You can specify the area paths (comma-separated) in TFS whose requirements synchronised from SpecLog will be migrated. If not specified, the default area (with the same name as the project) is used.
 
 
-####removesyncstate
+#### removesyncstate
 This command removes the TFS.V3 synchronisation state stored in the database (added using the `prepareforv3` command).
 
 Usage:
@@ -59,10 +59,10 @@ Usage:
 * `/connection:DBstring`: Specifies the SpecLog server's database connection string. If no database connection string is specified, the following default value is used: `Server=.;Database=SpecLog;Trusted_Connection=True`
 * `/q`: Disables interactive mode; all operations are performed without requiring confirmation
 
-####testconnection
+#### testconnection
 Tests the connection to TFS. For more details, see [[test connection tool|Connection-Test-Tools]]. Use this command to verify that you can connect to TFS successfully.
 
-###listsyncerrors
+### listsyncerrors
 Use `SpecLog.TfsPlugin.Console.exe listsyncerrors` to display synchronisation errors. The following optional parameters are supported:  
 * `/repositoryName:Name`: The name of the SpecLog repository to monitory. If no repository is specified, all repositories using the V3 plugin are monitored.
 * `/connection:Connection`: The SpecLog server database connection string. If not specified, the tool uses the previously configured "database" connection string, i.e. "Server=.;Database=Speclog;Trusted_Connection=True".
@@ -72,7 +72,7 @@ If you are encountering synchronisation errors, these can often be solved by mak
 
 
 
-####help
+#### help
 This command outputs information on the available commands. Use `SpecLog.TfsPlugin.Console help command` to display detailed information on a specific command.
 
 # Related Links
