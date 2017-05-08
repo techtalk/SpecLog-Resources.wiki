@@ -45,5 +45,5 @@
   * [[Custom Plugins]]  
 * [[Story Maps|Story-Map]]
 * Release Notes
-  * [[Latest Version (1.19)|New-in-Version-1.19]]
+  * [[Latest Version (1.20)|New-in-Version-1.20]]
   * [[Previous Versions]]
