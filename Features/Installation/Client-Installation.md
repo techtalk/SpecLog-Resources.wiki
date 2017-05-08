@@ -4,6 +4,6 @@ Simply run the installer to set up SpecLog. You might need to [download and inst
 
 The client installer also contains the server program files to [[set up the server|Server-Installation-Overview]].
 
-###Licensing and Evaluation
+### Licensing and Evaluation
 
 SpecLog provides a 30-day evaluation for client and server. After the evaluation period, you need to [[install a license key|Licensing-And-Evaluation]] to continue working with SpecLog.
