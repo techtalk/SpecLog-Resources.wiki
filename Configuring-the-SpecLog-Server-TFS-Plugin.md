@@ -15,7 +15,7 @@ To configure the plugin:
   [[/ScreenShots/TFSPlugin-V3-Settings.png]]  
 Configuring the plugin depends on whether you are using TFS on-premise or Visual Studio Online (TFS server, visualstudio.com).
 
-##On-premise settings
+## On-premise settings
 * **TFS URL**: Name of the TFS collection where the project is hosted (the default collection name in TFS is: `https://<YourTFSServerName>/tfs/DefaultCollection`)
 * **Project**: Name of the project in TFS
 * **TFS User**: Click on the **Change** button to enter the TFS user name and password used by the plugin to connect to TFS. Refer to the [[TFS Synchronisation]] chapter for information on the permissions required by this user.
@@ -26,7 +26,7 @@ Configuring the plugin depends on whether you are using TFS on-premise or Visual
   **Note:** If you move a work item in TFS to a path not specified here, the requirements is no longer synchronised in either direction.
 * **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new [[card mapping|https://github.com/techtalk/SpecLog-Resources/wiki/Configuring-the-SpecLog-Server-TFS-Plugin#configuring-card-mappings]]
 
-##Visual Studio Online Settings  
+## Visual Studio Online Settings  
 
 * **TFS URL**: The name of the VSTS account subscription (this should be: `https://<YourAccountName>.visualstudio.com` 
 * **Project**: The name of the team project, as created under this account
@@ -41,13 +41,13 @@ Configuring the plugin depends on whether you are using TFS on-premise or Visual
 * **Polled area paths**: Enter the TFS paths to poll for changes here (comma separated). You need to specify the full area path (e.g. `SpecLog.Dev.VSScrum\Demo`).  
 * **New card mapping**: Select the desired template from the drop-down list and click on **Add** to define a new [[card mapping|https://github.com/techtalk/SpecLog-Resources/wiki/SpecLog.TFSPlugin.V3#configuring-card-mappings]]
 
-###Changing the TFS Project or URL
+### Changing the TFS Project or URL
 If you move an existing project to a new URL or change the project name, you can simply update the entries in the plugin's configuration, and the synchronisation will continue to work.
 
 If you add a new (blank) TFS project to replace the old project, use the migration tool to remove the existing synchronisation data from the SpecLog database before synchronising with the new project.
 
 <a id="Impersonation"></a>
-##Impersonation for TFS Users  
+## Impersonation for TFS Users  
 **Note:** Impersonation is not supported with Visual Studio Online.
 
 If the **Enable Impersonation** option is enabled in the plugin settings, the plugin attempts to map the SpecLog user who modified a requirement to a matching TFS user. If a matching user is found, the change is synchronised with TFS using that user. The email address [[of the user account|Server-Access-Management]] on the SpecLog server (e.g. `MyName@MyCompany.com`) is taken as the basis. Based on this email address, SpecLog searches for a matching TFS user in the following order:
@@ -60,7 +60,7 @@ If no matching TFS user can be found the plugin synchronises the updates without
 
 **Note:** Deletions performed in SpecLog cannot be attributed to a user even when impersonation is active.
 
-##Configuring Card Mappings##
+## Configuring Card Mappings##
 You can map card templates (e.g. user stories, user activities) to specific TFS work item types (e.g. product backlog item, feature).
 
 To add a new card mapping:  
@@ -81,7 +81,7 @@ To add a new card mapping:
   * **Create requirement from new TFS Work Item**: If you enable this option and **Enable back-synchronisation from TFS** is enabled, new requirements are added to SpecLog for each work item added to TFS.  
     **Note:** If you want to create SpecLog requirements from new TFS work items, the mapping from TFS work item to SpecLog requirement must be unique. You therefore cannot enable this option if a conflicting mapping has already been defined (i.e. a mapping for the same TFS work item type where **Create requirement from new TFS Work Item** is already enabled). In other words, you cannot map TFS product backlog items to both user stories AND user activities in SpecLog and enable the option to create SpecLog requirements for both card mappings. You can only enable the option in one of the mappings. If you want to map both user stories and user activities in SpecLog to product backlog items in TFS, this is possible, but you can only create new SpecLog requirements of one type from PBI added in TFS.
 
-##Changes to Card Template after Synchronisation
+## Changes to Card Template after Synchronisation
 If you update a card template (e.g. add a new field), the changes are not immediately synchronised with TFS. Changes are only communicated once you make a change to the contents (e.g. entering data in the new field).
 
 You should not make changes of this type in TFS; apply the changes to the card template in SpecLog and synchronise with TFS to update the TFS work items. If make changes to a TFS work item that would require changes to the card template in SpecLog, the contents of the TFS work item can no longer by synchronised and the contents of the TFS card will instead be added to the SpecLog requirements as acceptance criteria.
