@@ -1,7 +1,7 @@
 You can have multiple [[workspaces|workspace]] in a single SpecLog project and copy cards between workspaces. You can use different workspaces to represent different logical units, for example to group all cards that belong to a single sprint, or to break down a high level function on one workspace into its constituent parts.  
 Workspaces are managed from the **Workspaces** widget. If the **Workspaces** widget is not displayed, click on **Workspaces** at the bottom of the screen to display the widget
 
-##Renaming Workspace1
+## Renaming Workspace1
 The default name of the initial workspace is “Workspace1”. You should rename this workspace to something more descriptive:
 
 1. In the **[[Workspaces|Workspaces Tool Widget]]** widget, click on the menu icon ([[/ScreenShots/GettingStarted/MenuArrow.png]]) next to “Workspace1” and select **Rename** from the menu.  
@@ -9,7 +9,7 @@ The default name of the initial workspace is “Workspace1”. You should rename
   You can also select the workspace from the list and click on its name to rename it (don't double-click, as this opens the workspace).
 1. Enter a descriptive name for the workspace, e.g. “Bookstore”.
 
-##Adding a New Workspace
+## Adding a New Workspace
 You can add a new workspace to the project to organise the cards, e.g. use a workspace to depict all requirements relating to a single sprint. 
 
 To do so:
@@ -19,7 +19,7 @@ To do so:
 1. Double-click on the name of the new workspace to open it. A new tab is displayed at the top of the screen with the name of the workspace. The workspace is currently empty.
 1. Return to the initial workspace (“Bookstore”) by clicking on its tab.
 
-##Moving and Copying Requirements between Workspaces
+## Moving and Copying Requirements between Workspaces
 
 You can copy and move requirements from one workspace to another. 
 
