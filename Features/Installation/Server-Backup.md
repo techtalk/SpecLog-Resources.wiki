@@ -2,7 +2,7 @@ SpecLog server stores all repositories in a central SQL server database.
 
 Each client stores a local snapshot with a copy of the repository. However, not all commands received by the server are synchronized with all clients.
 
-###Regular Backups (Disaster Recovery)
+### Regular Backups (Disaster Recovery)
 You should back up the following regularly:
 
 - **Repository data**: The SQL sever database used by the SpecLog server instance
@@ -20,7 +20,7 @@ You **do not** need to back up the temporary state stored by SpecLog in `%Progra
 - `\Snapshots`: Contains a snapshot cache file for each repository on the server
 - `\Plugins`: Contains a local repository for each repository/plugin active on the server
 
-###Restoring the Server
+### Restoring the Server
 To restore the server:
 
 1. Restore the server binary folder with the configuration files and the server admin token file.
