@@ -1,9 +1,9 @@
-#Adding Requirements
+# Adding Requirements
 The next step is to start defining requirements for the online bookstore. We will start by defining a user activity; in this case the user activity is visiting the online store’s home page.
 
 **Note:** Depending on your preferred methodology, you may want to define additional requirements, such as business goals, actors, impacts and deliverables. For the purpose of this tutorial, we will limit our project to user activities and user stories. However all requirements are added and managed in the same way, so these steps apply equally to all types of requirements. For more information on agile development methods, we recommend reading [[Impact Mapping|http://www.impactmapping.org/book.php]] and [[Specification by Example|http://specificationbyexample.com/]] by Gojko Adzic.
 
-##Adding a User Activity
+## Adding a User Activity
 A user activity represents an activity that can be performed by a user of the system. Our first user activity is visiting the bookstore's home page. A user activity consists of two fields: one for the actors that can perform the activity and one to store the goal of the activity. We will assume that there will be two types of users of the system, standard users (“customer”) who are limited to ordering books, browsing the shop etc. and VIP customers who have additional options available (e.g. add a wishlist, write reviews, receive loyalty discounts).
 
 To add a new user activity:
@@ -19,7 +19,7 @@ To add a new user activity:
   *(click [[here|https://raw.githubusercontent.com/wiki/techtalk/SpecLog-Resources/ScreenShots/GettingStarted/GettingStartedUserActivities.png]] to view the full size image)*  
   In this case, the flow from left to right represents the general order in which users will perform specific tasks. You can of course structure your workspace according to your own needs.  
 
-##Adding a User Story
+## Adding a User Story
 
 In the next step, we break down (refine) our user activities into user stories. These user stories should be linked to their parent user activity card to illustrate their relationship.
 
@@ -47,7 +47,7 @@ Repeat this process to add additional user stories to your user activities. Cont
  
 In this example, requirements are ranked by priority from top to bottom. You can of course structure your project according to your own method and requirements.
 
-##Defining Acceptance Criteria
+## Defining Acceptance Criteria
 Now that you have added your user stories, you can define acceptance criteria for your user stories. We will proceed to define acceptance criteria for the “see the cheapest books” user story.
 
 To do so:
@@ -63,7 +63,7 @@ To do so:
   [[/ScreenShots/GettingStarted/GettingStartedAcceptanceCriteria.png]]   
 **Note:** You can also add files to acceptance criteria as [[attachments|File Attachments For Acceptance Criteria]] and link [[acceptance criteria to Gherkin files|Gherkin Attachments For Acceptance Criteria]].
 
-##Requirement Tags
+## Requirement Tags
 To make it easier to find related requirements at a later time, you can assign tags to requirements. When searching for requirements in the **[[Requirements|Requirements Tool Widget]]** widget, any requirements containing matching tags are returned by the search. 
 
 1. Open the requirement details view for the “see the cheapest book” requirement (the view should be open already unless you switched views in the meantime).
