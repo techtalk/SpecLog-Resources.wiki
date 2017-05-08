@@ -19,7 +19,7 @@ The Gherkin synchronisation with TFS is only supported by V1 and V2 of the TFS s
 </tr>
 </table>
 
-###Configuring plugins
+### Configuring plugins
 
 Plugins are configured per repository, as they run as a separate instance for each repository.
 
