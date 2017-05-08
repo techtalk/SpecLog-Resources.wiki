@@ -14,11 +14,11 @@ To link a Gherkin file to a requirement:
 1. Click on **Link**.
 1. The selected Gherkin file is linked to the requirement.
 
-###Saving acceptance criteria as Gherkin file
+### Saving acceptance criteria as Gherkin file
 
-###Copying acceptance criteria as Gherkin to clipboard
+### Copying acceptance criteria as Gherkin to clipboard
 
-###<a id="FilterGherkinfiles"></a>Filtering Gherkin files
+### <a id="FilterGherkinfiles"></a>Filtering Gherkin files
 
 When viewing a requirement's [[details|Requirement#requirement-details]], you can also use the search function (Ctrl+F or using the search box in the header) to filter Gherkin files that match your search term.  Only Gherkin scenarios containing the search pattern are displayed (and expanded as needed).  
 **Note:** Gherkin keywords (e.g. "given") are ignored, when filtering.
