@@ -14,7 +14,7 @@ You can also select multiple requirements in **Requirements** widget. Ctrl+Click
 [[/ScreenShots/RequirementsToolWidgetItemMenuMultipleSelected.png]]
 
 <a id="Filtering"></a>
-###Filtering Requirements
+### Filtering Requirements
 
 The **Requirements** widget displays all requirements in your repository by default. Use the search field  (Ctrl+F) at the top of the widget to filter the list to only include those requirements that match your search term. You can define complex queries using the SpecLog's [[query syntax|Query-Expressions]].
 
@@ -26,7 +26,7 @@ The **Requirements** widget displays the total number of requirements and the nu
 
 [[/ScreenShots/RequirementsToolWidgetFooter.png]]
 
-###Search Lists
+### Search Lists
 
 You can also open a dedicated [[Search list]] to search for requirements. A search list displays more detailed information on the requirements that match your search criteria.
 To open a search list, select **New List** from the **Requirement** widget's menu:
@@ -45,7 +45,7 @@ A root node is displayed for various requirement types. The root nodes list all 
 
 Click on the small arrows to expand the tree view and drill down the hierarchy.
 
-###Viewing and Editing Requirement Tags
+### Viewing and Editing Requirement Tags
 
 Click on the tag icon ([[/ScreenShots/TagIcon.png]]) to display and edit a requirement's tags:
 
