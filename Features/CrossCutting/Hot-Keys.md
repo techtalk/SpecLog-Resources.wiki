@@ -8,7 +8,7 @@ SpecLog includes a number of keyboard shortcuts, many of which are context-speci
 <tr><td>Shift+Ctrl+Tab</td><td>Switch to previous tab</td></tr>
 </table>
 
-###Workspace
+### Workspace
 The following hotkeys are available when viewing a [[workspace]].
 
 <table>
@@ -24,7 +24,7 @@ The following hotkeys are available when viewing a [[workspace]].
 <tr><td>Ctrl-V</td><td>Paste the contents of the clipboard onto the current workspace</td></tr>
 </table>
 
-###Requirement Details
+### Requirement Details
 
 The following hotkeys are available when viewing a [[requirement's|requirement]] details.
 
@@ -34,7 +34,7 @@ The following hotkeys are available when viewing a [[requirement's|requirement]]
 <tr><td>Ctrl+N</td><td>Add new acceptance criterion</td></tr>
 </table>
 
-###Requirements Tool Widget
+### Requirements Tool Widget
 
 The following hotkeys are available when the **[[Requirements|requirements tool widget]]** widget has focus.
 
@@ -44,7 +44,7 @@ The following hotkeys are available when the **[[Requirements|requirements tool 
 <tr><td>Del</td><td>Delete selected requirements from the repository (use Ctrl and Shift to select multiple requirements in the list)</td></tr>
 </table>
 
-###Workspace Tool Widget
+### Workspace Tool Widget
 
 The following hotkeys are available when the **[[Workspaces|workspaces tool widget]]** widget has focus.
 
