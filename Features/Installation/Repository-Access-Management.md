@@ -1,6 +1,6 @@
 Access to [[shared repositories|Shared-Repository]] can be  managed individually for each [[user registered on the server|Server-Access-Management]].
 
-###Repository roles and permissions
+### Repository roles and permissions
 
 Access permissions for a repository depend on the repository role configured for the user:
 
@@ -41,7 +41,7 @@ Access permissions for a repository depend on the repository role configured for
 
 **Note:** Users publishing or creating a repository on the server are automatically granted the admin role for that repository.
 
-###Managing repository permissions
+### Managing repository permissions
 
 You can manage repository permissions from both the SpecLog client and the SpecLog.AccessManager command line tool.
 
@@ -53,7 +53,7 @@ Select **Manage repositories** from the main menu to connect to the desired serv
 
 You can also [[configure the server plugins|Server-Plugins]] from this dialog for repositories you have access to.
 
-####Managing repository permissions using the SpecLog.AccessManager command line tool
+#### Managing repository permissions using the SpecLog.AccessManager command line tool
 
 You can use the SpecLog.AccessManager command line tool to list, grant or revoke repository access permissions.
 
