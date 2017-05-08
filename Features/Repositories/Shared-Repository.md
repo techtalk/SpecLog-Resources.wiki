@@ -1,18 +1,18 @@
 Shared [[repositories|Repository]] are stored on a [[SpecLog server|Server-Installation-Overview]] and can be accessed and modified by multiple clients at once.
 
-###Managing permissions for shared repositories
+### Managing permissions for shared repositories
 
 In order to work with shared repositories, the client needs to:
 
 * be a [[registered user on the server|Server-Access-Management]]
 * have [[access to the repository|Repository-Access-Management]]
 
-###Creating shared repositories
+### Creating shared repositories
 The following options are available to create a shared repository:
 * Select **[[Create repository]]** from the main menu and choose to create a new shared repository (**Create as shared repository** option)
 * Select **[[Publish repository]]** from the main menu to publish a [[stand-alone repository]] as a shared repository
 
-###Connecting to shared repositories
+### Connecting to shared repositories
 To set up the connection to a shared repository:
 
 1. Register the necessary [[user token files|user token file]].
@@ -24,7 +24,7 @@ To set up the connection to a shared repository:
 
 Once you have connect to the shared repository, you can connect to the shared repository again by opening the local repository file.
 
-###Synchronization and Working Offline
+### Synchronization and Working Offline
 
 When working with a shared repository, a local copy of the repository is stored in the `.speclog` file entered as the **Repository file name** when connecting to the repository. This local copy is continuously synchronised with the server while a connection is available. You can continue working on your client even without a connection to the server, in which case any changes you make will be synchronised with the server once the connection is re-established.
 
@@ -39,7 +39,7 @@ In addition to storing the local state of the repository, the local repository f
 Whenever you re-open a shared repository, SpecLog attempts to reconnect to the server again, even if synchronisation was previously turned off.
 
 <a id="SynchronizationPerformance"></a>
-###Tuning client synchronization performance
+### Tuning client synchronization performance
 
 When reopening a shared repository file, the client only downloads the changes made since the last synchronisation. When [[connecting to a shared repository|Connect to shared Repository]], the client downloads the entire repository from the server. You should therefore open the local repository file when working with shared repositories instead of connecting to the server each time.
 
