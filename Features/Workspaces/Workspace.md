@@ -50,7 +50,7 @@ The following feature map contains the entries in the feature tree relating to s
 
 [[/ScreenShots/FeatureTreeSubMapOnWorkspace.png]]
 
-###Moving and Copying Requirements Between Workspaces
+### Moving and Copying Requirements Between Workspaces
 You can move and copy requirements from one workspace to another. To do so:
 
 1. Open both the source and target workspaces so that they are displayed as a tab at the top of the screen.
