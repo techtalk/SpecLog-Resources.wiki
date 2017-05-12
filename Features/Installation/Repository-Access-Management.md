@@ -45,7 +45,7 @@ Access permissions for a repository depend on the repository role configured for
 
 You can manage repository permissions from both the SpecLog client and the SpecLog.AccessManager command line tool.
 
-####Managing repository permissions using the SpecLog client
+#### Managing repository permissions using the SpecLog client
 
 Select **Manage repositories** from the main menu to connect to the desired server and manage repository permissions:
 
