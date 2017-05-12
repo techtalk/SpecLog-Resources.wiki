@@ -11,7 +11,7 @@ Double-click on an attachment or its icon to open it. Note that only a copy of t
 [[/ScreenShots/AcceptanceCriterionAttachments.png|alt=Images and other files attached to acceptance criteria]]
 
 
-##Attachment Sizes
+## Attachment Sizes
 You can define a maximum size for attachments in `speclog.server.exe.config` using the `MaxAttachmentSize` key:
 
 `<add key="MaxAttachmentSize" value="-1"/>`
