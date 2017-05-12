@@ -1,11 +1,11 @@
 SpecLog automatically upgrades data from previous versions. 
 
-##Configuration Files
+## Configuration Files
 When upgrading SpecLog from version 1.18 or later, your configuration files (`.config` extension) are not overwritten when upgrading to a new version. The default configuration files in the installer are copied to your installation with the `.sample` extension. If you want to use the default configuration file, simply rename it to the `.config` extension.
 
 Note that the structure of the `.config` files may change between versions. If this is the case, it will be mentioned in the [[release notes|Previous-Versions]], and you will need to update your `.config` files after upgrading.  
 
-###Upgrading the Client
+### Upgrading the Client
 To upgrade the client, simply run the installer.
  
 When opening a repository file created in an older version of SpecLog, the client offers to upgrade the repository file. A backup of the original repository file is saved in the same directory with the `.bak` extension.
@@ -13,7 +13,7 @@ When opening a repository file created in an older version of SpecLog, the clien
 [[Stand alone repositories|Stand-Alone-repository]] are upgraded by the client. In the case of [[shared repositories|Shared-Repository]], the client attempts to download a new version of the repository from the server. If the server is unreachable or does not match the client version, the shared repository file cannot be upgraded and cannot be opened on the client.
  
  
-###Upgrading the Server
+### Upgrading the Server
  
 When upgrading the server:
  
