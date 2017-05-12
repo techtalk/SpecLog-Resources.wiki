@@ -16,7 +16,7 @@ To disable the spell checker:
 1. Disable the **Spell checking** option.
 1. Click on **Save**. Misspelled words are no longer highlighted in SpecLog.
 
-###Supported languages
+### Supported languages
 
 Spell checking only supports the following languages:
 
@@ -25,7 +25,7 @@ Spell checking only supports the following languages:
 * Spanish
 * French
 
-###Spell Checker Requirements
+### Spell Checker Requirements
 
 Spell checking requires an appropriate version of the .NET framework to be installed on the client:
 
