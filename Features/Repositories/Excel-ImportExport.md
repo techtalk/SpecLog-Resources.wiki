@@ -1,7 +1,7 @@
 You can import and export SpecLog requirements to and from Excel.  
 **Note:** It is currently only possible to import Excel files into stand-alone repositories. Once you have imported the file, you can then publish the stand-alone repository as a shared repository. Attachments and in acceptance criteria and linked Gherkin files cannot be exported.
 
-###Exporting to Excel
+### Exporting to Excel
 
 To export a repository to an Excel file:
 
@@ -18,7 +18,7 @@ The **Export to Excel** dialogue is displayed.
 The Excel sheet contains the requirements' ID and type, the values in the 4 card fields (**Title, Actor, Goal, Value**), estimates, tags, information on where the card is located (workspace and coordinates if you chose to export the coordinates), acceptance criteria (AC) and a reference to parent requirements.
 
 <a id="Import"></a>
-###Importing from Excel
+### Importing from Excel
 
 Requirements exported to an Excel file can be imported into an existing repository.
 Note that if you have [[customized the card templates|Customize-Card-Templates]], the repository you import the requirements into needs to use the same requirement types as those in the Excel file (otherwise they will be imported as the default requirement type, i.e, the first card type defined in the card templates).
