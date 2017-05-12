@@ -7,5 +7,5 @@ Depending on the current zoom level, the [[requirement cards|Requirement]] on th
 <tr><td>34-</td><td>Only the requirement ID</td></tr>
 </table>
 
-###Example
+### Example
 [[/ScreenShots/SemanticZoom.png|alt=Zoomed out workspace]]
