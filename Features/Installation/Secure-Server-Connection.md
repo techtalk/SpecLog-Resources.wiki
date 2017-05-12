@@ -4,7 +4,7 @@ You can configure a secure HTTPS connection to:
 * communicate between server and TFS work item synchronization (see [[Synchronization-Workitems]])
 
 
-###Secure communication between client and server
+### Secure communication between client and server
 
 The following instructions assume that you are familiar with setting up and using the certificate infrastructure of Windows.
 
