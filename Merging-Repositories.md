@@ -28,7 +28,7 @@ To import a repository:
   **Note:** During the import, synchronisation is disabled automatically and re-enabled once the import process is complete. An asterisk (*) is displayed next to the ID of requirements that have not yet been synchronised with the server.
 1. The name of imported workspaces is preceded by the "Imported:" suffix. Rename your imported workspaces as desired.
 
-##Merging a Subset of Requirements
+## Merging a Subset of Requirements
 You can export a subset of requirements to a new repository, either for archiving purposes or so you can import only those requirements and workspaces you require into another repository.
 
 To do so:
