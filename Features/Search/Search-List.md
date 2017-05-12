@@ -12,7 +12,7 @@ You can open multiple search lists in separate tabs. These search lists are stor
 ### Simple Search
 The simple search contains a single search field. You can search for requirements using the same [[query expressions]] as in the **[[Requirements|requirements-tool-widget]]** widget's search.
 
-###Advanced Search
+### Advanced Search
 
 Click on the **ADVANCED SEARCH** button to switch to the advanced search. A list of fields is displayed, and you can enter search terms in each of the fields to restrict the search results. The corresponding search [[query expression|query expressions]] is displayed in the search field.
 
@@ -40,7 +40,7 @@ To determine which fields are displayed in the list as columns:
 1. Click outside the column list or click on the X to close the list.
 
 
-###Exporting Search Results to Excel
+### Exporting Search Results to Excel
 
 You can export the current search list results to [[Excel|Excel-ImportExport]]. To do so:
 
