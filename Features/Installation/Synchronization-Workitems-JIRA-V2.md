@@ -58,7 +58,7 @@ The following formatting in acceptance criteria is transferred to SpecLog:
   * Bold
 
 
-###Configuring Synchronisation with JIRA
+### Configuring Synchronisation with JIRA
 To configure synchronisation with JIRA:
 
 1. Copy the service plugin assembly to the server's `/Plugins` folder (note: JIRA plugins are already there after installation).
