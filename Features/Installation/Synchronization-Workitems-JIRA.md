@@ -8,7 +8,7 @@ Our recommendation is to model everything down to the user story in SpecLog and 
 Items related to product design, such as user stories, deliverables, impacts and goals should be modelled in SpecLog. Stories are the boundary object that link product design with task and flow coordination of the team.
 
 
-###Supported JIRA Versions
+### Supported JIRA Versions
 
 The following versions are currently supported by the SpecLog's work item synchronization:
 
@@ -17,7 +17,7 @@ The following versions are currently supported by the SpecLog's work item synchr
 The plugin uses version 2 of JIRA's REST API for synchronization. Later versions may also be supported.
 
 <a id="pluginVersions"></a>
-###JIRA Synchronization Plugin Versions
+### JIRA Synchronization Plugin Versions
 
 **Warning:** SpecLog provides two different plugins for synchronising issues with JIRA. Migrating from SpecLog.JiraPlugin.V1 to SpecLog.JiraPlugin.V2 is currently unsupported. If you have a project using the SpecLog.JiraPlugin.V1, **do not** change the JIRA plugin to SpecLog.JiraPlugin.V2. Support for migrating between plugin versions is planned in a future release.
 
