@@ -66,9 +66,3 @@ A full text search is available to search for entries in requirement fields (Act
 ### Customising the HTML Export
 
 Customising the HTML export is not currently possible in SpecLog, but you can create your own HTML export plugin to customise the output. The source code for the default HTML export plugin and a tutorial covering the development of custom SpecLog plugins is available on [GitHub](https://github.com/techtalk/SpecLog-Resources-PluginSample). This includes a step-by-step description and a git repository containing the individual commits for each step in the process.
-
-### Further evolution of this feature
-
-This feature will be further evolved in the next releases:
-
-* Workspaces will be visualized in the HTML
