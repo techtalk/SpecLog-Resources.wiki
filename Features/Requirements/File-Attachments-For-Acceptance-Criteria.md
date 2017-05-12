@@ -6,7 +6,7 @@ To add an attachment:
 
 Double-click on an attachment or its icon to open it. Note that only a copy of the attachment is opened; any changes you made are not applied to the attachment in SpecLog.
 
-###Example
+### Example
 
 [[/ScreenShots/AcceptanceCriterionAttachments.png|alt=Images and other files attached to acceptance criteria]]
 
@@ -21,7 +21,7 @@ The default value of -1 means that no limits are applied to the size of attachme
 
 If you are using TFS, ensure that the maximum attachment size in SpecLog does not exceed the maximum size configured in TFS (see below).
 
-###Attachment sizes and TFS
+### Attachment sizes and TFS
 By default, the maximum size of attachments in TFS is 4 MB. You can change the maximum attachment size in your configuration. Details on setting the attachment size in TFS can be found [[here|http://geekswithblogs.net/watsonjon/archive/2009/09/14/size-matters-workitem-attachments.aspx]].
 
 If you are synchronising SpecLog repositories with TFS, you should therefore ensure that the maximum attachment size in SpecLog and TFS are the same. If attachments in SpecLog are too large to be added to TFS, you will receive a `Microsoft.TeamFoundation.WorkItemTracking.Client.FileAttachmentException`.
