@@ -10,9 +10,9 @@ The TFS connection tool outputs a log file called `TFS.log`, provided the user r
 To display help on the command line tool, run the corresponding tool from the command line using the `help` option, e.g. (for the TFS tool):  
 `>SpecLog.TfsPlugin.Console.exe help`
 
-##TFS
+## TFS
 
-###Testing Your Connection
+### Testing Your Connection
 Use `SpecLog.TfsPlugin.Console.exe testconnection` or `SpecLog.TfsPlugin.TestClient.exe` (legacy) to test your connection to TFS. The following parameters are supported:
 
 * `<tfsURL>` (**required**): The URL of your TFS server, e.g. `https://tfs.location/tfs`
@@ -23,7 +23,7 @@ Use `SpecLog.TfsPlugin.Console.exe testconnection` or `SpecLog.TfsPlugin.TestCli
 **Example:**
 `SpecLog.TfsPlugin.Console.exe https://MyTFS.location/tfs /username:John /userDomain:DOMAIN /password:P@55w0rD1234`
 
-##JIRA Test Parameters
+## JIRA Test Parameters
 `SpecLog.JiraPluginV2.TestClient.exe` supports the following parameters:
 
 * `<jiraURL>` (**required**): The URL of your JIRA server, e.g. `https://MySite.atlassian.net`
