@@ -1,6 +1,6 @@
 SpecLog's plugins are monitored by a watchdog to ensure proper operation (e.g. [[work item tracking|Synchronization-Workitems]] and [[source control|Gherkin-Attachments-For-Acceptance-Criteria]] integration).
 
-###Configuration
+### Configuration
 
 Configure the watchdog in the `<appSettings/>` element of `SpecLog.Server.exe.config`: 
 
