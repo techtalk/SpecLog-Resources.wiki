@@ -12,7 +12,7 @@ Note that if you have synchronised a repository with one of the legacy version o
 
 This section covers synchronising work items with with Microsoft Team Foundation Server. More information on work item tracking synchronisation in general can be found [[here|Synchronization-Workitems]].
 
-###Supported TFS versions and templates
+### Supported TFS versions and templates
 
 The following TFS versions are currently supported (more recent versions may also be supported):
 
@@ -36,14 +36,14 @@ Synchronising work items with TFS requires the following core fields in the temp
 You can log synchronisation errors encountered by the plugin in the SpecLog server logs (if [[logs|Server-Setup#troubleshooting-server-setup-problems]] are enabled), which can help you identify compatibility issues with customised templates.
 
 <a id="pluginVersions"></a>
-###TFS Synchronization Plugin Versions
+### TFS Synchronization Plugin Versions
 
 SpecLog provides two different plugins for synchronising work items with TFS:  
 
 * **SpecLog.TFSPlugin.V2**: This plugin is recommended for synchronisation with TFS. Synchronisation is bi-directional (including creating SpecLog requirements from new TFS work items) and collates multiple SpecLog updates into a single TFS work item update.
 * **SpecLog.TFSPlugin.V1**: This plugin is provided for backwards compatibility with previous SpecLog releases. It provides uni-directional synchronisation (SpecLog to TFS) for requirements, and back synchronisation of estimates (TFS to SpecLog). Furthermore, individual SpecLog updates are synchronised as TFS work item updates whenever they occur.
 
-###Configuring the SpecLog server plugin
+### Configuring the SpecLog server plugin
 
 To configure the plugin:
 
@@ -57,7 +57,7 @@ To configure the plugin:
 5. Enter the necessary information to allow the service to access the TFS project:  
 [[/ScreenShots/TFSSynchronizationConfiguration.png]]  
 
-####Configuration parameters (step 5) when using TFS on-premise:
+#### Configuration parameters (step 5) when using TFS on-premise:
 
 You need to set the following parameters in step 5 when using TFS on-premise:
 
@@ -75,7 +75,7 @@ You need to set the following parameters in step 5 when using TFS on-premise:
 		* **Idle time in TFS before requirement creation**: Duration in minutes that must elapse without any changes to the work item in TFS before the corresponding requirements are created in SpecLog by the plugin. The default setting is 15 minutes, which means that you need to wait 15 minutes without making any changes before work items created in TFS are visible as requirements in SpecLog.
 
 <a id="TFSService"></a>
-####Configuration parameters (step 5) for synchronising with Visual Studio Online (TFS server, visualstudio.com):
+#### Configuration parameters (step 5) for synchronising with Visual Studio Online (TFS server, visualstudio.com):
 
 Both versions of the SpecLog.TFSPlugin can be also used to synchronise with Visual Studio online.
 
@@ -106,7 +106,7 @@ You need to set the following parameters in step 5 to configure the plugin:
 		The default setting is `UserStory`, meaning that a new User Story is created in SpecLog for each work item created in TFS. Enter the ID of the requirement type (e.g. `UserStory`). You can look up the ID in the repository's [[card templates|Customize-Card-Templates]]. Note that if you change the template's ID in the repository, you need to update the value here as well.       
 		* **Idle time in TFS before requirement creation**: Duration in minutes that must elapse without any changes to the work item in TFS before the corresponding requirements are created in SpecLog by the plugin. The default setting is 15 minutes, which means that you need to wait 15 minutes without making any changes before work items created in TFS are visible as requirements in SpecLog.
 
-###Required permissions for synchronizing with TFS
+### Required permissions for synchronizing with TFS
 The TFS user assigned to the plugin is used to synchronise data with TFS, and requires the following permissions (group memberships) in TFS:
 
 * Member of the `tfs service accounts` group
@@ -116,7 +116,7 @@ The TFS user assigned to the plugin is used to synchronise data with TFS, and re
 If you are experiencing problems relating to permissions, we recommend first verifying whether you can access the TFS project with your user account. If so, enter your account details in the plugin's settings and test the synchronisation. Provided you can access the TFS project, the synchornisation service should also be able to synchronise requirements from SpecLog to TFS using your account (although impersonation may not work).
 
 <a id="Impersonation"></a>
-###Impersonation for TFS Users
+### Impersonation for TFS Users
 
 If the **Enable Impersonation** option is enabled in the plugin settings, the plugin attempts to map the SpecLog user who modified a requirement to a matching TFS user. If a matching user is found, the change is synchronised with TFS using that user. The email address [[of the user account|Server-Access-Management]] on the SpecLog server (e.g. `MyName@MyCompany.com`) is taken as a basis. Based on this email address, SpecLog searches for a matching TFS user in the following order:
 
@@ -127,7 +127,7 @@ If the **Enable Impersonation** option is enabled in the plugin settings, the pl
 If no matching TFS user can be found the plugin synchronises the updates without impersonation.
 
 <a id="SyncSchedule"></a>
-###Configure synchronization schedule
+### Configure synchronization schedule
 
 Since SpecLog continuously saves user input as update commands (implicit save), and TFS requires changes to a work item to be saved explicitly, the synchronisation plugin synchronises batches of changes in SpecLog with TFS at regular intervals.
 
