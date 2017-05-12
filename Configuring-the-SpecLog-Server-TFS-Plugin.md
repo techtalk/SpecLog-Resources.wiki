@@ -60,7 +60,7 @@ If no matching TFS user can be found the plugin synchronises the updates without
 
 **Note:** Deletions performed in SpecLog cannot be attributed to a user even when impersonation is active.
 
-## Configuring Card Mappings##
+## Configuring Card Mappings
 You can map card templates (e.g. user stories, user activities) to specific TFS work item types (e.g. product backlog item, feature).
 
 To add a new card mapping:  
