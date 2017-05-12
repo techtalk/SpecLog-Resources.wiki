@@ -43,7 +43,7 @@ You can use specific search tags to search for a search term in particular areas
 |testresult |Returns requirements with test results|
 
 
-###Wildcards
+### Wildcards
 You can use the following wildcards in your searches:
 
 |Wildcard | Behaviour|
@@ -51,7 +51,7 @@ You can use the following wildcards in your searches:
 |*        |Matches any number of characters|
 |?        |Matches a single character|
 
-###Search Operators
+### Search Operators
 
 The following Boolean operators are available to combine search criteria:
 
@@ -63,10 +63,10 @@ The following Boolean operators are available to combine search criteria:
 
 **Note:** Multiple search terms **must** be linked with a Boolean operator.
 
-###Searching for Phrases
+### Searching for Phrases
 To search for a particular phrase containing spaces, include the phrase in quotation marks, e.g. `goal:"Increase sales"`.
 
-#####Search Examples
+##### Search Examples
 |Search Query|Search Result|
 |------------|-------------|
 |`displayId:US*`|All user stories (requirements pre-fixed with *US*)|
