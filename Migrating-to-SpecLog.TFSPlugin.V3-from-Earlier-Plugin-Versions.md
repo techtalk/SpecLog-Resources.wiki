@@ -71,13 +71,13 @@ Use `SpecLog.TfsPlugin.Console.exe listsyncerrors` to display synchronisation er
 If you are encountering synchronisation errors, these can often be solved by making a minimal change to the requirement causing the problem, for example by adding a space (which you can later remove).
 
 #### cleanupsyncerrors
-Use `SpecLog.TfsPlugin.Console.exe cleanupsyncerrors` to clean up synchronisation errors reported by the TFS.V3 plugin. When an error occurs, SpecLog retries the synchronisation 10 times. If all these retries fail as well, the work item is flagged accordingly, and SpecLog no longer attempts to synchronise it for performance reasons. If the cause of the error has been fixed, use this command to force these work to be synchronised again.
+Use `SpecLog.TfsPlugin.Console.exe cleanupsyncerrors` to clean up synchronisation errors reported by the TFS.V3 plugin. When an error occurs, SpecLog retries the synchronisation 10 times. If all these retries fail as well, the requirement is flagged accordingly, and SpecLog no longer attempts to synchronise it for performance reasons. If the cause of the error has been fixed, use this command to force these work to be synchronised again.
 
 The following parameters are supported:  
-* `/repositoryName:Name` (**required**): The name of the SpecLog repository to monitory.
+* `/repositoryName:Name` (**required**): The name of the SpecLog repository with synchronisation errors.
 * `/connection:Connection` (optional): The SpecLog server database connection string. If no string is specified, the entry in `\SpecLog\Server\Plugins\SpecLog.TfsPlugin.Console.exe.config` is used (default entry: `<add name="database" connectionString="Data Source=.;Initial Catalog=SpecLog;Integrated Security=True" providerName="" /`>.
 
-The command lists your requirements and work items as pairs including the synchronisation errors. You can confirm the resynchronisation for each individual item. Once the synchronisation of a requirement has been confirmed, if is included in the next synchronisation cycle. However, if the requirement again causes an error, synchronisation is again stopped after the 10th retry.
+The command lists your requirements and work items as pairs including the synchronisation errors. If you confirm that the work items should be resynchronised, they will be included in the next synchronisation cycle. However, if a requirement again causes an error, synchronisation is again stopped after the 10th retry.
 
 
 #### help
