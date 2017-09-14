@@ -1,6 +1,6 @@
-Version 1.20.2 released on 27th February 2017
-Version 1.20.5 released on 20th March 2017
-Version 1.20.8 released on 14th April 2017
+Version 1.20.2 released on 27th February 2017  
+Version 1.20.5 released on 20th March 2017  
+Version 1.20.8 released on 14th April 2017  
 Version 1.20.12 release on 14th September 2017
 
 ## New features
