@@ -62,7 +62,7 @@ Usage:
 #### testconnection
 Tests the connection to TFS. For more details, see [[test connection tool|Connection-Test-Tools]]. Use this command to verify that you can connect to TFS successfully.
 
-### listsyncerrors
+#### listsyncerrors
 Use `SpecLog.TfsPlugin.Console.exe listsyncerrors` to display synchronisation errors. The following optional parameters are supported:  
 * `/repositoryName:Name`: The name of the SpecLog repository to monitory. If no repository is specified, all repositories using the V3 plugin are monitored.
 * `/connection:Connection`: The SpecLog server database connection string. If not specified, the tool uses the previously configured "database" connection string, i.e. "Server=.;Database=Speclog;Trusted_Connection=True".
@@ -70,6 +70,15 @@ Use `SpecLog.TfsPlugin.Console.exe listsyncerrors` to display synchronisation er
 
 If you are encountering synchronisation errors, these can often be solved by making a minimal change to the requirement causing the problem, for example by adding a space (which you can later remove).
 
+#### cleanupsyncerrors
+Use `SpecLog.TfsPlugin.Console.exe cleanupsyncerrors` to clean up synchronisation errors reported by the TFS.V3 plugin. When an error occurs, SpecLog retries the synchronisation 10 times. If all these retries fail as well, the work item is flagged accordingly, and SpecLog no longer attempts to synchronise it for performance reasons. If the cause of the error has been fixed, use this command to force these work to be synchronised again.
+
+The following parameters are required:  
+* `/repositoryName:Name`: The name of the SpecLog repository to monitory.
+The following optional parameters are supported:  
+* `/connection:Connection`: The SpecLog server database connection string. If no string is specified, the entry in `\SpecLog\Server\Plugins\SpecLog.TfsPlugin.Console.exe.config` is used (default entry: `<add name="database" connectionString="Data Source=.;Initial Catalog=SpecLog;Integrated Security=True" providerName="" /`>.
+
+The command lists your requirements and work items as pairs including the synchronisation errors. You can confirm the resynchronisation for each individual item. Once the synchronisation of a requirement has been confirmed, if is included in the next synchronisation cycle. However, if the requirement again causes an error, synchronisation is again stopped after the 10th retry.
 
 
 #### help
