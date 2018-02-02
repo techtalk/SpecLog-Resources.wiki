@@ -43,7 +43,7 @@ To install a server license key on the server, use the [[SpecLog ServerManager]]
 Replace `<licenseKey>` and `<issuedTo>` with the values supplied to you with your license.  
 **Note:** If **you purchased SpecLog via SWREG**, the `<issuedTo>` value is the email address you supplied SWREG with when ordering and the license key is the "**Keycode**" in the confirmation email you received from SWREG.
 
-Use `>SpecLog.ServerManager.exe license help` to display help information.
+Use `>SpecLog.ServerManager.exe help license` to display help information.
 
 Once the license key has been registered on the server, the server can generate [[user token files|user token file]] to [[license and authenticate clients|Server-Access-Management]]. These user token files need to be copied to the client and installed there.
 
