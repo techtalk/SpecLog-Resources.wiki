@@ -58,7 +58,7 @@ The following work item synchronization mechanisms are available:
   * tags, 
   * acceptance criteria with attachments, 
   * estimates, 
-  * parent/refinements and relations
+  * parent/refinements and relations (Not in TFS V3)
 * Backward synchronization from the work item tracking system to SpecLog: 
   * estimates (JIRA V1)
   * tags (JIRA)
