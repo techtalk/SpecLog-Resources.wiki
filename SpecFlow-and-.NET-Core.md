@@ -15,7 +15,7 @@ To do so:
 1. This will prevent newer versions of the extension from being installed automatically. Once you are ready to upgrade to SpecFlow 3, you can enable this option again.
 
 
-## Configuration
+## Configuring the Unit Test Provider
 
 The configuration is no longer in your app.config file. Instead, the unit test provider is now configured using plugins for the desired test frameworks. You will therefore need to add **one** of the following NuGet packages to your project to configure the unit test provider:
 
@@ -24,4 +24,47 @@ The configuration is no longer in your app.config file. Instead, the unit test p
 * SpecFlow.MsTest
 * SpecFlow.NUnit
 
-**Note:/ Make sure you do not add more than one of the unit test plugins to your project. If you do, an error message will be displayed.
+**Note:** Make sure you do not add more than one of the unit test plugins to your project. If you do, an error message will be displayed.
+
+To add the required packages:
+<ol>
+<li>Right-click on your project, and select <strong>Manage NuGet Packages</strong>.</li>
+<li>Enable the <strong>Include prerelease </strong>option and search for “SpecFlow”.</li>
+<li>Install/update the following packages as required:
+<ul>
+<li>SpecFlow</li>
+<li>SpecFlow.Tools.MsBuild.Generation</li>
+<li><strong>One</strong> of the unit test provider packages (see above).</li>
+</ul>
+</li>
+<li>Install the test runner for your unit test provider (e.g. <em>xunit.runner.visualstudio</em>).</li>
+</ol>
+
+## Configuration Options
+
+When using .NET Core, [[configuration]] options must be configured the new `specflow.json` configuration file. This file is optional when using the Full Framework.
+
+The structure of the .json configuration file reflects the structure of the old app.config. Some examples can be found [[here|https://github.com/techtalk/SpecFlow-Examples/tree/feature/netcore-examples/SpecFlow.json]].
+
+**Example:** The following sets the feature file language is set to “de-AT”.
+
+```
+{
+    "language":
+    {
+        "feature": "de-AT"
+    }
+}
+```
+
+For more details, refer to the [[configuration]] section.
+
+## Generating Code-behind Files with MSBuild
+
+You need to use the SpecFlow.Tools.MsBuild.Generation NuGet package to generate the code-behind files, see [[here|https://specflow.org/documentation/Generate-Tests-from-MsBuild/]]
+
+**XXX IMPORTANT CLEAN UP STEPS??? XXX**
+
+## Sample Projects
+.NET Core versions of the example projects are located [[here|https://github.com/techtalk/SpecFlow-Examples/tree/feature/netcore-examples/NETCore%20Examples]].
+
